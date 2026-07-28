@@ -1,0 +1,53 @@
+.arbre-search {
+    position: absolute;
+    top: 110px;
+    left: 16px;
+    z-index: 10;
+    font-family: inherit;
+}
+
+.arbre-search input {
+    width: 240px;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.arbre-search input:focus {
+    outline: none;
+    border-color: #888;
+}
+
+.arbre-search-results {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 4px 0;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.arbre-search-results li {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.arbre-search-results li:hover {
+    background: #f2f2f2;
+}
+
+.arbre-search-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.arbre-search-partners {
+    font-size: 12px;
+    color: #777;
+}

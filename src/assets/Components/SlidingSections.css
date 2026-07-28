@@ -12,6 +12,7 @@
     padding: 2rem;
     text-align: center;
     padding-left: 0;
+    scroll-snap-align: start;
 }
 
 .section:first-child {
