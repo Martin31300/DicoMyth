@@ -1,103 +1,254 @@
+/* Page profil — piste A « éditorial clair » (maquette validée), avec la boîte Famille. */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap");
+
 .MainProfil {
-    background-color: var(--dark-color);
-    min-height: 1200px;
+    --paper: #F6F5F1;
+    --ink: #1B1B1F;
+    --muted: #5E5E66;
+    --line: #DAD7CE;
+    --accent: #2F5D8A;
+    --tint: #DCE4FA;
+    --serif: 'Instrument Serif', Georgia, serif;
+
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Manrope', system-ui, sans-serif;
+    min-height: 100vh;
+    /* le menu du site est fixe en haut (≈ 90 px) */
+    padding-top: 90px;
+    box-sizing: border-box;
+}
+
+.MainProfil a { color: var(--accent); }
+
+/* ---------- En-tête ---------- */
+.profilTop {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 40px 64px;
+    box-sizing: border-box;
+    display: flex;
+    gap: 64px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.profilIntro {
+    flex: 1 1 520px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.crumbs {
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); }
+.crumbNow { color: var(--ink); font-weight: 600; }
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
 }
 
 .h1Profil {
-    color: var(--light-color);
-    font-size: 40px;
-    font-family: var(--sous-titre);
-    z-index: 1;
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(64px, 9vw, 120px);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-wrap: balance;
+    overflow-wrap: anywhere;
 }
 
-.HeaderProfil {
-    position: relative;
-    height: calc(80vh);
-    display: flex;
-    justify-content: start;
-    align-items: end;
-    padding-left: 12.5%;
-}
-
-.HeaderProfil::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(to bottom,
-            rgba(var(--dark-color-rgb), 0),
-            rgba(var(--dark-color-rgb), 0),
-            rgba(var(--dark-color-rgb), 1));
-    z-index: 1;
-}
-
-.ImgProfil {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.contenuProfil {
-    margin-left: 12.5%;
-    margin-right: 12.5%;
-    padding-top: 20px;
-    padding-bottom: 100px;
-}
-
-.descriptionProfile {
-    color: var(--light-color);
-    font-family: var(--texte);
-}
-
-.paragraphWithImage {
-    overflow: hidden;
-    /* important pour contenir le float */
-    margin-bottom: 2rem;
-}
-
-.paragraphText {
-    text-align: justify;
+.lead {
+    margin: 8px 0 0;
+    font-size: 20px;
     line-height: 1.6;
-    font-family: var(--texte);
-    color: var(--light-color);
+    max-width: 600px;
 }
 
-/* Conteneur image */
-.imageContainer {
-    float: right;
-    margin: 0 1rem 1rem 1rem;
-    width: 300px;
-    height: 300px;
-    border-radius: 10px;
+.wikiStatus,
+.wikiSource {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ---------- Famille : quelques lignes, sans boîte ---------- */
+.leadClamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
     overflow: hidden;
-    border: 1px solid #ccc;
-    flex-shrink: 0;
-    /* utile si utilisé avec flex */
-
-    /* pour éviter les vides si image non chargée */
 }
-
-/* Conteneur image à gauche */
-.reverseRow .imageContainer {
-    float: left;
+.leadToggle {
+    align-self: flex-start;
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--accent);
+    cursor: pointer;
 }
+.familyBox {
+    max-width: 600px;
+    margin-top: 8px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+}
+.familyRow { display: flex; gap: 20px; padding: 14px 0; align-items: baseline; }
+.familyRow + .familyRow { border-top: 1px solid #E8E5DC; }
+.familyLabel {
+    flex: 0 0 88px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.familyList { flex: 1 1 auto; min-width: 0; font-size: 15px; line-height: 1.7; }
+.familyList a { font-weight: 600; text-decoration: none; }
+.familyList a:hover { text-decoration: underline; }
+.familySep { color: #9A9AA2; }
+.familyMore {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.familyMore:focus-visible,
+.leadToggle:focus-visible,
+.familyList a:focus-visible,
+.tocItem:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* Image elle-même */
-.imageContainer img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+/* ---------- Image principale ---------- */
+.portrait {
+    margin: 0;
+    flex: 0 1 460px;
+    min-width: 240px;
+}
+.portrait img,
+.portraitEmpty {
     display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 4px;
+    background: #E4E1D8;
+}
+.portrait figcaption,
+.profilFigure figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--muted);
 }
 
-@media screen and (max-width: 480px) {
-    .contenuProfil {
-        margin-left: 16px;
-        margin-right: 16px;
-    }
+/* ---------- Corps ---------- */
+.profilBody {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 96px;
+    box-sizing: border-box;
+    display: flex;
+    gap: 56px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    border-top: 1px solid var(--line);
+}
+
+.toc {
+    flex: 0 0 200px;
+    position: sticky;
+    top: 110px;
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+}
+.tocLabel {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+.tocItem {
+    text-align: left;
+    background: none;
+    border: 0;
+    border-left: 2px solid transparent;
+    padding: 6px 0 6px 12px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--muted);
+    cursor: pointer;
+}
+.tocItem:hover { color: var(--ink); }
+.tocActive { color: var(--ink); font-weight: 700; border-left-color: var(--accent); }
+
+.profilArticle {
+    flex: 1 1 560px;
+    min-width: 0;
+    max-width: 720px;
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+.profilArticle p { margin: 0; font-size: 18px; line-height: 1.75; }
+.articleSection { display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 110px; }
+.articleSection h2 {
+    margin: 16px 0 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1.05;
+    text-wrap: balance;
+}
+.articleSection h3 { margin: 12px 0 0; font-size: 20px; font-weight: 700; }
+.profilBlock { display: flex; flex-direction: column; gap: 22px; }
+
+/* Image d'une section : sur toute la largeur de la colonne, jamais flottante. */
+.profilFigure { margin: 6px 0; }
+.profilFigure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #E4E1D8;
+}
+
+.wikiSource { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+
+@media screen and (max-width: 720px) {
+    .profilTop, .profilBody { padding-left: 16px; padding-right: 16px; }
+    .toc { position: static; flex: 1 1 100%; padding-top: 24px; max-height: none; }
+    .profilArticle p { font-size: 17px; }
 }

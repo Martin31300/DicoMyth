@@ -1,0 +1,33 @@
+// Réduit les images des cartes de l'arbre.
+// Les cartes s'affichent en 160×120 px, mais beaucoup d'images de data.json sont des ORIGINAUX de plusieurs Mo
+// (jusqu'à 8 Mo) : le navigateur doit les télécharger et les décoder en entier, d'où le lag quand on déplace l'arbre.
+// Wikimedia sait fournir la même image en plus petit : on demande simplement cette version réduite.
+// data.json n'est PAS modifié : la conversion se fait à l'affichage, et les autres sites sont laissés tels quels.
+
+// Largeur demandée. Wikimedia n'accepte que des largeurs standard (330, 500, 960, 1280...), sinon erreur 400.
+// 500 px = net même en zoomant, pour ~30-60 Ko par image au lieu de plusieurs Mo.
+const CARD_WIDTH = 500;
+
+const WIKIMEDIA = "https://upload.wikimedia.org/wikipedia/";
+
+export function cardThumb(url: string | undefined): string | undefined {
+  // Pas d'image (vide) : on ne met pas d'attribut src du tout. Un src="" ferait retélécharger la page entière.
+  if (!url) return undefined;
+  if (!url.startsWith(WIKIMEDIA)) return url; // autre site : inchangé
+
+  // Cas 1 : c'est déjà une miniature ".../thumb/a/ab/Nom.jpg/800px-Nom.jpg" -> on ne fait que changer la largeur,
+  // et seulement si elle est plus grande que celle voulue.
+  const thumb = url.match(/^(.*\/)(\d+)px-([^/]+)$/);
+  if (url.includes("/thumb/") && thumb) {
+    return Number(thumb[2]) > CARD_WIDTH ? `${thumb[1]}${CARD_WIDTH}px-${thumb[3]}` : url;
+  }
+
+  // Cas 2 : l'original ".../commons/2/20/Nom.jpg" -> ".../commons/thumb/2/20/Nom.jpg/500px-Nom.jpg".
+  const m = url.match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/([0-9a-f]\/[0-9a-f]{2})\/([^/?#]+)$/i);
+  if (!m) return url;
+  const [, base, hash, file] = m;
+  const ext = file.split(".").pop()?.toLowerCase() ?? "";
+  if (["jpg", "jpeg", "png", "webp"].includes(ext)) return `${base}/thumb/${hash}/${file}/${CARD_WIDTH}px-${file}`;
+  if (ext === "svg") return `${base}/thumb/${hash}/${file}/${CARD_WIDTH}px-${file}.png`; // un SVG est converti en PNG
+  return url; // gif, tif, pdf... : on ne s'y risque pas, l'image reste telle quelle
+}

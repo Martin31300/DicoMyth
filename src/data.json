@@ -3756,7 +3756,7 @@
                     "targetHandle": "left"
                 }
             ],
-            "image": "",
+            "image": "casque",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Fille de pélops"
@@ -3783,8 +3783,8 @@
                     "sourceHandle": "left",
                     "targetHandle": "right"
                 }],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sthenelos_bandaging_the_wounded_finger_of_Diomedes._Ink_draw_Wellcome_V0015940.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sthenelos_bandaging_the_wounded_finger_of_Diomedes._Ink_draw_Wellcome_V0015940.jpg",
             "description": "",
             "descriptionCard": "Roi de Mycènes"
         },
@@ -3798,7 +3798,7 @@
                     "sourceHandle": "right",
                     "targetHandle": "left"
                 }],
-            "image": "",
+            "image": "casque",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Roi de Mycènes"
@@ -3825,7 +3825,7 @@
                     "sourceHandle": "left",
                     "targetHandle": "right"
                 }],
-            "image": "",
+            "image": "casque",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Fille de pélops"
@@ -3836,8 +3836,8 @@
             "x": 10600,
             "y": 3300,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Erymanthian_Boar_Louvre_G17_n2.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/58/Erymanthian_Boar_Louvre_G17_n2.jpg",
             "description": "",
             "descriptionCard": "Roi de d'Argolide"
         },
@@ -3851,8 +3851,8 @@
                     "sourceHandle": "right",
                     "targetHandle": "left"
                 }],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
             "description": "",
             "descriptionCard": "Roi de Mycènes"
         },
@@ -3901,8 +3901,8 @@
             "x": 10100,
             "y": 3000,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tiepolo_-_Diana_and_Actaeon%2C_1743-44.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/77/Paisaje_con_diana_y_acteon.jpg",
             "description": "",
             "descriptionCard": "Dévoré par ses chiens"
         },
@@ -3912,7 +3912,7 @@
             "x": 9800,
             "y": 3000,
             "targets": ["Laïos"],
-            "image": "",
+            "image": "casque",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Roi de Thèbes"
@@ -3991,8 +3991,8 @@
                     "sourceHandle": "bottom",
                     "targetHandle": "top"
                 }],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cabanel_Oedipus_Separating_from_Jocasta.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cabanel_Oedipus_Separating_from_Jocasta.jpg",
             "description": "",
             "descriptionCard": "Descendante des spartes"
         },
@@ -4006,8 +4006,8 @@
                     "sourceHandle": "right",
                     "targetHandle": "left"
                 }],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/IngresOdipusAndSphinx.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fran%C3%A7ois-Xavier_Fabre_-_Oedipus_and_the_Sphinx.jpg",
             "description": "",
             "descriptionCard": ""
         },
@@ -4029,8 +4029,8 @@
             "x": 9700,
             "y": 3900,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Oedipus_Cursing_His_Son%2C_Polynices_A15036.jpg/3840px-Oedipus_Cursing_His_Son%2C_Polynices_A15036.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Oedipus_Cursing_His_Son%2C_Polynices_A15036.jpg/3840px-Oedipus_Cursing_His_Son%2C_Polynices_A15036.jpg",
             "description": "",
             "descriptionCard": ""
         },
@@ -4040,8 +4040,8 @@
             "x": 9900,
             "y": 3900,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Benjamin-Constant_Antigone_au_chevet_de_Polynice_%282007_6_1%29.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/45/Benjamin-Constant_Antigone_au_chevet_de_Polynice_%282007_6_1%29.jpg",
             "description": "",
             "descriptionCard": ""
         },
@@ -4051,8 +4051,8 @@
             "x": 10100,
             "y": 3900,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tydeus_Ismene_Louvre_E640.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tydeus_Ismene_Louvre_E640.jpg",
             "description": "",
             "descriptionCard": ""
         },
@@ -4062,8 +4062,8 @@
             "x": 10300,
             "y": 3900,
             "targets": [],
-            "image": "",
-            "imageProfil": "",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/S%C3%A9bastien_Norblin_Antigone_et_Polynice.JPG",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Plague_of_Thebes.jpg",
             "description": "",
             "descriptionCard": ""
         }

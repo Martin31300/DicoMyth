@@ -1,4 +1,4 @@
-import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowInstance } from 'reactflow';
+import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowInstance, Viewport } from 'reactflow';
 import CustomNode from '../Components/CardArbre';
 import UnionNode from '../Components/UnionNode';
 import { useNavigate } from 'react-router-dom';
@@ -28,6 +28,17 @@ function getPartnersLabel(node: (typeof arbreNodes)[number]): string {
         .map((target) => target.slice('Union-'.length, target.lastIndexOf('-')))
         .filter((name, i, arr) => arr.indexOf(name) === i);
     return partners.length > 0 ? `avec ${partners.join(', ')}` : '';
+}
+
+const VIEWPORT_STORAGE_KEY = 'arbre-viewport';
+
+function getStoredViewport(): Viewport | undefined {
+    try {
+        const raw = sessionStorage.getItem(VIEWPORT_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : undefined;
+    } catch {
+        return undefined
+    }
 }
 
 function Arbre() {
@@ -71,13 +82,19 @@ function Arbre() {
         setSearchTerm('');
     };
 
-    console.log('Nombre de nodes :', nodes.length);
-
     const onNodeClick: NodeMouseHandler = (_, node) => {
         if ((node as NodeData).data?.heroId && (node as NodeData).id !== 'Union') {
             navigate(`/profilHero/${(node as NodeData).data.heroId}`);
         }
     };
+
+    const onMoveEnd = (_: unknown, viewport: Viewport) => {
+        try {
+            sessionStorage.setItem(VIEWPORT_STORAGE_KEY, JSON.stringify(viewport))
+        } catch {
+            // sessionStorage indisponible, on ignore
+        }
+    }
 
     return (
         <div style={{ width: '100vw', height: '100vh', position: 'relative' }}>
@@ -112,6 +129,8 @@ function Arbre() {
                 panOnScroll
                 zoomActivationKeyCode="Alt"
                 onInit={(instance) => { reactFlowInstance.current = instance; }}
+                defaultViewport={getStoredViewport()}
+                onMoveEnd={onMoveEnd}
             >
                 <Background />
                 <Controls />
