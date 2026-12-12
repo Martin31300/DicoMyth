@@ -4,7 +4,7 @@
 
 import data from "../data.json";
 
-type Raw = { id: string; name: string; type?: string; targets?: (string | { target: string })[] };
+type Raw = { id: string; name: string; type?: string; targets?: (string | { target: string; relation?: string })[] };
 export type Relative = { name: string; id: string };
 export type Family = { parents: Relative[]; partners: Relative[]; children: Relative[] };
 
@@ -12,6 +12,9 @@ const heroes = data.heroes as unknown as Raw[];
 const canon = (s: string) => s.replace(/\s+/g, " ").trim();
 const isUnion = (n: Raw) => n.type === "union";
 const targetsOf = (n: Raw) => (n.targets ?? []).map((t) => (typeof t === "string" ? t : t.target));
+// Un lien direct entre deux personnes est « parent -> enfant », sauf s'il est marqué "relation": "partner" dans data.json (couple).
+const isPartnerLink = (from: Raw, to: string) =>
+  (from.targets ?? []).some((t) => typeof t !== "string" && t.target === to && t.relation === "partner");
 
 const byName = new Map(heroes.map((h) => [h.name, h]));
 
@@ -56,6 +59,8 @@ export function getFamily(name: string): Family {
           const child = byName.get(c);
           if (child && !isUnion(child)) children.push(child);
         }
+      } else if (isPartnerLink(node, t)) {
+        partners.push(target);
       } else {
         children.push(target);
       }
@@ -64,6 +69,8 @@ export function getFamily(name: string): Family {
     for (const src of incoming.get(node.name) ?? []) {
       if (isUnion(src)) {
         for (const p of incoming.get(src.name) ?? []) if (!isUnion(p)) parents.push(p);
+      } else if (isPartnerLink(src, node.name)) {
+        partners.push(src);
       } else {
         parents.push(src);
       }

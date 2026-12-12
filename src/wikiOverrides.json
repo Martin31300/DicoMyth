@@ -1,12 +1,50 @@
 {
-  "Héspérides": { "title": "Hespérides" },
-  "Élèctre": { "title": "Électre" },
-  "Céos": { "title": "Céos (Titan)" },
-  "Phébé": { "title": "Phébé (Titanide)" },
-  "Renard de Temesse": { "title": "Renard de Teumesse" },
-  "Thetys": { "title": "Téthys (mythologie)" },
-  "Pallas": { "title": "Pallas (Titan)" },
-  "Sphynx": { "title": "Sphinx" },
-  "Sémélée": { "title": "Sémélé" },
-  "Galatée": { "title": "Galatée (Néréide)" }
+  "Héspérides": {
+    "title": "Hespérides"
+  },
+  "Élèctre": {
+    "title": "Électre"
+  },
+  "Céos": {
+    "title": "Céos (Titan)"
+  },
+  "Phébé": {
+    "title": "Phébé (Titanide)"
+  },
+  "Renard de Temesse": {
+    "title": "Renard de Teumesse"
+  },
+  "Thetys": {
+    "title": "Téthys (mythologie)"
+  },
+  "Pallas": {
+    "title": "Pallas (Titan)"
+  },
+  "Sphynx": {
+    "title": "Sphinx"
+  },
+  "Sémélée": {
+    "title": "Sémélé"
+  },
+  "Galatée": {
+    "title": "Galatée (Néréide)"
+  },
+  "Tantale": {
+    "title": "Tantale fils de Zeus"
+  },
+  "Dioné": {
+    "title": "Dioné (Hyade)"
+  },
+  "Eurynomé": {
+    "title": "Eurynomé (Océanide)"
+  },
+  "Hélène": {
+    "title": "Hélène (mythologie)"
+  },
+  "Maïa": {
+    "title": "Maïa (Pléiade)"
+  },
+  "Antiope": {
+    "title": "Antiope (Amazone)"
+  }
 }

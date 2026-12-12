@@ -1,22 +1,6 @@
 {
     "heroes": [
         {
-            "id": "1",
-            "name": "Zeus",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
-            "imageProfil": "https://m.media-amazon.com/images/I/91aMGpifIRL._AC_UF1000,1000_QL80_.jpg",
-            "description": "Zeus est le roi des dieux de l'Olympe, maître du ciel et du tonnerre. Fils de Cronos et Rhéa, il a renversé son père pour instaurer l'ordre divin. Connu pour ses nombreuses aventures amoureuses, il est le père de nombreux dieux et héros.",
-            "descriptionCard": "Dieu du tonnerre, roi de l'Olympe"
-        },
-        {
-            "id": "2",
-            "name": "Héra",
-            "image": "https://unebrevehistoiredart.com/wp-content/uploads/2020/11/junon-iris-et-flore-francois-lemoyne-xvii-xviii.jpg",
-            "imageProfil": "https://mythologica.fr/grec/pic/junon_tiepolo.jpg",
-            "description": "Héra est la déesse du mariage et de la famille, épouse et sœur de Zeus. Elle est souvent représentée comme une figure majestueuse, couronnée d'un diadème. Protectrice des femmes mariées, elle est connue pour sa jalousie envers les amantes de Zeus.",
-            "descriptionCard": "Déesse du mariage "
-        },
-        {
             "id": "3",
             "name": "  Poséidon  ",
             "type": "EnTrop",
@@ -50,6 +34,16 @@
                 },
                 {
                     "target": "Union-Amphitrite-Poséidon",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Gaïa-Poséidon",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Déméter-Poséidon",
                     "sourceHandle": "right",
                     "targetHandle": "left"
                 },
@@ -108,62 +102,6 @@
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg/1920px-Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg",
             "description": "Artémis est la déesse de la chasse, de la nature sauvage et de la lune. Fille de Zeus et de Léto, et sœur jumelle d'Apollon, elle est souvent représentée avec un arc et des flèches. Elle est la protectrice des jeunes filles et des animaux.",
             "descriptionCard": "Déesse de la chasse, nature accouchement"
-        },
-        {
-            "id": "7",
-            "name": "Arès",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Head_Ares_Glyptothek_Munich_212.jpg/1280px-Head_Ares_Glyptothek_Munich_212.jpg",
-            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Venus_and_Mars.jpg/2880px-Venus_and_Mars.jpg",
-            "description": "Arès est le dieu de la guerre, fils de Zeus et d'Héra. Il incarne la brutalité et la violence des combats. Souvent représenté en armure, il est moins vénéré que d'autres dieux en raison de son tempérament belliqueux.",
-            "descriptionCard": "Dieu de la guerre"
-        },
-        {
-            "id": "8",
-            "name": "Aphrodite",
-            "image": "https://d.newsweek.com/en/full/820267/gettyimages-76063375.jpg",
-            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ivan_Konstantinovich_Aivazovsky_-_The_birth_of_Aphrodite%2C_1887.jpg/1920px-Ivan_Konstantinovich_Aivazovsky_-_The_birth_of_Aphrodite%2C_1887.jpg",
-            "description": "Aphrodite est la déesse de l'amour, de la beauté et du désir. Née de l'écume de la mer, elle est souvent représentée nue ou légèrement vêtue. Elle a le pouvoir de susciter l'amour et la passion chez les dieux et les mortels.",
-            "descriptionCard": "Déesse de l'amour et sexualité"
-        },
-        {
-            "id": "9",
-            "name": "Hermès",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Tiepolo%2C_Giovanni_-_Deckenfresko_im_Treppenhaus_der_W%C3%BCrzburger_Residenz_-_Detail_Merkur_%28photo%29.jpg",
-            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Francesco_Albani_001.jpg",
-            "description": "Hermès est le messager des dieux, dieu du commerce, des voyageurs et des voleurs. Fils de Zeus et de Maïa, il est souvent représenté avec des sandales ailées et un caducée. Il guide les âmes vers le monde souterrain.",
-            "descriptionCard": "Dieu messagé, voleur"
-        },
-        {
-            "id": "10",
-            "name": "Héphaïstos",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rubens_-_Vulcano_forjando_los_rayos_de_J%C3%BApiter.jpg/800px-Rubens_-_Vulcano_forjando_los_rayos_de_J%C3%BApiter.jpg",
-            "imageProfil": "",
-            "description": "Héphaïstos est le dieu du feu, de la forge et des volcans. Fils de Zeus et d'Héra, il est le forgeron des dieux, créant des armes et des armures divines. Malgré sa laideur, il est marié à Aphrodite.",
-            "descriptionCard": "Dieu du feu, des forgerons"
-        },
-        {
-            "id": "11",
-            "name": "Déméter",
-            "image": "https://www.divinites.com/images/header/xl/demeter.jpg",
-            "imageProfil": "",
-            "description": "Déméter est la déesse de l'agriculture, des moissons et de la fertilité. Sœur de Zeus, elle est la mère de Perséphone. Son chagrin lors de l'enlèvement de sa fille par Hadès explique les saisons.",
-            "descriptionCard": "Déesse de l'agriculture"
-        },
-        {
-            "id": "12",
-            "name": "Hadès",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hades_Altemps_Inv8584.jpg/1280px-Hades_Altemps_Inv8584.jpg",
-            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Parc_de_Versailles%2C_Bosquet_de_la_colonnade%2C_Enl%C3%A8vement_de_Proserpine_par_Pluton%2C_Fran%C3%A7ois_Girardon_05.jpg/2560px-Parc_de_Versailles%2C_Bosquet_de_la_colonnade%2C_Enl%C3%A8vement_de_Proserpine_par_Pluton%2C_Fran%C3%A7ois_Girardon_05.jpg",
-            "description": "Hadès est le dieu des enfers et des morts. Frère de Zeus et de Poséidon, il règne sur le monde souterrain. Il est souvent représenté avec Cerbère, le chien à trois têtes, gardien des enfers.",
-            "descriptionCard": "Dieu des enfers"
-        },
-        {
-            "id": "13",
-            "name": "Perséphone",
-            "image": "https://unebrevehistoiredart.com/wp-content/uploads/2020/09/img_0125.jpg",
-            "imageProfil": "",
-            "description": "Perséphone est la déesse du printemps et reine des enfers. Fille de Déméter, elle a été enlevée par Hadès. Son séjour annuel aux enfers symbolise le cycle des saisons.",
-            "descriptionCard": "Déesse des enfers"
         },
         {
             "id": "14",
@@ -3889,7 +3827,14 @@
             "name": "Héraclès",
             "x": 11100,
             "y": 3600,
-            "targets": [],
+            "targets": [
+                {
+                    "target": "Hébé ",
+                    "sourceHandle": "right",
+                    "targetHandle": "left",
+                    "relation": "partner"
+                }
+            ],
             "image": "",
             "imageProfil": "",
             "description": "",
@@ -4066,6 +4011,643 @@
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Plague_of_Thebes.jpg",
             "description": "",
             "descriptionCard": ""
+        },
+        {
+            "id": "239",
+            "name": " Gaïa ",
+            "x": 12500,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Gaïa-Poséidon",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/S%C3%A9bastien_Norblin_Antigone_et_Polynice.JPG",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Plague_of_Thebes.jpg",
+            "description": "",
+            "descriptionCard": ""
+        },
+        {
+            "id": "Union57",
+            "name": "Union-Gaïa-Poséidon",
+            "type": "union",
+            "x": 12300,
+            "y": 1870,
+            "targets": [
+                "Charybde"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "240",
+            "name": "Charybde",
+            "x": 12300,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Charybde_et_Scylla.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Tempête"
+        },
+        {
+            "id": "11",
+            "name": "Déméter",
+            "x": 12900,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Déméter-Poséidon",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                },
+                {
+                    "target": "Union-Déméter-Iasion",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                },
+                {
+                    "target": "Union-Déméter-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "https://www.divinites.com/images/header/xl/demeter.jpg",
+            "imageProfil": "",
+            "description": "Déméter est la déesse de l'agriculture, des moissons et de la fertilité. Sœur de Zeus, elle est la mère de Perséphone. Son chagrin lors de l'enlèvement de sa fille par Hadès explique les saisons.",
+            "descriptionCard": "Déesse de l'agriculture"
+        },
+        {
+            "id": "Union58",
+            "name": "Union-Déméter-Poséidon",
+            "type": "union",
+            "x": 12750,
+            "y": 1870,
+            "targets": [
+                "Arion"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "241",
+            "name": "Arion",
+            "x": 12550,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Déméter-Poséidon",
+                    "sourceHandle": "top",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "casque",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": ""
+        },
+        {
+            "id": "1",
+            "name": "Zeus",
+            "x": 13600,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Antiope-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                },
+                "Tantale",
+                {
+                    "target": "Union-Déméter-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                },
+                {
+                    "target": "Union-Héra-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Eurynomé-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Léda-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Maïa-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Danaé-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
+                    "target": "Union-Callisto-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
+            "imageProfil": "https://m.media-amazon.com/images/I/91aMGpifIRL._AC_UF1000,1000_QL80_.jpg",
+            "description": "Zeus est le roi des dieux de l'Olympe, maître du ciel et du tonnerre. Fils de Cronos et Rhéa, il a renversé son père pour instaurer l'ordre divin. Connu pour ses nombreuses aventures amoureuses, il est le père de nombreux dieux et héros.",
+            "descriptionCard": "Dieu du tonnerre, roi de l'Olympe"
+        },
+        {
+            "id": "12",
+            "name": "Hadès",
+            "x": 13385,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Perséphone",
+                    "sourceHandle": "right",
+                    "targetHandle": "left",
+                    "relation": "partner"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hades_Altemps_Inv8584.jpg/1280px-Hades_Altemps_Inv8584.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Parc_de_Versailles%2C_Bosquet_de_la_colonnade%2C_Enl%C3%A8vement_de_Proserpine_par_Pluton%2C_Fran%C3%A7ois_Girardon_05.jpg/2560px-Parc_de_Versailles%2C_Bosquet_de_la_colonnade%2C_Enl%C3%A8vement_de_Proserpine_par_Pluton%2C_Fran%C3%A7ois_Girardon_05.jpg",
+            "description": "Hadès est le dieu des enfers et des morts. Frère de Zeus et de Poséidon, il règne sur le monde souterrain. Il est souvent représenté avec Cerbère, le chien à trois têtes, gardien des enfers.",
+            "descriptionCard": "Dieu des enfers"
+        },
+        {
+            "id": "13",
+            "name": "Perséphone",
+            "x": 13585,
+            "y": 2100,
+            "targets": [],
+            "image": "https://unebrevehistoiredart.com/wp-content/uploads/2020/09/img_0125.jpg",
+            "imageProfil": "",
+            "description": "Perséphone est la déesse du printemps et reine des enfers. Fille de Déméter, elle a été enlevée par Hadès. Son séjour annuel aux enfers symbolise le cycle des saisons.",
+            "descriptionCard": "Déesse des enfers"
+        },
+        {
+            "id": "242",
+            "name": "Iasion",
+            "x": 12650,
+            "y": 1500,
+            "targets": [
+                {
+                    "target": "Union-Déméter-Iasion",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "casque",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Le semeur"
+        },
+        {
+            "id": "Union59",
+            "name": "Union-Déméter-Iasion",
+            "type": "union",
+            "x": 12850,
+            "y": 1650,
+            "targets": [
+                {
+                    "target": "Ploutos",
+                    "sourceHandle": "right",
+                    "targetHandle": "top"
+                }
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "243",
+            "name": "Ploutos",
+            "x": 12750,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/NAMA_Ploutos.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "La richesse"
+        },
+        {
+            "id": "244",
+            "name": "Antiope (Thèbes)",
+            "x": 13150,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Antiope-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Antoine_Watteau_055.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Fille du fleuve Asopos"
+        },
+        {
+            "id": "Union60",
+            "name": "Union-Antiope-Zeus",
+            "type": "union",
+            "x": 13345,
+            "y": 1870,
+            "targets": [],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "245",
+            "name": "Dioné",
+            "x": 12950,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Dioné-Tantale",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "casque",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Hyade"
+        },
+        {
+            "id": "Union61",
+            "name": "Union-Dioné-Tantale",
+            "type": "union",
+            "x": 13135,
+            "y": 2170,
+            "targets": [],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "246",
+            "name": "Tantale",
+            "x": 13185,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Dioné-Tantale",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Le_festin_donn%C3%A9_aux_dieux_par_Tantale_Hugues_Taraval.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Roi de Phrygie"
+        },
+        {
+            "id": "Union62",
+            "name": "Union-Déméter-Zeus",
+            "type": "union",
+            "x": 13095,
+            "y": 1870,
+            "targets": [
+                "Perséphone"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "2",
+            "name": "Héra",
+            "x": 14250,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Héra-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                },
+                "Héphaïstos"
+            ],
+            "image": "https://unebrevehistoiredart.com/wp-content/uploads/2020/11/junon-iris-et-flore-francois-lemoyne-xvii-xviii.jpg",
+            "imageProfil": "https://mythologica.fr/grec/pic/junon_tiepolo.jpg",
+            "description": "Héra est la déesse du mariage et de la famille, épouse et sœur de Zeus. Elle est souvent représentée comme une figure majestueuse, couronnée d'un diadème. Protectrice des femmes mariées, elle est connue pour sa jalousie envers les amantes de Zeus.",
+            "descriptionCard": "Déesse du mariage "
+        },
+        {
+            "id": "7",
+            "name": "Arès",
+            "x": 14110,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Head_Ares_Glyptothek_Munich_212.jpg/1280px-Head_Ares_Glyptothek_Munich_212.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Venus_and_Mars.jpg/2880px-Venus_and_Mars.jpg",
+            "description": "Arès est le dieu de la guerre, fils de Zeus et d'Héra. Il incarne la brutalité et la violence des combats. Souvent représenté en armure, il est moins vénéré que d'autres dieux en raison de son tempérament belliqueux.",
+            "descriptionCard": "Dieu de la guerre"
+        },
+        {
+            "id": "10",
+            "name": "Héphaïstos",
+            "x": 14280,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rubens_-_Vulcano_forjando_los_rayos_de_J%C3%BApiter.jpg/800px-Rubens_-_Vulcano_forjando_los_rayos_de_J%C3%BApiter.jpg",
+            "imageProfil": "",
+            "description": "Héphaïstos est le dieu du feu, de la forge et des volcans. Fils de Zeus et d'Héra, il est le forgeron des dieux, créant des armes et des armures divines. Malgré sa laideur, il est marié à Aphrodite.",
+            "descriptionCard": "Dieu du feu, des forgerons"
+        },
+        {
+            "id": "Union63",
+            "name": "Union-Héra-Zeus",
+            "type": "union",
+            "x": 13995,
+            "y": 1870,
+            "targets": [
+                "Ilithye",
+                "Hébé",
+                "Arès"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "247",
+            "name": "Eurynomé",
+            "x": 14500,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Eurynomé-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%2825%29_Flaxman_Ilias_1795%2C_Zeichnung_1793%2C_181_x_252.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Océanide (divinité primordiale)"
+        },
+        {
+            "id": "Union64",
+            "name": "Union-Eurynomé-Zeus",
+            "type": "union",
+            "x": 14445,
+            "y": 1870,
+            "targets": [
+                "Les Charites"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "248",
+            "name": "Léda",
+            "x": 14800,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Léda-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Francis_Derwent_Wood_-_Leda.jpg/1280px-Francis_Derwent_Wood_-_Leda.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Fille de Thestios, roi d'Étolie"
+        },
+        {
+            "id": "Union65",
+            "name": "Union-Léda-Zeus",
+            "type": "union",
+            "x": 14730,
+            "y": 1870,
+            "targets": [
+                "Castor et Pollux",
+                "Hélène"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "249",
+            "name": "Ilithye",
+            "x": 13770,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Amphora_birth_Athena_Louvre_F32.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Accouchement"
+        },
+        {
+            "id": "250",
+            "name": "Hébé",
+            "x": 13940,
+            "y": 2100,
+            "targets": [],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Statue-Orsay-20.jpg/960px-Statue-Orsay-20.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Jeunesse"
+        },
+        {
+            "id": "251",
+            "name": "Les Charites",
+            "x": 14450,
+            "y": 2100,
+            "targets": [],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Three_Graces_Louvre_Ma287.jpg/1280px-Three_Graces_Louvre_Ma287.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Les trois Grâces"
+        },
+        {
+            "id": "252",
+            "name": "Castor et Pollux",
+            "x": 14620,
+            "y": 2100,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Grupo_de_San_Ildefonso_%28Museo_del_Prado%29_03.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Les Dioscures"
+        },
+        {
+            "id": "253",
+            "name": "Hélène",
+            "x": 14790,
+            "y": 2100,
+            "targets": [],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Antonio_Canova-Helen_of_Troy-Victoria_and_Albert_Museum.jpg/1280px-Antonio_Canova-Helen_of_Troy-Victoria_and_Albert_Museum.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Hélène de Troie"
+        },
+        {
+            "id": "8",
+            "name": "Aphrodite",
+            "x": 14990,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Aphrodite-Hermès",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "https://d.newsweek.com/en/full/820267/gettyimages-76063375.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ivan_Konstantinovich_Aivazovsky_-_The_birth_of_Aphrodite%2C_1887.jpg/1920px-Ivan_Konstantinovich_Aivazovsky_-_The_birth_of_Aphrodite%2C_1887.jpg",
+            "description": "Aphrodite est la déesse de l'amour, de la beauté et du désir. Née de l'écume de la mer, elle est souvent représentée nue ou légèrement vêtue. Elle a le pouvoir de susciter l'amour et la passion chez les dieux et les mortels.",
+            "descriptionCard": "Déesse de l'amour et sexualité"
+        },
+        {
+            "id": "9",
+            "name": "Hermès",
+            "x": 15220,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Aphrodite-Hermès",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Tiepolo%2C_Giovanni_-_Deckenfresko_im_Treppenhaus_der_W%C3%BCrzburger_Residenz_-_Detail_Merkur_%28photo%29.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Francesco_Albani_001.jpg",
+            "description": "Hermès est le messager des dieux, dieu du commerce, des voyageurs et des voleurs. Fils de Zeus et de Maïa, il est souvent représenté avec des sandales ailées et un caducée. Il guide les âmes vers le monde souterrain.",
+            "descriptionCard": "Dieu messagé, voleur"
+        },
+        {
+            "id": "254",
+            "name": "Maïa",
+            "x": 15100,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Maïa-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hermes_Maia_Staatliche_Antikensammlungen_2304.jpg/1920px-Hermes_Maia_Staatliche_Antikensammlungen_2304.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Aînée des Pléiades"
+        },
+        {
+            "id": "Union66",
+            "name": "Union-Maïa-Zeus",
+            "type": "union",
+            "x": 15030,
+            "y": 1870,
+            "targets": [
+                "Hermès"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "255",
+            "name": "Danaé",
+            "x": 15400,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Danaé-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dana%C3%AB.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Mortelle"
+        },
+        {
+            "id": "Union67",
+            "name": "Union-Danaé-Zeus",
+            "type": "union",
+            "x": 15330,
+            "y": 1870,
+            "targets": [
+                "Persée "
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "256",
+            "name": "Callisto",
+            "x": 15700,
+            "y": 1800,
+            "targets": [
+                {
+                    "target": "Union-Callisto-Zeus",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fran%C3%A7ois_Boucher_-_La_Nymphe_Callisto%2C_s%C3%A9duite_par_Jupiter_sous_les_traits_de_Diane_%281759%29.jpg/1920px-Fran%C3%A7ois_Boucher_-_La_Nymphe_Callisto%2C_s%C3%A9duite_par_Jupiter_sous_les_traits_de_Diane_%281759%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Nymphe"
+        },
+        {
+            "id": "Union68",
+            "name": "Union-Callisto-Zeus",
+            "type": "union",
+            "x": 15630,
+            "y": 1870,
+            "targets": [
+                "Arcas"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "257",
+            "name": "Arcas",
+            "x": 15600,
+            "y": 2100,
+            "targets": [],
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ricci_-_ARCAS_AND_CALLISTO%2C_lot.9.jpg/1280px-Ricci_-_ARCAS_AND_CALLISTO%2C_lot.9.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Roi d'Arcadie"
+        },
+        {
+            "id": "Union69",
+            "name": "Union-Aphrodite-Hermès",
+            "type": "union",
+            "x": 15175,
+            "y": 2170,
+            "targets": [],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "258",
+            "name": " Persée ",
+            "x": 15410,
+            "y": 2100,
+            "targets": [],
+            "image": "https://www.divinites.com/images/header/xl/persee-gorgone.jpg",
+            "imageProfil": "https://www.meisterdrucke.fr/kunstwerke/1260px/Sebastiano%20Ricci%20-%20Perseus%20and%20Medusa%20-%20%28MeisterDrucke-187565%29.jpg",
+            "description": "",
+            "descriptionCard": ""
+        },
+        {
+            "id": "259",
+            "name": "Hébé ",
+            "x": 11350,
+            "y": 3600,
+            "targets": [],
+            "image": "casque",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Jeunesse"
         }
     ]
 }
