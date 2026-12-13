@@ -1,6 +1,6 @@
 import "./CardArbre.css"
 import { Handle, Position } from 'reactflow';
-import { cardThumb } from "../../lib/thumb";
+import { cardThumb, hasPhoto } from "../../lib/thumb";
 
 export interface heroCard {
     id: string,
@@ -28,7 +28,7 @@ const CustomNode = ({ data }: custumNodeProps) => {
     return (
         <div className="DivCardArbre">
             {/* cardThumb : version réduite des images Wikimedia ; lazy + async : ne bloquent pas l'affichage */}
-            <img src={cardThumb(data.image)} alt={data.name} className="ImgCardArbre" loading="lazy" decoding="async" onError={(e) => { if (data.image && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
+            <img src={cardThumb(data.image)} alt={data.name} className="ImgCardArbre" loading="lazy" decoding="async" onError={(e) => { if (hasPhoto(data.image) && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
             <h3 className="TitreCardArbre">{data.name}</h3>
             <p className="DescriptionArbre">{data.descriptionCard}</p>
 

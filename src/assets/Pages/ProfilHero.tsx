@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router";
 import data from "../../data.json";
 import { getWikiProfile, originalOf, type WikiProfile, type WikiImage } from "../../lib/wiki";
 import { getFamily, type Relative } from "../../lib/family";
+import { hasPhoto } from "../../lib/thumb";
 import "./ProfilHero.css";
 
 type Hero = {
@@ -117,7 +118,7 @@ function ProfilHero() {
   const name = hero.name.trim();
   // Image principale : celle de Wikipédia. L'ancienne image de l'arbre ne sert que si Wikipédia n'en a pas.
   const portrait =
-    state.status === "done" ? profile?.leadImage || hero.imageProfil || hero.image || undefined : undefined;
+    state.status === "done" ? profile?.leadImage || (hasPhoto(hero.imageProfil) ? hero.imageProfil : undefined) || (hasPhoto(hero.image) ? hero.image : undefined) : undefined;
   const hasFamily = !!family && (family.parents.length + family.partners.length + family.children.length > 0);
   const [lead, ...moreIntro] = profile?.intro ?? [];
 

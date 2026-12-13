@@ -1,3 +1,4 @@
+import { cardThumb } from "../../lib/thumb";
 import "./HeroCard.css"
 
 type HeroCardProps = {
@@ -13,7 +14,7 @@ function HeroCard({ hero }: HeroCardProps) {
     return (
         <article className="case" id="CardHero">
 
-            <img className="imgCard" src={hero.image} alt={hero.name} />
+            <img className="imgCard" src={cardThumb(hero.image)} alt={hero.name} />
             <h3>{hero.name}</h3>
 
         </article>

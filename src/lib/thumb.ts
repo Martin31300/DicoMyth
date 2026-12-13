@@ -10,7 +10,15 @@ const CARD_WIDTH = 500;
 
 const WIKIMEDIA = "https://upload.wikimedia.org/wikipedia/";
 
+// Personnage sans photo : dans data.json on écrit "image": "casque" (ou on laisse vide) et on affiche le casque spartiate
+// déjà utilisé par les autres cases. Pour le changer, modifie simplement DEFAULT_IMAGE.
+export const DEFAULT_IMAGE =
+  "https://st3.depositphotos.com/31915596/33378/v/450/depositphotos_333784118-stock-illustration-spartan-logo-design-vector-template.jpg";
+export const NO_PHOTO = "casque";
+export const hasPhoto = (url: string | undefined): url is string => !!url && url.trim() !== NO_PHOTO;
+
 export function cardThumb(url: string | undefined): string | undefined {
+  if (!hasPhoto(url)) return DEFAULT_IMAGE; // vide ou "casque" : image par défaut
   // Pas d'image (vide) : on ne met pas d'attribut src du tout. Un src="" ferait retélécharger la page entière.
   if (!url) return undefined;
   if (!url.startsWith(WIKIMEDIA)) return url; // autre site : inchangé
