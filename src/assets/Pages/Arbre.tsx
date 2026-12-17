@@ -1,6 +1,7 @@
 import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowInstance, Viewport } from 'reactflow';
 import CustomNode from '../Components/CardArbre';
 import UnionNode from '../Components/UnionNode';
+import TitreArbre from '../Components/TitreArbre';
 import { useNavigate } from 'react-router-dom';
 import { useMemo, useRef, useState } from 'react';
 import { arbreNodes, arbreEdges } from '../../dataArbre';
@@ -49,6 +50,7 @@ function Arbre() {
     const nodeTypes = useMemo(() => ({
         custom: CustomNode,
         union: UnionNode,
+        titre: TitreArbre,
     }), []);
 
     const nodes = useMemo(
@@ -69,7 +71,7 @@ function Arbre() {
         if (!term) return [];
         return arbreNodes
             .filter((n) => typeof n.position.x === 'number' && typeof n.position.y === 'number')
-            .filter((n) => n.type !== 'union')
+            .filter((n) => n.type !== 'union' && n.type !== 'titre')
             .filter((n) => (n.data as { name: string }).name.trim().toLowerCase().includes(term))
             .slice(0, 8);
     }, [searchTerm]);
