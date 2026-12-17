@@ -46,21 +46,34 @@ function fitFontSize(name: string): number {
     return 8;
 }
 
+// Projecteur doré qui suit la souris : on mémorise la position du curseur (en % de la carte) dans deux variables CSS.
+// Le calcul se fait en pourcentage, donc il reste juste quel que soit le zoom de l'arbre.
+function suivreSouris(e: React.MouseEvent<HTMLDivElement>) {
+    const r = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty('--mx', `${((e.clientX - r.left) / r.width) * 100}%`);
+    e.currentTarget.style.setProperty('--my', `${((e.clientY - r.top) / r.height) * 100}%`);
+}
+
 const CustomNode = ({ data }: custumNodeProps) => {
     // sélecteur booléen : la carte ne se redessine que quand on franchit le seuil, pas à chaque molette
     const showDetails = useStore((s) => s.transform[2] >= ZOOM_DETAILS);
     return (
-        <div className="DivCardArbre" style={showDetails ? undefined : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <div className={showDetails ? "DivCardArbre" : "DivCardArbre CardDezoom"} onMouseMove={suivreSouris} style={showDetails ? undefined : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             {!showDetails && (
-                <span style={{ fontSize: fitFontSize(data.name), fontWeight: 700, lineHeight: 1.15, padding: '0 10px', textAlign: 'center', overflowWrap: 'normal' }}>
+                <span style={{ fontSize: fitFontSize(data.name), fontWeight: 700, lineHeight: 1.15, padding: '0 10px', textAlign: 'center', overflowWrap: 'normal', color: 'var(--dark-color)' }}>
                     {data.name.trim()}
                 </span>
             )}
             {showDetails && <>
             {/* cardThumb : version réduite des images Wikimedia ; lazy + async : ne bloquent pas l'affichage */}
-            <img src={cardThumb(data.image)} alt={data.name} className="ImgCardArbre" loading="lazy" decoding="async" onError={(e) => { if (hasPhoto(data.image) && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
-            <h3 className="TitreCardArbre">{data.name}</h3>
-            <p className="DescriptionArbre">{data.descriptionCard}</p>
+            <img src={cardThumb(data.image)} alt={data.name} className={"ImgCardArbre" + (hasPhoto(data.image) ? "" : " ImgSansPhoto")} loading="lazy" decoding="async" onError={(e) => { if (hasPhoto(data.image) && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
+            <span className="ProjecteurCardArbre" />
+            <span className="FiletCardArbre" />
+            {/* panneau de verre dépoli posé sur le bas de l'image */}
+            <div className="BarreCardArbre">
+                <h3 className="TitreCardArbre">{data.name}</h3>
+                {data.descriptionCard && <p className="DescriptionArbre">{data.descriptionCard}</p>}
+            </div>
             </>}
 
             <Handle type="source" position={Position.Right} id="right" />

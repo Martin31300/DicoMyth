@@ -34,13 +34,20 @@ export const arbreEdges = heroes.flatMap(h =>
     (h.targets || []).map(t => {
       const targetObj = typeof t === 'string' ? { target: t } : t;
   
+      const sourceHandle = 'sourceHandle' in targetObj ? targetObj.sourceHandle : 'bottom';
+      const targetHandle = 'targetHandle' in targetObj ? targetObj.targetHandle : 'top';
+      // Lien de couple (sortie/entrée par un côté) : la carte et l'union sont très proches (15 à 40 px). Avec l'écart
+      // par défaut (20 px de chaque côté) le trait n'a pas la place de tourner et fait des « nœuds » ; on le réduit.
+      const lienCouple = sourceHandle === 'left' || sourceHandle === 'right' || targetHandle === 'left' || targetHandle === 'right';
+
       return {
         id: `e${h.name}-${targetObj.target}`,
         source: h.name,
         target: targetObj.target,
         type: 'smoothstep',
-        sourceHandle: 'sourceHandle' in targetObj ? targetObj.sourceHandle : 'bottom',
-        targetHandle: 'targetHandle' in targetObj ? targetObj.targetHandle : 'top',
+        sourceHandle,
+        targetHandle,
+        ...(lienCouple ? { pathOptions: { offset: 4, borderRadius: 4 } } : {}),
       };
     })
   );

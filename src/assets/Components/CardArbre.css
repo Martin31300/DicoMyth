@@ -1,42 +1,165 @@
+/* Carte « noble » : fond noir, filet doré, titre en serif, image en couleur.
+   Au repos l'image est un peu assombrie ; au survol :
+   - un projecteur doré suit la souris sur la carte,
+   - l'image s'éclaircit et zoome lentement dans la direction du curseur,
+   - le filet doré se déploie et la bordure s'allume,
+   - le titre se décale légèrement et le sous-titre passe à l'or vif. */
 .DivCardArbre {
+    --mx: 50%;
+    --my: 40%;
+    position: relative;
     width: 160px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    background-color: var(--light-color);
+    height: 180px; /* hauteur fixe : même taille que la version dézoomée, l'agencement de l'arbre ne bouge pas */
+    border-radius: 14px;
     overflow: hidden;
+    isolation: isolate;
     text-align: center;
-    border: 2px solid #ddd;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-
+    background-color: #0e0d0b;
+    border: 1px solid rgba(194, 169, 95, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s, border-color 0.5s;
 }
 
 .DivCardArbre:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    border-color: rgba(194, 169, 95, 0.9);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), 0 0 22px rgba(194, 169, 95, 0.25);
 }
 
 .ImgCardArbre {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: 120px;
+    height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.2s ease;
+    filter: brightness(0.9) saturate(0.95);
+    transform-origin: var(--mx) var(--my); /* le zoom part du curseur */
+    transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.7s;
 }
 
-.ImgCardArbre:hover {
+.DivCardArbre:hover .ImgCardArbre {
     transform: scale(1.1);
+    filter: brightness(1) saturate(1.08);
+}
+
+/* carte dézoomée (nom seul) : fond clair, écriture foncée, comme avant */
+.CardDezoom {
+    background-color: var(--light-color);
+    border-color: #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* pas de dégradé noir sur les cartes dézoomées : il est réservé aux images */
+.CardDezoom::after {
+    display: none;
+}
+
+.CardDezoom:hover {
+    transform: none;
+    border-color: #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* personnage sans photo : le casque tient en entier sur fond crème */
+.ImgSansPhoto {
+    object-fit: contain;
+    padding: 14px 14px 56px;
+    background: var(--light-color);
+    filter: none;
+}
+
+.DivCardArbre:hover .ImgSansPhoto {
+    filter: none;
+}
+
+/* fondu vers le noir sous l'image, pour que le texte reste lisible */
+.DivCardArbre::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, transparent 55%, rgba(14, 13, 11, 0.6) 76%, rgba(14, 13, 11, 0.94) 98%);
+}
+
+/* projecteur doré qui suit la souris */
+.ProjecteurCardArbre {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(circle at var(--mx) var(--my), rgba(231, 205, 126, 0.34), transparent 55%);
+    mix-blend-mode: soft-light;
+    transition: opacity 0.5s;
+}
+
+.DivCardArbre:hover .ProjecteurCardArbre {
+    opacity: 1;
+}
+
+/* filet doré au-dessus du texte : court au repos, il se déploie au survol */
+.FiletCardArbre {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 58px;
+    z-index: 3;
+    height: 1px;
+    background: linear-gradient(90deg, #C2A95F, rgba(194, 169, 95, 0));
+    transform: scaleX(0.22);
+    transform-origin: left;
+    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.DivCardArbre:hover .FiletCardArbre {
+    transform: scaleX(1);
+}
+
+/* bloc de texte */
+.BarreCardArbre {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    z-index: 3;
+    text-align: left;
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.DivCardArbre:hover .BarreCardArbre {
+    transform: translateX(3px);
 }
 
 .TitreCardArbre {
-    font-size: 1rem;
-    font-weight: bold;
-    margin: 0.5rem 0;
-    color: var(--dark-color);
-    padding: 0 0.5rem;
+    font-family: var(--citation); /* DM Serif Display */
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.05;
+    margin: 0;
+    color: #f5f1e6;
 }
 
 .DescriptionArbre {
-    font-size: 12px;
-    margin: 0.2rem 0;
-    padding: 0 0.5rem;
+    font-size: 8.5px;
+    line-height: 1.3;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 5px 0 0;
+    color: #C2A95F;
+    transition: color 0.5s;
+    /* sous-titre limité à 2 lignes pour que le bloc reste compact */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.DivCardArbre:hover .DescriptionArbre {
+    color: #e7cd7e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .DivCardArbre, .ImgCardArbre, .BarreCardArbre, .FiletCardArbre, .ProjecteurCardArbre { transition: none; }
 }

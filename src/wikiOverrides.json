@@ -200,5 +200,54 @@
   },
   "Alcyone": {
     "title": "Alcyoné fille d'Eole"
+  },
+  "Thémisto": {
+    "title": "Thémisto (fille d'Hypsée)"
+  },
+  "Néphélé": {
+    "title": "Néphélé (épouse d'Athamas)"
+  },
+  "Éole": {
+    "title": "Éole fils d'Hellen"
+  },
+  "Phérès": {
+    "title": "Phérès fils de Créthée"
+  },
+  "Clymène (Néréide)": {
+    "title": "Clymène (Néréide)"
+  },
+  "Callirrhoé (fille de Scamandre)": {
+    "title": "Callirrhoé fille de Scamandre"
+  },
+  "Érichthonios (fils de Dardanos)": {
+    "title": "Érichthonios (fils de Dardanos)"
+  },
+  "Pandion I": {
+    "title": "Pandion fils d'Érichthonios"
+  },
+  "Pandion II": {
+    "title": "Pandion fils de Cécrops"
+  },
+  "Créuse": {
+    "title": "Créuse fille d'Érechthée"
+  },
+  "Hippolyte (fils de Thésée)": {
+    "title": "Hippolyte (fils de Thésée)"
+  },
+  "Philomèle": {
+    "title": "Philomèle et Procné"
+  },
+  "Procné": {
+    "title": "Philomèle et Procné"
+  },
+  "Odysseus": {
+    "title": "Ulysse"
+  },
+  "Arcisios": {
+    "title": "Arcesius",
+    "lang": "en"
+  },
+  "Céphale (époux de Procris)": {
+    "title": "Céphale et Procris"
   }
 }
