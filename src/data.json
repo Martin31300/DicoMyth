@@ -8299,7 +8299,7 @@
             "x": -6448,
             "y": 1900,
             "targets": [
-                " Ménécée "
+                "Ménécée"
             ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Death_Pentheus_Louvre_G445.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
@@ -8308,11 +8308,11 @@
         },
         {
             "id": "467",
-            "name": " Ménécée ",
+            "name": "Ménécée",
             "x": -6448,
             "y": 2200,
             "targets": [
-                " Créon ",
+                "Créon",
                 " Jocaste "
             ],
             "image": "casque",
@@ -8322,12 +8322,12 @@
         },
         {
             "id": "468",
-            "name": " Créon ",
+            "name": "Créon",
             "x": -6636,
             "y": 2500,
             "targets": [
-                " Ménécée (fils de Créon) ",
-                " Hémon "
+                "Ménécée (fils de Créon)",
+                "Hémon"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -8336,7 +8336,7 @@
         },
         {
             "id": "469",
-            "name": " Ménécée (fils de Créon) ",
+            "name": "Ménécée (fils de Créon)",
             "x": -6728,
             "y": 2800,
             "targets": [],
@@ -8347,7 +8347,7 @@
         },
         {
             "id": "470",
-            "name": " Hémon ",
+            "name": "Hémon",
             "x": -6544,
             "y": 2800,
             "targets": [],
@@ -8653,11 +8653,11 @@
         },
         {
             "id": "492",
-            "name": " Catrée ",
+            "name": "Catrée",
             "x": -5136,
             "y": 1900,
             "targets": [
-                " Aérope "
+                "Aérope"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -8727,7 +8727,7 @@
         },
         {
             "id": "497",
-            "name": " Aérope ",
+            "name": "Aérope",
             "x": -5256,
             "y": 2200,
             "targets": [
@@ -8761,7 +8761,7 @@
         },
         {
             "id": "499",
-            "name": " Clytemnestre ",
+            "name": "Clytemnestre",
             "x": -5448,
             "y": 2500,
             "targets": [
@@ -8778,7 +8778,7 @@
         },
         {
             "id": "500",
-            "name": " Agamemnon ",
+            "name": "Agamemnon",
             "x": -5248,
             "y": 2500,
             "targets": [
@@ -8795,7 +8795,7 @@
         },
         {
             "id": "501",
-            "name": " Oreste ",
+            "name": "Oreste",
             "x": -5532,
             "y": 2800,
             "targets": [],
@@ -8806,7 +8806,7 @@
         },
         {
             "id": "502",
-            "name": " Iphigénie ",
+            "name": "Iphigénie",
             "x": -5348,
             "y": 2800,
             "targets": [],
@@ -8817,7 +8817,7 @@
         },
         {
             "id": "503",
-            "name": " Électre (fille d'Agamemnon) ",
+            "name": "Électre (fille d'Agamemnon)",
             "x": -5164,
             "y": 2800,
             "targets": [],
@@ -8828,7 +8828,7 @@
         },
         {
             "id": "504",
-            "name": " Ménélas ",
+            "name": "Ménélas",
             "x": -5064,
             "y": 2500,
             "targets": [
@@ -8862,7 +8862,7 @@
         },
         {
             "id": "506",
-            "name": " Hermione ",
+            "name": "Hermione",
             "x": -4964,
             "y": 2800,
             "targets": [],
@@ -8877,7 +8877,7 @@
             "x": -4680,
             "y": 2200,
             "targets": [
-                " Égisthe "
+                "Égisthe"
             ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Stern3-24-4-1-.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
@@ -8886,7 +8886,7 @@
         },
         {
             "id": "508",
-            "name": " Égisthe ",
+            "name": "Égisthe",
             "x": -4680,
             "y": 2500,
             "targets": [],
@@ -8897,7 +8897,7 @@
         },
         {
             "id": "509",
-            "name": " Pitthée ",
+            "name": "Pitthée",
             "x": -4396,
             "y": 2200,
             "targets": [
@@ -8927,7 +8927,7 @@
         },
         {
             "id": "511",
-            "name": " Égée ",
+            "name": "Égée",
             "x": -4296,
             "y": 2500,
             "targets": [
@@ -8948,7 +8948,7 @@
             "x": -4396,
             "y": 2800,
             "targets": [
-                " Hippolyte "
+                "Hippolyte"
             ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/CF0163_Paris_1er_jardin_Tuileries_statue_Thesee_etc_rwk.jpg",
             "imageProfil": "https://www.meisterdrucke.fr/kunstwerke/1260px/Jean%20Baptiste%20Regnault%20-%20Ariadne%20and%20Theseus%20%20-%20%28MeisterDrucke-36083%29.jpg",
@@ -8957,7 +8957,7 @@
         },
         {
             "id": "513",
-            "name": " Hippolyte ",
+            "name": "Hippolyte",
             "x": -4396,
             "y": 3100,
             "targets": [],
@@ -9079,7 +9079,7 @@
                 " Androgée ",
                 " Ariane ",
                 " Phèdre ",
-                " Catrée "
+                "Catrée"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9093,7 +9093,7 @@
             "targets": [
                 " Atrée ",
                 " Thyeste ",
-                " Pitthée "
+                "Pitthée"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9105,8 +9105,8 @@
             "x": -5086,
             "y": 2270,
             "targets": [
-                " Agamemnon ",
-                " Ménélas "
+                "Agamemnon",
+                "Ménélas"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9118,9 +9118,9 @@
             "x": -5278,
             "y": 2570,
             "targets": [
-                " Oreste ",
-                " Iphigénie ",
-                " Électre (fille d'Agamemnon) "
+                "Oreste",
+                "Iphigénie",
+                "Électre (fille d'Agamemnon)"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9132,7 +9132,7 @@
             "x": -4894,
             "y": 2570,
             "targets": [
-                " Hermione "
+                "Hermione"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9151,11 +9151,11 @@
         },
         {
             "id": "515",
-            "name": " Teucer ",
+            "name": "Teucer",
             "x": -7668,
             "y": 100,
             "targets": [
-                " Batca "
+                "Batca"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9164,7 +9164,7 @@
         },
         {
             "id": "516",
-            "name": " Dardanus ",
+            "name": "Dardanus",
             "x": -7768,
             "y": 400,
             "targets": [
@@ -9181,7 +9181,7 @@
         },
         {
             "id": "517",
-            "name": " Batca ",
+            "name": "Batca",
             "x": -7568,
             "y": 400,
             "targets": [
@@ -9198,11 +9198,11 @@
         },
         {
             "id": "518",
-            "name": " Erichtonius ",
+            "name": "Erichtonius",
             "x": -7668,
             "y": 700,
             "targets": [
-                " Tros "
+                "Tros"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9211,12 +9211,12 @@
         },
         {
             "id": "519",
-            "name": " Tros ",
+            "name": "Tros",
             "x": -7668,
             "y": 1000,
             "targets": [
-                " Ilus ",
-                " Assaracus "
+                "Ilus",
+                "Assaracus"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9225,11 +9225,11 @@
         },
         {
             "id": "520",
-            "name": " Ilus ",
+            "name": "Ilus",
             "x": -7860,
             "y": 1300,
             "targets": [
-                " Laomédon "
+                "Laomédon"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9238,11 +9238,11 @@
         },
         {
             "id": "521",
-            "name": " Laomédon ",
+            "name": "Laomédon",
             "x": -7860,
             "y": 1600,
             "targets": [
-                " Priam "
+                "Priam"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9251,7 +9251,7 @@
         },
         {
             "id": "522",
-            "name": " Priam ",
+            "name": "Priam",
             "x": -7960,
             "y": 1900,
             "targets": [
@@ -9268,7 +9268,7 @@
         },
         {
             "id": "523",
-            "name": " Hécube ",
+            "name": "Hécube",
             "x": -7760,
             "y": 1900,
             "targets": [
@@ -9285,7 +9285,7 @@
         },
         {
             "id": "524",
-            "name": " Hector ",
+            "name": "Hector",
             "x": -8044,
             "y": 2200,
             "targets": [],
@@ -9296,7 +9296,7 @@
         },
         {
             "id": "525",
-            "name": " Déiphobe ",
+            "name": "Déiphobe",
             "x": -7860,
             "y": 2200,
             "targets": [],
@@ -9307,7 +9307,7 @@
         },
         {
             "id": "526",
-            "name": " Pâris ",
+            "name": "Pâris",
             "x": -7676,
             "y": 2200,
             "targets": [],
@@ -9318,11 +9318,11 @@
         },
         {
             "id": "527",
-            "name": " Assaracus ",
+            "name": "Assaracus",
             "x": -7476,
             "y": 1300,
             "targets": [
-                " Capys "
+                "Capys"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9331,7 +9331,7 @@
         },
         {
             "id": "528",
-            "name": " Capys ",
+            "name": "Capys",
             "x": -7476,
             "y": 1600,
             "targets": [
@@ -9394,7 +9394,7 @@
             "x": -7598,
             "y": 470,
             "targets": [
-                " Erichtonius "
+                "Erichtonius"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9406,9 +9406,9 @@
             "x": -7790,
             "y": 1970,
             "targets": [
-                " Hector ",
-                " Déiphobe ",
-                " Pâris "
+                "Hector",
+                "Déiphobe",
+                "Pâris"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9427,11 +9427,11 @@
         },
         {
             "id": "532",
-            "name": " Erichtonios ",
+            "name": "Erichtonios",
             "x": -8812,
             "y": 100,
             "targets": [
-                " Pandion I "
+                "Pandion I"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9440,13 +9440,13 @@
         },
         {
             "id": "533",
-            "name": " Pandion I ",
+            "name": "Pandion I",
             "x": -8812,
             "y": 400,
             "targets": [
-                " Érechthée ",
-                " Philomèle ",
-                " Procné "
+                "Érechthée",
+                "Philomèle",
+                "Procné"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9455,14 +9455,14 @@
         },
         {
             "id": "534",
-            "name": " Érechthée ",
+            "name": "Érechthée",
             "x": -9046,
             "y": 700,
             "targets": [
-                " Cécrops ",
-                " Orithyie ",
+                "Cécrops",
+                "Orithyie",
                 " Créuse ",
-                " Procris "
+                "Procris"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9471,11 +9471,11 @@
         },
         {
             "id": "535",
-            "name": " Cécrops ",
+            "name": "Cécrops",
             "x": -9672,
             "y": 1000,
             "targets": [
-                " Pandion II "
+                "Pandion II"
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9484,11 +9484,11 @@
         },
         {
             "id": "536",
-            "name": " Pandion II ",
+            "name": "Pandion II",
             "x": -9672,
             "y": 1300,
             "targets": [
-                "  Égée  "
+                " Égée "
             ],
             "image": "casque",
             "imageProfil": "",
@@ -9497,7 +9497,7 @@
         },
         {
             "id": "537",
-            "name": "  Égée  ",
+            "name": " Égée ",
             "x": -9772,
             "y": 1600,
             "targets": [
@@ -9587,7 +9587,7 @@
         },
         {
             "id": "542",
-            "name": "  Hippolyte  ",
+            "name": " Hippolyte ",
             "x": -9672,
             "y": 2200,
             "targets": [],
@@ -9615,7 +9615,7 @@
         },
         {
             "id": "544",
-            "name": " Orithyie ",
+            "name": "Orithyie",
             "x": -9288,
             "y": 1000,
             "targets": [
@@ -9643,7 +9643,7 @@
         },
         {
             "id": "546",
-            "name": " Calais ",
+            "name": "Calais",
             "x": -9296,
             "y": 1300,
             "targets": [],
@@ -9693,7 +9693,7 @@
         },
         {
             "id": "549",
-            "name": " Xuthos ",
+            "name": "Xuthos",
             "x": -8704,
             "y": 1000,
             "targets": [
@@ -9721,7 +9721,7 @@
         },
         {
             "id": "551",
-            "name": " Procris ",
+            "name": "Procris",
             "x": -8520,
             "y": 1000,
             "targets": [
@@ -9755,7 +9755,7 @@
         },
         {
             "id": "553",
-            "name": " Odysseus ",
+            "name": "Odysseus",
             "x": -8420,
             "y": 1300,
             "targets": [],
@@ -9766,7 +9766,7 @@
         },
         {
             "id": "554",
-            "name": " Philomèle ",
+            "name": "Philomèle",
             "x": -8862,
             "y": 700,
             "targets": [],
@@ -9777,7 +9777,7 @@
         },
         {
             "id": "555",
-            "name": " Procné ",
+            "name": "Procné",
             "x": -8678,
             "y": 700,
             "targets": [],
@@ -9788,7 +9788,7 @@
         },
         {
             "id": "556",
-            "name": " Térée ",
+            "name": "Térée",
             "x": -8478,
             "y": 700,
             "targets": [],
@@ -9816,7 +9816,7 @@
             "x": -9702,
             "y": 1970,
             "targets": [
-                "  Hippolyte  "
+                " Hippolyte "
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9839,7 +9839,7 @@
             "y": 1070,
             "targets": [
                 " Zéthos ",
-                " Calais "
+                "Calais"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -9873,7 +9873,7 @@
             "x": -8350,
             "y": 1070,
             "targets": [
-                " Odysseus "
+                "Odysseus"
             ],
             "image": "",
             "descriptionCard": "+"

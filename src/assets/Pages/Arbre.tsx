@@ -129,6 +129,9 @@ function Arbre() {
                 nodeTypes={nodeTypes}
                 proOptions={{ hideAttribution: true }}
                 panOnScroll
+                onlyRenderVisibleElements
+                minZoom={0.03}
+                maxZoom={4}
                 zoomActivationKeyCode="Alt"
                 onInit={(instance) => { reactFlowInstance.current = instance; }}
                 defaultViewport={getStoredViewport()}
