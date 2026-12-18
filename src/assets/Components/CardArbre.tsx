@@ -2,6 +2,7 @@ import "./CardArbre.css"
 import { useEffect, useState } from "react";
 import { Handle, Position, useStore } from 'reactflow';
 import { cardThumb, hasPhoto } from "../../lib/thumb";
+import { familleDe, couleurDe } from "../../lib/familles";
 
 export interface heroCard {
     id: string,
@@ -38,6 +39,7 @@ const LARGEURS_ZOOM = [120, 330, 500, 960];
 
 // En dessous de ce zoom, on coupe les effets qu'on ne voit pas de loin (ombre floue, filtre, projecteur) : plus fluide.
 const ZOOM_EFFETS = 0.6;
+
 
 // Image d'une carte. Elle ne fait que MONTER en qualité : en dézoomant, une carte déjà chargée en grand garde son image
 // (pas de nouveau téléchargement). En zoomant, la petite image reste affichée jusqu'à ce que la grande soit prête : pas de flash.
@@ -93,8 +95,11 @@ const CustomNode = ({ data }: custumNodeProps) => {
     const palier = useStore((s) => PALIERS_ZOOM.filter((z) => s.transform[2] >= z).length); // 0 à 3
     const leger = useStore((s) => s.transform[2] < ZOOM_EFFETS);
     const src = useImageCarte(data.image, palier);
+    // code couleur : la famille du personnage (lib/familles.ts) donne --famille, couleur de l'ombre derrière la carte (CardArbre.css)
+    const famille = familleDe(data.name);
+    const style = { '--famille': couleurDe(famille), ...(showDetails ? {} : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }) } as React.CSSProperties;
     return (
-        <div className={"DivCardArbre" + (showDetails ? "" : " CardDezoom") + (leger ? " CardLegere" : "")} onMouseMove={suivreSouris} style={showDetails ? undefined : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <div className={"DivCardArbre" + (showDetails ? "" : " CardDezoom") + (leger ? " CardLegere" : "")} data-famille={famille} onMouseMove={suivreSouris} style={style}>
             {!showDetails && (
                 <span style={{ fontSize: fitFontSize(data.name), fontWeight: 700, lineHeight: 1.15, padding: '0 10px', textAlign: 'center', overflowWrap: 'normal', color: 'var(--dark-color)' }}>
                     {data.name.trim()}

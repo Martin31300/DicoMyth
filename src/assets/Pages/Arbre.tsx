@@ -3,6 +3,7 @@ import CustomNode from '../Components/CardArbre';
 import UnionNode, { UnionOuverte } from '../Components/UnionNode';
 import TitreArbre from '../Components/TitreArbre';
 import LienEdge from '../Components/LienEdge';
+import LegendeFamilles from '../Components/LegendeFamilles';
 import { useNavigate } from 'react-router-dom';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { arbreNodes, arbreEdges } from '../../dataArbre';
@@ -47,6 +48,7 @@ function Arbre() {
     const navigate = useNavigate();
     const [searchTerm, setSearchTerm] = useState('');
     const reactFlowInstance = useRef<ReactFlowInstance | null>(null);
+    const [familleFocus, setFamilleFocus] = useState<string | null>(null); // famille mise en avant par la légende (les autres cartes s'estompent)
     const [unionOuverte, setUnionOuverte] = useState<string | null>(null); // bulle du couple (voir UnionNode)
 
     useEffect(() => {
@@ -146,6 +148,7 @@ function Arbre() {
                     </ul>
                 )}
             </div>
+            <LegendeFamilles focus={familleFocus} onChange={setFamilleFocus} />
             <UnionOuverte.Provider value={unionOuverte}>
             <ReactFlow
                 nodes={nodes}

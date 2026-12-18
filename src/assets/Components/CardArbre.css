@@ -16,14 +16,15 @@
     text-align: center;
     background-color: #0e0d0b;
     border: 1px solid rgba(194, 169, 95, 0.35);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s, border-color 0.5s;
+    /* ombre colorée derrière la carte : couleur de sa famille (code couleur de l'arbre, lib/familles.ts) */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 0 22px 2px color-mix(in srgb, var(--famille, transparent) 80%, transparent);
+    transition: opacity 0.35s, transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s, border-color 0.5s;
 }
 
 .DivCardArbre:hover {
     transform: translateY(-5px);
     border-color: rgba(194, 169, 95, 0.9);
-    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), 0 0 22px rgba(194, 169, 95, 0.25);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), 0 0 34px 4px var(--famille, rgba(194, 169, 95, 0.25));
 }
 
 .ImgCardArbre {
@@ -47,7 +48,7 @@
 .CardDezoom {
     background-color: var(--light-color);
     border-color: var(--light-grey-color);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 0 22px 2px var(--famille);
 }
 
 /* pas de dégradé noir sur les cartes dézoomées : il est réservé aux images */
@@ -58,8 +59,9 @@
 .CardDezoom:hover {
     transform: none;
     border-color: var(--light-grey-color);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15), 0 0 22px 2px var(--famille);
 }
+
 
 /* personnage sans photo : le casque remplit toute la case, comme une vraie image (il est sur fond blanc) */
 .ImgSansPhoto {
@@ -168,7 +170,7 @@
    De près, tout revient à l'identique. */
 .CardLegere,
 .CardLegere:hover {
-    box-shadow: none;
+    box-shadow: 0 0 22px 2px var(--famille, transparent);
     transition: none;
 }
 

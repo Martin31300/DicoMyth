@@ -1,0 +1,63 @@
+/* légende du code couleur de l'arbre, en haut à droite (la recherche est en haut à gauche, la minimap en bas à droite) */
+.LegendeFamilles {
+    position: absolute;
+    top: 110px;
+    right: 16px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px;
+    background: var(--light-color);
+    color: var(--dark-color);
+    border: 1px solid var(--light-grey-color);
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    font-size: 13px;
+}
+
+.LegendeLigne {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 5px 8px;
+    background: none;
+    border: none;
+    border-radius: 6px;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.LegendeLigne:hover {
+    background: var(--light-grey-color);
+}
+
+.LegendeActive {
+    background: var(--light-grey-color);
+    font-weight: 600;
+}
+
+.LegendePastille {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.LegendeReset {
+    margin-top: 4px;
+    padding: 5px 8px;
+    background: none;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 6px;
+    color: var(--grey-color);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.LegendeReset:hover {
+    color: var(--dark-color);
+}

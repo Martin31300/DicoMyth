@@ -2915,7 +2915,7 @@
             "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/JacobdeGheynII-NeptuneandAmphitrite.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Nicolas_Poussin%2C_French_-_The_Birth_of_Venus_-_Google_Art_Project.jpg/960px-Nicolas_Poussin%2C_French_-_The_Birth_of_Venus_-_Google_Art_Project.jpg",
             "description": "",
-            "descriptionCard": ""
+            "descriptionCard": "Néréide"
         },
         {
             "id": "Union40",
@@ -3149,7 +3149,7 @@
         },
         {
             "id": "188",
-            "name": "Lybie",
+            "name": "  Libye  ",
             "x": 11600,
             "y": 2100,
             "targets": [
@@ -3159,10 +3159,10 @@
                     "targetHandle": "right"
                 }
             ],
-            "image": "casque",
+            "image": "https://www.meisterdrucke.lu/kunstwerke/1260px/Unbekannter_Kuenstler_-_Libya_Roman_mosaic_of_Nymph_Satyr_from_Villa_of_Jason_Magnus_-_%28MeisterDrucke-938854%29.jpg",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": "Fille d’Épaphos"
+            "descriptionCard": "Personnification de la Libye"
         },
         {
             "id": "189",
@@ -9701,25 +9701,14 @@
         },
         {
             "id": "545",
-            "name": " Zéthos ",
-            "x": -9480,
+            "name": " Boréades ",
+            "x": -9388,
             "y": 1300,
             "targets": [],
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Amfion_och_Zethos%2C_Nordisk_familjebok.png/960px-Amfion_och_Zethos%2C_Nordisk_familjebok.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Anoniem_1636-1637_naar_Peter_Paul_Rubens_-_Zetes_en_Cala%C3%AFs_verdrijven_de_harpijen_%28Ovidius%2C_Metamorfosen%2C_VII%2C_3-4%29_-_P001633_-_Museo_del_Prado.jpg",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": ""
-        },
-        {
-            "id": "546",
-            "name": "Calais",
-            "x": -9296,
-            "y": 1300,
-            "targets": [],
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Phineus_Boreads_Louvre_G364.jpg/1280px-Phineus_Boreads_Louvre_G364.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "imageProfil": "",
-            "description": "",
-            "descriptionCard": ""
+            "descriptionCard": "Fils ailés de Borée, Argonautes"
         },
         {
             "id": "547",
@@ -9762,7 +9751,7 @@
         },
         {
             "id": "549",
-            "name": "Xuthos",
+            "name": " Xouthos ",
             "x": -8704,
             "y": 1000,
             "targets": [
@@ -9775,7 +9764,7 @@
             "image": "casque",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": ""
+            "descriptionCard": "Fils d'Hellen"
         },
         {
             "id": "550",
@@ -9820,7 +9809,7 @@
             "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/L%27Aurore_et_C%C3%A9phale%2C_par_Pierre-Narcisse_Gu%C3%A9rin.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": "Fils d'Hermès"
+            "descriptionCard": "Fils de Déion"
         },
         {
             "id": "553",
@@ -9925,8 +9914,7 @@
             "x": -9318,
             "y": 1080,
             "targets": [
-                " Zéthos ",
-                "Calais"
+                " Boréades "
             ],
             "image": "",
             "descriptionCard": "+"
