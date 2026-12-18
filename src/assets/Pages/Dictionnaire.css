@@ -30,7 +30,9 @@
     width: 100%;
 
     font-size: 16px;
-    border: 1px solid #ccc;
+    background: var(--input-bg);
+    color: var(--dark-color);
+    border: 1px solid var(--input-border);
     border-radius: 5px;
 }
 
@@ -43,8 +45,8 @@
 .lettreTitre {
     font-size: 40px;
     margin-top: 60px;
-    color: var(--light-color);
-    background-color: black;
+    color: var(--creme);
+    background-color: var(--lettre-bg);
     padding-top: 8px;
     padding-left: 20px;
     padding-bottom: 8px;

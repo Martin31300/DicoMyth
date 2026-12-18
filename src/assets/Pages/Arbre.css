@@ -9,7 +9,9 @@
 .arbre-search input {
     width: 240px;
     padding: 10px 14px;
-    border: 1px solid #ccc;
+    background: var(--input-bg);
+    color: var(--dark-color);
+    border: 1px solid var(--input-border);
     border-radius: 8px;
     font-size: 14px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
@@ -24,7 +26,8 @@
     list-style: none;
     margin: 6px 0 0;
     padding: 4px 0;
-    background: #fff;
+    background: var(--light-color);
+    color: var(--dark-color);
     border-radius: 8px;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
     max-height: 260px;
@@ -39,7 +42,7 @@
 }
 
 .arbre-search-results li:hover {
-    background: #f2f2f2;
+    background: var(--light-grey-color);
 }
 
 .arbre-search-name {
@@ -49,5 +52,95 @@
 
 .arbre-search-partners {
     font-size: 12px;
-    color: #777;
+    color: var(--grey-color);
+}
+
+/* ---------- Liens de l'arbre : survol = effet loupe + comète ---------- */
+.react-flow__edge .react-flow__edge-path {
+    stroke: var(--lien);
+    transition: stroke 0.3s, stroke-width 0.3s, opacity 0.3s;
+}
+
+/* les deux calques de la comète sont cachés tant que le lien n'est pas survolé */
+.lienQueue,
+.lienTete {
+    display: none;
+    fill: none;
+    stroke-linecap: round;
+    pointer-events: none;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+    stroke: var(--lien-actif);
+    stroke-width: 3.5;
+}
+
+.react-flow__edge:hover .lienQueue {
+    display: block;
+    stroke: var(--comete);
+    stroke-width: 3.5;
+    stroke-dasharray: 14 86;
+    opacity: 0.75;
+    filter: drop-shadow(0 0 3px var(--comete));
+    animation: lienQueue 1.8s linear infinite;
+}
+
+.react-flow__edge:hover .lienTete {
+    display: block;
+    stroke: var(--comete-tete);
+    stroke-width: 5;
+    stroke-dasharray: 1.5 98.5;
+    filter: drop-shadow(0 0 4px var(--comete));
+    animation: lienTete 1.8s linear infinite;
+}
+
+/* effet loupe : quand un lien est survolé, tous les autres s'estompent */
+.react-flow__edges:has(.react-flow__edge:hover) .react-flow__edge:not(:hover) .react-flow__edge-path {
+    opacity: 0.15;
+}
+
+@keyframes lienQueue {
+    from { stroke-dashoffset: 14; }
+    to { stroke-dashoffset: -100; }
+}
+
+@keyframes lienTete {
+    from { stroke-dashoffset: 1.5; }
+    to { stroke-dashoffset: -100; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .react-flow__edge:hover .lienQueue,
+    .react-flow__edge:hover .lienTete { animation: none; }
+}
+
+/* ---------- Thème : fond, boutons de zoom, mini-carte ---------- */
+.react-flow {
+    background: transparent;
+}
+
+.react-flow__background pattern circle {
+    fill: var(--points-fond);
+}
+
+.react-flow__controls-button {
+    background: var(--light-color);
+    border-bottom: 1px solid var(--light-grey-color);
+    fill: var(--dark-color);
+}
+
+.react-flow__controls-button:hover {
+    background: var(--light-grey-color);
+}
+
+.react-flow__controls-button svg {
+    fill: var(--dark-color);
+}
+
+.react-flow__minimap {
+    background: var(--light-color);
+}
+
+.react-flow__minimap-mask {
+    fill: rgba(var(--light-color-rgb), 0.6);
 }

@@ -2,6 +2,7 @@ import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowIn
 import CustomNode from '../Components/CardArbre';
 import UnionNode from '../Components/UnionNode';
 import TitreArbre from '../Components/TitreArbre';
+import LienEdge from '../Components/LienEdge';
 import { useNavigate } from 'react-router-dom';
 import { useMemo, useRef, useState } from 'react';
 import { arbreNodes, arbreEdges } from '../../dataArbre';
@@ -52,6 +53,8 @@ function Arbre() {
         union: UnionNode,
         titre: TitreArbre,
     }), []);
+
+    const edgeTypes = useMemo(() => ({ lien: LienEdge }), []);
 
     const nodes = useMemo(
         () =>
@@ -127,6 +130,7 @@ function Arbre() {
                 edges={edges}
                 onNodeClick={onNodeClick}
                 nodeTypes={nodeTypes}
+                edgeTypes={edgeTypes}
                 proOptions={{ hideAttribution: true }}
                 panOnScroll
                 onlyRenderVisibleElements

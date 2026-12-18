@@ -7,7 +7,7 @@ const TitreArbre = ({ data }: TitreProps) => (
     <div style={{
         width: 900,
         textAlign: 'center',
-        color: '#000',
+        color: 'var(--dark-color)',
         fontSize: 44,
         fontWeight: 700,
         letterSpacing: 1,

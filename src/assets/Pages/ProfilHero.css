@@ -252,3 +252,20 @@
     .toc { position: static; flex: 1 1 100%; padding-top: 24px; max-height: none; }
     .profilArticle p { font-size: 17px; }
 }
+
+
+/* ---------- Thème sombre ---------- */
+[data-theme="dark"] .MainProfil {
+    --paper: #121216;
+    --ink: #ECE8DC;
+    --muted: #A8A59C;
+    --line: #2E2E35;
+    --accent: #8DB4E2;
+    --tint: #232B3F;
+}
+
+[data-theme="dark"] .familyRow + .familyRow { border-top-color: var(--line); }
+[data-theme="dark"] .familySep { color: #7d7d86; }
+[data-theme="dark"] .portrait img,
+[data-theme="dark"] .portraitEmpty,
+[data-theme="dark"] .profilFigure img { background: #22222a; }

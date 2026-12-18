@@ -44,10 +44,10 @@ export const arbreEdges = heroes.flatMap(h =>
         id: `e${h.name}-${targetObj.target}`,
         source: h.name,
         target: targetObj.target,
-        type: 'smoothstep',
+        type: 'lien', // LienEdge : smoothstep + effet de survol (voir Components/LienEdge.tsx)
         sourceHandle,
         targetHandle,
-        ...(lienCouple ? { pathOptions: { offset: 4, borderRadius: 4 } } : {}),
+        ...(lienCouple ? { data: { offset: 4, borderRadius: 4 } } : {}),
       };
     })
   );

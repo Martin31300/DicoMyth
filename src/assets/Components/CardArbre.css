@@ -46,7 +46,7 @@
 /* carte dézoomée (nom seul) : fond clair, écriture foncée, comme avant */
 .CardDezoom {
     background-color: var(--light-color);
-    border-color: #ddd;
+    border-color: var(--light-grey-color);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
@@ -57,7 +57,7 @@
 
 .CardDezoom:hover {
     transform: none;
-    border-color: #ddd;
+    border-color: var(--light-grey-color);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
@@ -65,7 +65,7 @@
 .ImgSansPhoto {
     object-fit: contain;
     padding: 14px 14px 56px;
-    background: var(--light-color);
+    background: var(--creme); /* le casque est un JPG sur fond blanc : il garde un fond crème dans les deux thèmes */
     filter: none;
 }
 
