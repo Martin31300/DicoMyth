@@ -1,3 +1,155 @@
-#CardHero {
-    height: 300px;
+/* Carte du dictionnaire (fluide : elle s'adapte à la colonne de la grille) */
+.dicoCard {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    border-radius: 16px;
+    overflow: hidden;
+    isolation: isolate;
+    background: #0e0d0b;
+    border: 1px solid rgba(194, 169, 95, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s, border-color 0.5s;
+}
+
+.lienHeroCard {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 16px;
+}
+
+.lienHeroCard:hover .dicoCard,
+.lienHeroCard:focus-visible .dicoCard {
+    transform: translateY(-6px);
+    border-color: rgba(194, 169, 95, 0.9);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4), 0 0 22px rgba(194, 169, 95, 0.25);
+}
+
+.lienHeroCard:focus-visible {
+    outline: 2px solid var(--jaune-color);
+    outline-offset: 3px;
+}
+
+.dicoCardImg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9) saturate(0.95);
+    transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.7s;
+}
+
+.lienHeroCard:hover .dicoCardImg {
+    transform: scale(1.08);
+    filter: brightness(1) saturate(1.08);
+}
+
+/* personnage sans photo : le casque remplit toute la case, comme une vraie image (il est sur fond blanc) */
+.dicoCardSansPhoto {
+    object-fit: cover;
+    background: #fff;
+    filter: none;
+}
+
+.lienHeroCard:hover .dicoCardSansPhoto {
+    filter: none;
+}
+
+/* fondu noir derrière le texte */
+.dicoCard::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, transparent 52%, rgba(14, 13, 11, 0.6) 72%, rgba(14, 13, 11, 0.95) 98%);
+}
+
+.dicoCardFilet {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 26%;
+    z-index: 3;
+    height: 1px;
+    background: linear-gradient(90deg, #C2A95F, rgba(194, 169, 95, 0));
+    transform: scaleX(0.22);
+    transform-origin: left;
+    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.lienHeroCard:hover .dicoCardFilet {
+    transform: scaleX(1);
+}
+
+.dicoCardTexte {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    z-index: 3;
+    text-align: left;
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.lienHeroCard:hover .dicoCardTexte {
+    transform: translateX(3px);
+}
+
+.dicoCardTexte h3 {
+    margin: 0;
+    font-family: var(--citation);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #f5f1e6;
+}
+
+.dicoCardPrecision {
+    margin: 3px 0 0;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.2;
+    color: #d8d2c4;
+}
+
+.dicoCardSous {
+    margin: 6px 0 0;
+    font-size: 9px;
+    line-height: 1.3;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #C2A95F;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dicoCard, .dicoCardImg, .dicoCardFilet, .dicoCardTexte { transition: none; }
+}
+
+/* auteurs et œuvres sans image : grande initiale dorée */
+.dicoCardInitiale {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30%;
+    font-family: var(--citation);
+    font-size: 96px;
+    color: var(--jaune-color);
+    background: radial-gradient(circle at 50% 35%, rgba(194, 169, 95, 0.18), transparent 60%), #15130f;
+}
+
+/* petit surtitre « Auteur » / « Œuvre » */
+.dicoCardSorte {
+    margin: 0 0 4px;
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #C2A95F;
 }

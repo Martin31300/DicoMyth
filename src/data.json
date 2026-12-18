@@ -142,7 +142,7 @@
             "name": "Union-Gaïa-Tartare",
             "type": "union",
             "x": 1500,
-            "y": 375,
+            "y": 380,
             "targets": [
                 "Typhon",
                 "Campé",
@@ -250,7 +250,7 @@
             "name": "Union-Nyx-Erebe",
             "type": "union",
             "x": -30,
-            "y": 375,
+            "y": 380,
             "targets": [
                 "Charon",
                 "Héméra",
@@ -339,7 +339,7 @@
             "name": "Union-Héméra-Éther",
             "type": "union",
             "x": 40,
-            "y": 675,
+            "y": 680,
             "targets": [
                 "Thalassa"
             ],
@@ -556,7 +556,7 @@
             "name": "Union-Thyphon-Échidna",
             "type": "union",
             "x": 1300,
-            "y": 675,
+            "y": 680,
             "targets": [
                 "Orthos",
                 "Ladon",
@@ -849,7 +849,7 @@
             "name": "Union-Phorcys-Céto",
             "type": "union",
             "x": 1970,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Thoosa",
                 "Méduse",
@@ -899,7 +899,7 @@
             "name": "Union-Thaumas-Élèctre",
             "type": "union",
             "x": 3070,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Iris",
                 "Arcé",
@@ -947,7 +947,7 @@
             "name": "Union-Nérée-Doris",
             "type": "union",
             "x": 3570,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Néritès",
                 "Les Néréides"
@@ -994,7 +994,7 @@
             "name": "Union-Eurybie-Crios",
             "type": "union",
             "x": 4970,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Astréos",
                 "Pallas",
@@ -1042,7 +1042,7 @@
             "name": "Union-Céos-Phébé",
             "type": "union",
             "x": 6470,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Astéria",
                 "Léto"
@@ -1089,7 +1089,7 @@
             "name": "Union-Océan-Thetys",
             "type": "union",
             "x": 7570,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Métis",
                 "Protée",
@@ -1140,7 +1140,7 @@
             "name": "Union-Mnémosyne-Zeus",
             "type": "union",
             "x": 8635,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Euterpe",
                 "Terpsichore",
@@ -1183,7 +1183,7 @@
             "name": "Union-Thémis-Zeus",
             "type": "union",
             "x": 9100,
-            "y": 1000,
+            "y": 980,
             "targets": [
                 "Les heures"
             ],
@@ -1229,7 +1229,7 @@
             "name": "Union-Thoosa-Poséidon",
             "type": "union",
             "x": 1870,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Polyphème"
             ],
@@ -1263,7 +1263,7 @@
             "name": "Union-Méduse-Poséidon",
             "type": "union",
             "x": 2070,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Pégase",
                 "Chrysaor"
@@ -1425,7 +1425,7 @@
             "name": "Union-Chrysaor-Callirhoé",
             "type": "union",
             "x": 2270,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Géryon"
             ],
@@ -1458,7 +1458,7 @@
             "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Heracles_Geryon_Louvre_F55.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/82/Heracles_Geryon_Louvre_F55.jpg",
             "description": "",
-            "descriptionCard": "Océanide"
+            "descriptionCard": "Géant à trois corps"
         },
         {
             "id": "91",
@@ -1493,7 +1493,7 @@
             "name": "Union-Thétis-Pélée",
             "type": "union",
             "x": 3790,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Achille"
             ],
@@ -1584,7 +1584,7 @@
             "name": "Union-Eaque-Endéis",
             "type": "union",
             "x": 3990,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Pélée"
             ],
@@ -1630,7 +1630,7 @@
             "name": "Union-Éos-Astréos",
             "type": "union",
             "x": 4690,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Zéphyr",
                 "Borée",
@@ -1679,7 +1679,7 @@
             "name": "Union-Zéphyr-Podarge",
             "type": "union",
             "x": 4190,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Xanthos et Balios"
             ],
@@ -1708,7 +1708,7 @@
             "name": "Union-Orithye-Borée",
             "type": "union",
             "x": 4590,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Boréades",
                 "Cléopâtre",
@@ -1761,13 +1761,7 @@
             "name": "Boréades",
             "x": 4120,
             "y": 2100,
-            "targets": [
-                {
-                    "target": "Union-Boréades-Phinée",
-                    "sourceHandle": "right",
-                    "targetHandle": "left"
-                }
-            ],
+            "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Anoniem_1636-1637_naar_Peter_Paul_Rubens_-_Zetes_en_Cala%C3%AFs_verdrijven_de_harpijen_%28Ovidius%2C_Metamorfosen%2C_VII%2C_3-4%29_-_P001633_-_Museo_del_Prado.jpg",
             "imageProfil": "https://matthiesengallery.com/wp-content/uploads/watermark/zetes-and-calais.jpg",
             "description": "",
@@ -1775,10 +1769,10 @@
         },
         {
             "id": "Union22",
-            "name": "Union-Boréades-Phinée",
+            "name": "Union-Phinée-Cléopâtre",
             "type": "union",
-            "x": 4290,
-            "y": 2200,
+            "x": 4490,
+            "y": 2180,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -1790,9 +1784,9 @@
             "y": 2100,
             "targets": [
                 {
-                    "target": "Union-Boréades-Phinée",
-                    "sourceHandle": "left",
-                    "targetHandle": "right"
+                    "target": "Union-Phinée-Cléopâtre",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
                 }
             ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Phineus_Boreads_Louvre_G364.jpg/1280px-Phineus_Boreads_Louvre_G364.jpg",
@@ -1805,7 +1799,13 @@
             "name": "Cléopâtre",
             "x": 4520,
             "y": 2100,
-            "targets": [],
+            "targets": [
+                {
+                    "target": "Union-Phinée-Cléopâtre",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
             "image": "https://st3.depositphotos.com/31915596/33378/v/450/depositphotos_333784118-stock-illustration-spartan-logo-design-vector-template.jpg",
             "imageProfil": "https://static.nationalgeographic.fr/files/styles/image_3200/public/greece-acropolis-carytids.png.webp?w=1450&h=1043&q=100",
             "description": "",
@@ -1833,7 +1833,7 @@
             "name": "Union-Chioné-Poséidon.",
             "type": "union",
             "x": 4890,
-            "y": 2200,
+            "y": 2180,
             "targets": [
                 "Eumolpos"
             ],
@@ -1880,7 +1880,7 @@
             "name": "Union-Pallas-Styx",
             "type": "union",
             "x": 5590,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Kratos",
                 "Zelos",
@@ -1973,7 +1973,7 @@
             "name": "Union-Persès-Astéria",
             "type": "union",
             "x": 6090,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Hécate"
             ],
@@ -2030,7 +2030,7 @@
             "name": "Union-Cyrène-Appolon",
             "type": "union",
             "x": 6390,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Idmon",
                 "Aristée"
@@ -2060,7 +2060,7 @@
             "name": "Union-Coronis-Appolon",
             "type": "union",
             "x": 6590,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Asclépios"
             ],
@@ -2089,7 +2089,7 @@
             "name": "Union-Créuse-Appolon",
             "type": "union",
             "x": 6790,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Ion"
             ],
@@ -2118,7 +2118,7 @@
             "name": "Union-Léto-Zeus",
             "type": "union",
             "x": 6925,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Apollon",
                 "Artémis"
@@ -2154,7 +2154,7 @@
             "name": "Union-Métis-Zeus",
             "type": "union",
             "x": 7190,
-            "y": 1600,
+            "y": 1580,
             "targets": [
                 "Athéna"
             ],
@@ -2269,7 +2269,7 @@
             "name": "Union-Liriope-Céphise",
             "type": "union",
             "x": 7790,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Narcisse"
             ],
@@ -2315,7 +2315,7 @@
             "name": "Union-Achélôos-Œagre",
             "type": "union",
             "x": 8190,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Les sirènes"
             ],
@@ -2349,7 +2349,7 @@
             "name": "Union-Œagre-Calliope",
             "type": "union",
             "x": 8390,
-            "y": 1900,
+            "y": 1880,
             "targets": [
                 "Orphée"
             ],
@@ -2365,7 +2365,7 @@
             "image": "https://st3.depositphotos.com/31915596/33378/v/450/depositphotos_333784118-stock-illustration-spartan-logo-design-vector-template.jpg",
             "imageProfil": "https://static.nationalgeographic.fr/files/styles/image_3200/public/greece-acropolis-carytids.png.webp?w=1450&h=1043&q=100",
             "description": "",
-            "descriptionCard": "La neige"
+            "descriptionCard": "Roi d'Éleusis"
         },
         {
             "id": "137",
@@ -2414,7 +2414,7 @@
             "image": "https://st3.depositphotos.com/31915596/33378/v/450/depositphotos_333784118-stock-illustration-spartan-logo-design-vector-template.jpg",
             "imageProfil": "https://static.nationalgeographic.fr/files/styles/image_3200/public/greece-acropolis-carytids.png.webp?w=1450&h=1043&q=100",
             "description": "",
-            "descriptionCard": "La medecine"
+            "descriptionCard": "Ancêtre des Ioniens"
         },
         {
             "id": "141",
@@ -2449,7 +2449,7 @@
             "image": "https://st3.depositphotos.com/31915596/33378/v/450/depositphotos_333784118-stock-illustration-spartan-logo-design-vector-template.jpg",
             "imageProfil": "https://static.nationalgeographic.fr/files/styles/image_3200/public/greece-acropolis-carytids.png.webp?w=1450&h=1043&q=100",
             "description": "",
-            "descriptionCard": "Tué par Achille geurre de Troie"
+            "descriptionCard": "Médecin des Grecs à Troie"
         },
         {
             "id": "144",
@@ -2804,7 +2804,7 @@
             "name": "Union-Naïs-Poséidon",
             "type": "union",
             "x": 10190,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Glaucus"
             ],
@@ -2833,7 +2833,7 @@
             "name": "Union-Libye-Poséidon",
             "type": "union",
             "x": 10390,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Agénor",
                 "Bélos"
@@ -2863,7 +2863,7 @@
             "name": "Union-Tyro-Poséidon",
             "type": "union",
             "x": 10590,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Pélias"
             ],
@@ -2892,7 +2892,7 @@
             "name": "Union-Éthra-Poséidon",
             "type": "union",
             "x": 10990,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Thésée"
             ],
@@ -2922,7 +2922,7 @@
             "name": "Union-Amphitrite-Poséidon",
             "type": "union",
             "x": 11570,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Rhodé",
                 "Triton",
@@ -2965,7 +2965,7 @@
             "name": "Union-Téléphassa-Agénor",
             "type": "union",
             "x": 9770,
-            "y": 2200,
+            "y": 2180,
             "targets": [
                 "Cadmos",
                 "Europe",
@@ -3013,9 +3013,9 @@
             "name": "Union-Anchinoé-Bélos",
             "type": "union",
             "x": 10170,
-            "y": 2200,
+            "y": 2180,
             "targets": [
-                "  Phinée  ",
+                "Phinée (fils de Bélos)",
                 "Danaos et Égyptos",
                 "Céphée"
             ],
@@ -3072,7 +3072,7 @@
             "name": "Union-Antiope-Thésée",
             "type": "union",
             "x": 10770,
-            "y": 2200,
+            "y": 2180,
             "targets": [
                 "  Hippolyte (fils de Thésée)  "
             ],
@@ -3140,7 +3140,7 @@
             "name": "Union-Triton-Lybie",
             "type": "union",
             "x": 11570,
-            "y": 2200,
+            "y": 2180,
             "targets": [
                 "Calliste"
             ],
@@ -3162,7 +3162,7 @@
             "image": "casque",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": "Fille du fleuve Asopos"
+            "descriptionCard": "Fille d’Épaphos"
         },
         {
             "id": "189",
@@ -3208,7 +3208,7 @@
             "name": "Union-Cadmos-Harmonie",
             "type": "union",
             "x": 9270,
-            "y": 2500,
+            "y": 2480,
             "targets": [
                 "Agavé",
                 "Sémélée",
@@ -3261,7 +3261,7 @@
         },
         {
             "id": "195",
-            "name": "  Phinée  ",
+            "name": "Phinée (fils de Bélos)",
             "type": "EnTrop",
             "x": 9900,
             "y": 2400,
@@ -3306,7 +3306,7 @@
             "name": "Union-Céphée-Cassiopée",
             "type": "union",
             "x": 10470,
-            "y": 2500,
+            "y": 2480,
             "targets": [
                 "Andromède"
             ],
@@ -3357,7 +3357,13 @@
             "name": "Dragon de Thèbes (d'Arès)",
             "x": 8900,
             "y": 2400,
-            "targets": [],
+            "targets": [
+                {
+                    "target": "Les Spartes",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
             "image": "https://utpictura18.univ-amu.fr/system/files/styles/crop_thumbnail/private/notices/006/haute_def/006519.jpg?h=e07e05e0&itok=IMkj7lkl",
             "imageProfil": "https://www.worldhistory.org/img/r/p/1500x1500/17654.jpg",
             "description": "",
@@ -3370,14 +3376,10 @@
             "y": 2400,
             "targets": [
                 {
-                    "target": "Dragon de Thèbes (d'Arès)",
-                    "sourceHandle": "right",
-                    "targetHandle": "left"
-                },
-                {
                     "target": "Echion",
                     "sourceHandle": "bottom",
-                    "targetHandle": "left"
+                    "targetHandle": "left",
+                    "relation": "membre"
                 }
             ],
             "image": "https://medias.histoire-et-civilisations.com/api/v1/images/view/65cf49d9ec17f218a53b884c/width_1000/image.jpg",
@@ -3407,7 +3409,7 @@
             "name": "Union-Echion-Agavé",
             "type": "union",
             "x": 8770,
-            "y": 2800,
+            "y": 2780,
             "targets": [
                 "Penthée"
             ],
@@ -3453,7 +3455,7 @@
             "name": "Union-Sémélée-Zeus",
             "type": "union",
             "x": 9170,
-            "y": 2800,
+            "y": 2780,
             "targets": [
                 "Dionysos"
             ],
@@ -3500,7 +3502,7 @@
             "name": "Union-Ino-Athamas",
             "type": "union",
             "x": 9570,
-            "y": 2800,
+            "y": 2780,
             "targets": [
                 "Léarque", "Mélicerte"
             ],
@@ -3557,7 +3559,7 @@
             "name": "Union-Autonoé-Aristée",
             "type": "union",
             "x": 10170,
-            "y": 2800,
+            "y": 2780,
             "targets": [
                 "Actéon"
             ],
@@ -3615,7 +3617,7 @@
             "name": "Union-Andromède-Persée",
             "type": "union",
             "x": 10770,
-            "y": 2800,
+            "y": 2780,
             "targets": [
                 "Sthénélos", "Électryon"
             ],
@@ -3700,7 +3702,7 @@
             "name": "Union-Nicippé-Sthénélos",
             "type": "union",
             "x": 10670,
-            "y": 3100,
+            "y": 3080,
             "targets": [
                 "Eurysthée"
             ],
@@ -3742,7 +3744,7 @@
             "name": "Union-Électryon-Eurydice",
             "type": "union",
             "x": 11070,
-            "y": 3100,
+            "y": 3080,
             "targets": [
                 "Alcmène"
             ],
@@ -3788,14 +3790,14 @@
             "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
             "description": "",
-            "descriptionCard": "Roi de Mycènes"
+            "descriptionCard": "Mère d'Héraclès"
         },
         {
             "id": "Union54",
             "name": "Union-Alcmène-Zeus",
             "type": "union",
             "x": 11170,
-            "y": 3400,
+            "y": 3380,
             "targets": [
                 "Héraclès"
             ],
@@ -3911,7 +3913,7 @@
             "name": "Union-Laïos-Jocaste",
             "type": "union",
             "x": 9970,
-            "y": 3400,
+            "y": 3380,
             "targets": [
                 "Oedipe"
             ],
@@ -4030,7 +4032,7 @@
             "name": "Union-Gaïa-Poséidon",
             "type": "union",
             "x": 12300,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Charybde"
             ],
@@ -4092,13 +4094,7 @@
             "name": "Arion",
             "x": 12550,
             "y": 2100,
-            "targets": [
-                {
-                    "target": "Union-Déméter-Poséidon",
-                    "sourceHandle": "top",
-                    "targetHandle": "right"
-                }
-            ],
+            "targets": [],
             "image": "casque",
             "imageProfil": "",
             "description": "",
@@ -4110,6 +4106,11 @@
             "x": 13600,
             "y": 1800,
             "targets": [
+                {
+                    "target": "Union-Perséphone-Zeus",
+                    "sourceHandle": "bottom",
+                    "targetHandle": "top"
+                },
                 {
                     "target": "Union-Antiope-Zeus",
                     "sourceHandle": "left",
@@ -4186,7 +4187,11 @@
             "x": 13585,
             "y": 2100,
             "targets": [
-                "Mélinoé"
+                {
+                    "target": "Union-Perséphone-Zeus",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
             ],
             "image": "https://unebrevehistoiredart.com/wp-content/uploads/2020/09/img_0125.jpg",
             "imageProfil": "",
@@ -4215,7 +4220,7 @@
             "name": "Union-Déméter-Iasion",
             "type": "union",
             "x": 12850,
-            "y": 1650,
+            "y": 1800,
             "targets": [
                 {
                     "target": "Ploutos",
@@ -4259,7 +4264,7 @@
             "name": "Union-Antiope-Zeus",
             "type": "union",
             "x": 13345,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Zéthos",
                 "Amphion"
@@ -4289,7 +4294,7 @@
             "name": "Union-Dioné-Tantale",
             "type": "union",
             "x": 13135,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Niobé (fille de Tantale)",
                 " Pélops "
@@ -4319,7 +4324,7 @@
             "name": "Union-Déméter-Zeus",
             "type": "union",
             "x": 13095,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Perséphone"
             ],
@@ -4332,6 +4337,11 @@
             "x": 14400,
             "y": 1800,
             "targets": [
+                {
+                    "target": "Union-Ixion-Héra",
+                    "sourceHandle": "top",
+                    "targetHandle": "bottom"
+                },
                 {
                     "target": "Union-Héra-Zeus",
                     "sourceHandle": "left",
@@ -4379,7 +4389,7 @@
             "name": "Union-Héra-Zeus",
             "type": "union",
             "x": 14145,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Ilithye",
                 "Hébé",
@@ -4410,7 +4420,7 @@
             "name": "Union-Eurynomé-Zeus",
             "type": "union",
             "x": 14595,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Les Charites"
             ],
@@ -4439,7 +4449,7 @@
             "name": "Union-Léda-Zeus",
             "type": "union",
             "x": 14880,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Castor et Pollux",
                 "Hélène"
@@ -4565,7 +4575,7 @@
             "name": "Union-Maïa-Zeus",
             "type": "union",
             "x": 15180,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Hermès"
             ],
@@ -4594,7 +4604,7 @@
             "name": "Union-Danaé-Zeus",
             "type": "union",
             "x": 16180,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 " Persée "
             ],
@@ -4623,7 +4633,7 @@
             "name": "Union-Callisto-Zeus",
             "type": "union",
             "x": 16480,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Arcas"
             ],
@@ -4646,7 +4656,7 @@
             "name": "Union-Aphrodite-Hermès",
             "type": "union",
             "x": 15325,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Hermaphrodite"
             ],
@@ -4708,7 +4718,7 @@
             "name": "Union-Amphion-Niobé",
             "type": "union",
             "x": 12845,
-            "y": 2470,
+            "y": 2480,
             "targets": [
                 "Niobides"
             ],
@@ -4754,7 +4764,7 @@
             "name": "Union-Pélops-Hippodamie",
             "type": "union",
             "x": 13305,
-            "y": 2470,
+            "y": 2480,
             "targets": [
                 "Atrée",
                 "Thyeste",
@@ -4792,6 +4802,58 @@
             "descriptionCard": "Déesse des fantômes"
         },
         {
+            "id": "Union151",
+            "name": "Union-Perséphone-Zeus",
+            "type": "union",
+            "x": 13785,
+            "y": 2180,
+            "targets": [
+                "Mélinoé"
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "564",
+            "name": "Ixion",
+            "x": 14400,
+            "y": 1480,
+            "targets": [
+                "Union-Ixion-Héra"
+            ],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Giovanni_Battista_Langetti_-_The_Torture_of_Ixion_%2817th-century%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Roi des Lapithes en Thessalie"
+        },
+        {
+            "id": "Union152",
+            "name": "Union-Ixion-Héra",
+            "type": "union",
+            "x": 14470,
+            "y": 1720,
+            "targets": [
+                {
+                    "target": "Les Centaures",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
+            "image": "",
+            "descriptionCard": "+"
+        },
+        {
+            "id": "565",
+            "name": "Les Centaures",
+            "x": 14700,
+            "y": 1480,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Centauro_velho_-_museus_capitolinos.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
+            "description": "",
+            "descriptionCard": "Créatures mi-hommes, mi-chevaux"
+        },
+        {
             "id": "266",
             "name": " Cadmos ",
             "x": 13970,
@@ -4813,7 +4875,7 @@
             "name": "Union-Cadmos-Harmonie ",
             "type": "union",
             "x": 14165,
-            "y": 2470,
+            "y": 2480,
             "targets": [
                 " Sémélée ",
                 " Polydore "
@@ -4904,7 +4966,7 @@
             "name": "Union-Sémélée-Zeus ",
             "type": "union",
             "x": 14145,
-            "y": 2770,
+            "y": 2780,
             "targets": [
                 " Dionysos "
             ],
@@ -5042,7 +5104,7 @@
             "name": "Union-Pan-Euphémé",
             "type": "union",
             "x": 15615,
-            "y": 2470,
+            "y": 2480,
             "targets": [
                 "Silène",
                 "Crotos"
@@ -5118,7 +5180,7 @@
             "name": "Union-Europe-Zeus",
             "type": "union",
             "x": 17610,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Sarpédon",
                 "Rhadamanthe",
@@ -5188,7 +5250,7 @@
             "name": "Union-Minos-Pasiphaé",
             "type": "union",
             "x": 17955,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Androgée",
                 "Ariane",
@@ -5363,7 +5425,7 @@
             "name": "Union-Inachos-Mélia",
             "type": "union",
             "x": 10345,
-            "y": 1190,
+            "y": 1200,
             "targets": [
                 "Phoronée",
                 "Io",
@@ -5428,7 +5490,7 @@
             "name": "Union-Io-Zeus",
             "type": "union",
             "x": 10445,
-            "y": 1420,
+            "y": 1430,
             "targets": [
                 "Épaphos"
             ],
@@ -5487,7 +5549,7 @@
             "name": "Union-Épaphos-Memphis",
             "type": "union",
             "x": 10565,
-            "y": 1620,
+            "y": 1630,
             "targets": [
                 "Libye"
             ],
@@ -5544,7 +5606,7 @@
             "name": "Union-Phylira-Cronos",
             "type": "union",
             "x": 11795,
-            "y": 970,
+            "y": 980,
             "targets": [
                 "Chiron"
             ],
@@ -5578,7 +5640,7 @@
             "name": "Union-Cronos-Rhéa",
             "type": "union",
             "x": 12045,
-            "y": 970,
+            "y": 980,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -5622,7 +5684,7 @@
             "name": "Union-Évère-Chariclo",
             "type": "union",
             "x": 11425,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Tirésias"
             ],
@@ -5656,7 +5718,7 @@
             "name": "Union-Chariclo-Chiron",
             "type": "union",
             "x": 11675,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Ocyrhoé"
             ],
@@ -5809,7 +5871,7 @@
             "name": "Union-Briarée-Cymopolée",
             "type": "union",
             "x": 13445,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Oeolyce"
             ],
@@ -5866,7 +5928,7 @@
             "name": "Union-Anchise-Aphrodite",
             "type": "union",
             "x": 13875,
-            "y": 970,
+            "y": 980,
             "targets": [
                 "Énée"
             ],
@@ -5995,7 +6057,7 @@
             "name": "Union-Électre-Zeus",
             "type": "union",
             "x": 12615,
-            "y": 1420,
+            "y": 1430,
             "targets": [
                 "Dardanos",
                 "Iasion"
@@ -6053,7 +6115,7 @@
             "name": "Union-Japet-Clymène",
             "type": "union",
             "x": 15695,
-            "y": 970,
+            "y": 980,
             "targets": [
                 "Épiméthée",
                 "Prométhée",
@@ -6103,7 +6165,7 @@
             "name": "Union-Épiméthée-Pandore",
             "type": "union",
             "x": 15495,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Pyrrha"
             ],
@@ -6149,7 +6211,7 @@
             "name": "Union-Prométhée-Pronoia",
             "type": "union",
             "x": 15995,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Deucalion"
             ],
@@ -6224,7 +6286,7 @@
             "name": "Union-Atlas-Pléioné",
             "type": "union",
             "x": 17095,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Hyas",
                 "Hyades",
@@ -6518,7 +6580,7 @@
             "name": "Union-Théia-Hypérion",
             "type": "union",
             "x": 18795,
-            "y": 970,
+            "y": 980,
             "targets": [
                 "Hélios",
                 " Éos ",
@@ -6581,7 +6643,7 @@
             "name": "Union-Hélios-Perséis",
             "type": "union",
             "x": 18765,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Pasiphaé",
                 "Éétès",
@@ -6613,7 +6675,7 @@
             "name": "Union-Hélios-Néère",
             "type": "union",
             "x": 19015,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Lampétie et Phaétus"
             ],
@@ -6642,7 +6704,7 @@
             "name": "Union-Hélios-Clymène",
             "type": "union",
             "x": 19265,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Héliades",
                 "Phaéton"
@@ -6672,7 +6734,7 @@
             "name": "Union-Hélios-Hymine",
             "type": "union",
             "x": 19515,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Augias"
             ],
@@ -6762,7 +6824,7 @@
             "name": "Union-Céphale-Éos",
             "type": "union",
             "x": 20045,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Éosphoros et Hespéros"
             ],
@@ -6852,7 +6914,7 @@
             "name": "Union-Apollon-Chioné",
             "type": "union",
             "x": 19995,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Philammon"
             ],
@@ -6886,7 +6948,7 @@
             "name": "Union-Chioné-Hermès",
             "type": "union",
             "x": 20245,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Autolycos"
             ],
@@ -6954,7 +7016,7 @@
             "name": "Union-Zeus-Séléné",
             "type": "union",
             "x": 21045,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "Pandia",
                 "Hersé"
@@ -6989,7 +7051,7 @@
             "name": "Union-Séléné-Endymion",
             "type": "union",
             "x": 21295,
-            "y": 1220,
+            "y": 1230,
             "targets": [
                 "50 filles"
             ],
@@ -7046,7 +7108,7 @@
             "name": "Union-Hersé-Hermès",
             "type": "union",
             "x": 21325,
-            "y": 1470,
+            "y": 1480,
             "targets": [
                 " Céphale "
             ],
@@ -7121,7 +7183,7 @@
             "name": "Union-Mérope-Sisyphe",
             "type": "union",
             "x": 18145,
-            "y": 1470,
+            "y": 1480,
             "targets": [
                 "Glaucos"
             ],
@@ -7150,7 +7212,7 @@
             "name": "Union-Glaucos-Eurymédé",
             "type": "union",
             "x": 18262,
-            "y": 1670,
+            "y": 1680,
             "targets": [
                 "Bellérophon"
             ],
@@ -7190,7 +7252,7 @@
             "name": "Union-Céyx-Alcyone",
             "type": "union",
             "x": 20195,
-            "y": 1820,
+            "y": 1830,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -7251,7 +7313,7 @@
             "name": "Union-Pandore-Épiméthée",
             "type": "union",
             "x": -2874,
-            "y": 170,
+            "y": 180,
             "targets": [
                 " Pyrrha "
             ],
@@ -7297,7 +7359,7 @@
             "name": "Union-Prométhée-Pronoia ",
             "type": "union",
             "x": -2494,
-            "y": 170,
+            "y": 180,
             "targets": [
                 " Deucalion "
             ],
@@ -7343,7 +7405,7 @@
             "name": "Union-Pyrrha-Deucalion",
             "type": "union",
             "x": -2684,
-            "y": 420,
+            "y": 430,
             "targets": [
                 "Hellen"
             ],
@@ -7389,7 +7451,7 @@
             "name": "Union-Hellen-Orséis",
             "type": "union",
             "x": -2684,
-            "y": 670,
+            "y": 680,
             "targets": [
                 "Xouthos",
                 "Éole",
@@ -7518,7 +7580,7 @@
             "name": "Union-Thémisto-Athamas",
             "type": "union",
             "x": -3544,
-            "y": 1270,
+            "y": 1280,
             "targets": [
                 "Schoenée"
             ],
@@ -7530,7 +7592,7 @@
             "name": "Union-Néphélé-Athamas",
             "type": "union",
             "x": -3344,
-            "y": 1270,
+            "y": 1280,
             "targets": [
                 "Hellé",
                 "Phrixos"
@@ -7543,7 +7605,7 @@
             "name": "Union-Athamas-Ino",
             "type": "union",
             "x": -3144,
-            "y": 1270,
+            "y": 1280,
             "targets": [
                 " Mélicerte ",
                 " Léarque "
@@ -7647,7 +7709,7 @@
             "name": "Union-Sisyphe-Mérope",
             "type": "union",
             "x": -2642,
-            "y": 1270,
+            "y": 1280,
             "targets": [
                 " Glaucos "
             ],
@@ -7693,7 +7755,7 @@
             "name": "Union-Glaucos-Eurymédé ",
             "type": "union",
             "x": -2642,
-            "y": 1570,
+            "y": 1580,
             "targets": [
                 " Bellérophon "
             ],
@@ -7750,7 +7812,7 @@
             "name": "Union-Salmonée-Alcidice",
             "type": "union",
             "x": -2024,
-            "y": 1270,
+            "y": 1280,
             "targets": [
                 " Tyro "
             ],
@@ -7818,7 +7880,7 @@
             "name": "Union-Tyro-Poséidon ",
             "type": "union",
             "x": -2124,
-            "y": 1570,
+            "y": 1580,
             "targets": [
                 "Nélée",
                 " Pélias "
@@ -7831,7 +7893,7 @@
             "name": "Union-Tyro-Créthée",
             "type": "union",
             "x": -1924,
-            "y": 1570,
+            "y": 1580,
             "targets": [
                 "Phérès",
                 "Éson"
@@ -7981,7 +8043,7 @@
             "name": "Union-Jason-Médée",
             "type": "union",
             "x": -1690,
-            "y": 2170,
+            "y": 2180,
             "targets": [
                 "Merméros et Phérès"
             ],
@@ -8056,7 +8118,7 @@
             "name": "Union-Schoenée-Clymène",
             "type": "union",
             "x": -3762,
-            "y": 1570,
+            "y": 1580,
             "targets": [
                 "Atalante"
             ],
@@ -8085,7 +8147,7 @@
             "name": "Union-Atalante-Hippomène",
             "type": "union",
             "x": -3762,
-            "y": 1870,
+            "y": 1880,
             "targets": [
                 "Parthénopée"
             ],
@@ -8986,7 +9048,7 @@
             "name": "Union-Zeus-Io",
             "type": "union",
             "x": -5881,
-            "y": 170,
+            "y": 180,
             "targets": [
                 " Épaphos "
             ],
@@ -8998,7 +9060,7 @@
             "name": "Union-Poséidon-Libye",
             "type": "union",
             "x": -5881,
-            "y": 770,
+            "y": 780,
             "targets": [
                 " Agénor "
             ],
@@ -9010,7 +9072,7 @@
             "name": "Union-Cadmos-Harmonie  ",
             "type": "union",
             "x": -6278,
-            "y": 1370,
+            "y": 1380,
             "targets": [
                 " Autonoé ",
                 "  Ino  ",
@@ -9026,7 +9088,7 @@
             "name": "Union-Jocaste-Laïos",
             "type": "union",
             "x": -6190,
-            "y": 2570,
+            "y": 2580,
             "targets": [
                 " Oedipe "
             ],
@@ -9038,7 +9100,7 @@
             "name": "Union-Jocaste-Oedipe",
             "type": "union",
             "x": -6190,
-            "y": 2870,
+            "y": 2880,
             "targets": [
                 " Étéocle ",
                 " Polynice ",
@@ -9053,7 +9115,7 @@
             "name": "Union-Zeus-Sémélée",
             "type": "union",
             "x": -6094,
-            "y": 1670,
+            "y": 1680,
             "targets": [
                 "  Dionysos  "
             ],
@@ -9065,7 +9127,7 @@
             "name": "Union-Zeus-Europe",
             "type": "union",
             "x": -5484,
-            "y": 1370,
+            "y": 1380,
             "targets": [
                 " Rhadamanthe ",
                 " Minos "
@@ -9078,7 +9140,7 @@
             "name": "Union-Minos-Pasiphaé ",
             "type": "union",
             "x": -5342,
-            "y": 1670,
+            "y": 1680,
             "targets": [
                 " Androgée ",
                 " Ariane ",
@@ -9093,7 +9155,7 @@
             "name": "Union-Pélops-Hippodamie ",
             "type": "union",
             "x": -4706,
-            "y": 1970,
+            "y": 1980,
             "targets": [
                 " Atrée ",
                 " Thyeste ",
@@ -9107,7 +9169,7 @@
             "name": "Union-Aérope-Atrée",
             "type": "union",
             "x": -5086,
-            "y": 2270,
+            "y": 2280,
             "targets": [
                 "Agamemnon",
                 "Ménélas"
@@ -9120,7 +9182,7 @@
             "name": "Union-Clytemnestre-Agamemnon",
             "type": "union",
             "x": -5278,
-            "y": 2570,
+            "y": 2580,
             "targets": [
                 "Oreste",
                 "Iphigénie",
@@ -9134,7 +9196,7 @@
             "name": "Union-Ménélas-Hélène",
             "type": "union",
             "x": -4894,
-            "y": 2570,
+            "y": 2580,
             "targets": [
                 "Hermione"
             ],
@@ -9146,7 +9208,7 @@
             "name": "Union-Éthra-Égée",
             "type": "union",
             "x": -4326,
-            "y": 2570,
+            "y": 2580,
             "targets": [
                 "  Thésée  "
             ],
@@ -9399,7 +9461,7 @@
             "name": "Union-Dardanus-Batca",
             "type": "union",
             "x": -7598,
-            "y": 470,
+            "y": 480,
             "targets": [
                 "Érichthonios (fils de Dardanos)"
             ],
@@ -9411,7 +9473,7 @@
             "name": "Union-Priam-Hécube",
             "type": "union",
             "x": -7790,
-            "y": 1970,
+            "y": 1980,
             "targets": [
                 "Hector",
                 "Déiphobe",
@@ -9425,7 +9487,7 @@
             "name": "Union-Anchise-Aphrodite ",
             "type": "union",
             "x": -7406,
-            "y": 1970,
+            "y": 1980,
             "targets": [
                 " Énée "
             ],
@@ -9724,7 +9786,7 @@
             "image": "casque",
             "imageProfil": "",
             "description": "",
-            "descriptionCard": "La medecine"
+            "descriptionCard": "Ancêtre des Ioniens"
         },
         {
             "id": "551",
@@ -9827,7 +9889,7 @@
             "name": "Union-Égée-Éthra",
             "type": "union",
             "x": -9602,
-            "y": 1670,
+            "y": 1680,
             "targets": [
                 "   Thésée   "
             ],
@@ -9839,7 +9901,7 @@
             "name": "Union-Thésée-Antiope",
             "type": "union",
             "x": -9702,
-            "y": 1970,
+            "y": 1980,
             "targets": [
                 " Hippolyte (fils de Thésée) "
             ],
@@ -9851,7 +9913,7 @@
             "name": "Union-Thésée-Phèdre",
             "type": "union",
             "x": -9502,
-            "y": 1970,
+            "y": 1980,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -9861,7 +9923,7 @@
             "name": "Union-Borée-Orithyie",
             "type": "union",
             "x": -9318,
-            "y": 1070,
+            "y": 1080,
             "targets": [
                 " Zéthos ",
                 "Calais"
@@ -9874,7 +9936,7 @@
             "name": "Union-Apollon-Créuse",
             "type": "union",
             "x": -8934,
-            "y": 1070,
+            "y": 1080,
             "targets": [
                 " Ion "
             ],
@@ -9886,7 +9948,7 @@
             "name": "Union-Créuse-Xuthos",
             "type": "union",
             "x": -8734,
-            "y": 1070,
+            "y": 1080,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -9896,7 +9958,7 @@
             "name": "Union-Procris-Céphale",
             "type": "union",
             "x": -8350,
-            "y": 1070,
+            "y": 1080,
             "targets": [
                 "Arcisios"
             ],
@@ -9925,7 +9987,7 @@
             "name": "Union-Thésée-Antiope  ",
             "type": "union",
             "x": -4201,
-            "y": 2870,
+            "y": 2880,
             "targets": [
                 "Hippolyte (fils de Thésée)"
             ],
@@ -9954,7 +10016,7 @@
             "name": "Union-Tros-Callirrhoé",
             "type": "union",
             "x": -7473,
-            "y": 1070,
+            "y": 1080,
             "targets": [
                 "Ilus",
                 "Assaracus"
@@ -9967,7 +10029,7 @@
             "name": "Union-Procné-Térée",
             "type": "union",
             "x": -8483,
-            "y": 770,
+            "y": 780,
             "targets": [],
             "image": "",
             "descriptionCard": "+"
@@ -10024,7 +10086,7 @@
             "name": "Union-Laërte-Anticlée",
             "type": "union",
             "x": -8375,
-            "y": 1670,
+            "y": 1680,
             "targets": [
                 "Odysseus"
             ],
@@ -10053,7 +10115,7 @@
             "name": "Union-Ulysse-Pénélope",
             "type": "union",
             "x": -8375,
-            "y": 1970,
+            "y": 1980,
             "targets": [
                 "Télémaque"
             ],

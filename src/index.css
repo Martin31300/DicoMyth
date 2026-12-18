@@ -24,6 +24,8 @@
     --shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
     --border: 2px solid black;
 
+    --nav-h: 84px; /* hauteur du menu fixe (logo 40 px + 2 x 20 px de marge + bordure) : ce qui se colle en haut se place dessous */
+
     /* thème clair (par défaut) */
     color-scheme: light;
     --creme: #f5f1e6; /* crème fixe : texte posé sur des images, il ne s'inverse jamais */

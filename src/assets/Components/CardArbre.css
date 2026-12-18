@@ -61,11 +61,10 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* personnage sans photo : le casque tient en entier sur fond crème */
+/* personnage sans photo : le casque remplit toute la case, comme une vraie image (il est sur fond blanc) */
 .ImgSansPhoto {
-    object-fit: contain;
-    padding: 14px 14px 56px;
-    background: var(--creme); /* le casque est un JPG sur fond blanc : il garde un fond crème dans les deux thèmes */
+    object-fit: cover;
+    background: #fff;
     filter: none;
 }
 
@@ -162,4 +161,30 @@
 
 @media (prefers-reduced-motion: reduce) {
     .DivCardArbre, .ImgCardArbre, .BarreCardArbre, .FiletCardArbre, .ProjecteurCardArbre { transition: none; }
+}
+
+/* Dézoomé (zoom < 0,6, voir CardArbre.tsx) : on coupe ce qui ne se voit pas de loin mais coûte cher à redessiner
+   à chaque déplacement, sur des centaines de cartes : ombre floue, filtre de l'image, projecteur, animations.
+   De près, tout revient à l'identique. */
+.CardLegere,
+.CardLegere:hover {
+    box-shadow: none;
+    transition: none;
+}
+
+.CardLegere .ImgCardArbre,
+.CardLegere:hover .ImgCardArbre {
+    filter: none;
+    transition: none;
+    transform: none;
+}
+
+.CardLegere .ProjecteurCardArbre {
+    display: none;
+}
+
+/* points d'accroche des liens (petits ronds haut / bas / gauche / droite) : toujours là pour les liens, jamais visibles */
+.DivCardArbre .react-flow__handle {
+    opacity: 0;
+    pointer-events: none;
 }

@@ -4,7 +4,8 @@ import Dictionnaire from "./assets/Pages/Dictionnaire"
 import Home from "./assets/Pages/Home";
 import ProfilHero from "./assets/Pages/ProfilHero";
 import Arbre from "./assets/Pages/Arbre";
-import Mythes from "./assets/Pages/Mythes";
+import Auteurs from "./assets/Pages/Auteurs";
+import { Navigate } from "react-router";
 
 const Routes = createBrowserRouter([
     {
@@ -27,7 +28,12 @@ const Routes = createBrowserRouter([
                 path: "/arbre",
             },
             {
-                element: <Mythes />,
+                element: <Auteurs />,
+                path: "/auteurs",
+            },
+            {
+                // l'ancienne page Mythes a été remplacée par Auteurs : les anciens liens y mènent
+                element: <Navigate to="/auteurs" replace />,
                 path: "/mythes",
             }
         ]

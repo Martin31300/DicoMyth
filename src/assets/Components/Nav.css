@@ -19,7 +19,7 @@
 .logo {
     height: 40px;
     width: auto;
-    border-radius: 300px;
+    /* logo Dédale (labyrinthe carré) : plus d'arrondi, il couperait les coins */
 }
 
 .divNav {

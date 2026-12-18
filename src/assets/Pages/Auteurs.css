@@ -1,0 +1,927 @@
+/* Page Auteurs : onglets, frise, cartes et fiche. Couleurs = variables du site (clair / sombre, voir index.css). */
+
+/* couleur de chaque rôle d'auteur (bandes de la frise, points des œuvres, pastilles) */
+:root {
+    --role-epique: #B08D2E;
+    --role-lyrique: #B0476B;
+    --role-tragique: #A3432A;
+    --role-comique: #4C8C4A;
+    --role-mythographe: #3F6FA8;
+    --role-historien: #7A5BA6;
+    --role-philosophe: #2F8A88;
+    --role-romancier: #C06A2B;
+    --frise-piste: rgba(46, 46, 46, 0.045);
+    --epoque-a: rgba(194, 169, 95, 0.16);
+    --epoque-b: rgba(194, 169, 95, 0.3);
+}
+
+[data-theme="dark"] {
+    --role-epique: #E2C26A;
+    --role-lyrique: #E58FAE;
+    --role-tragique: #E4785C;
+    --role-comique: #8CCB86;
+    --role-mythographe: #86B2E8;
+    --role-historien: #B59BE0;
+    --role-philosophe: #6FCFCB;
+    --role-romancier: #EDA163;
+    --frise-piste: rgba(242, 238, 227, 0.05);
+    --epoque-a: rgba(226, 194, 106, 0.12);
+    --epoque-b: rgba(226, 194, 106, 0.24);
+}
+
+.mainAuteurs {
+    font-family: var(--texte); /* la page n'hérite que de Times : on pose la police du site */
+    margin-top: var(--nav-h);
+    padding: 0 0 80px;
+}
+
+/* ---------- En-tête et onglets ---------- */
+.auteursTete {
+    text-align: center;
+    padding: 70px 24px 10px;
+}
+
+.auteursTete h1 {
+    font-size: 60px;
+    margin: 0 0 10px;
+}
+
+.auteursTete > p {
+    max-width: 620px;
+    margin: 0 auto 26px;
+    color: var(--grey-color);
+    line-height: 1.5;
+}
+
+.auteursOnglets {
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--light-grey-color);
+}
+
+.auteursOnglets button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: var(--citation);
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.auteursOnglets button span {
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--grey-color);
+}
+
+.auteursOnglets button.actif {
+    background: var(--page-bg);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.auteursOnglets button:focus-visible,
+.auteursFiltres button:focus-visible,
+.carteA:focus-visible {
+    outline: 2px solid var(--jaune-color);
+    outline-offset: 2px;
+}
+
+/* ---------- Filtres ---------- */
+.auteursFiltres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 22px;
+    margin: 22px 40px 0;
+}
+
+.auteursRoles,
+.auteursLangue,
+.auteursGenres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+
+.auteursFiltres button,
+.auteursGenres button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 13px;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.25s, border-color 0.25s, opacity 0.25s, transform 0.25s;
+}
+
+.auteursFiltres button i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.auteursFiltres button:hover,
+.auteursGenres button:hover {
+    border-color: var(--jaune-color);
+    transform: translateY(-1px);
+}
+
+.auteursRoles button.actif {
+    border-color: var(--dark-color);
+    background: var(--light-grey-color);
+}
+
+.auteursRoles button.eteint {
+    opacity: 0.4;
+}
+
+.auteursFiltres .auteursTous {
+    border-style: dashed;
+}
+
+.auteursLangue button.actif,
+.auteursGenres button.actif {
+    background: var(--jaune-color);
+    border-color: var(--jaune-color);
+    color: #000;
+}
+
+/* ---------- Onglet Frise ---------- */
+.auteursAnnee {
+    margin: 26px 40px 4px;
+    color: var(--grey-color);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.auteursAnnee strong {
+    color: var(--dark-color);
+    font-family: var(--citation);
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.auteursAide {
+    margin: 6px 40px 0;
+    color: var(--grey-color);
+    font-size: 12px;
+}
+
+.auteursFiche {
+    max-width: 1180px;
+    margin: 30px auto 0;
+    padding: 0 40px;
+    min-height: 60vh;
+    scroll-margin-top: calc(var(--nav-h) + 16px);
+}
+
+.frise {
+    position: relative;
+    width: 100%;
+}
+
+.friseSvg {
+    display: block;
+    cursor: grab;
+    user-select: none;
+    font-family: inherit;
+}
+
+.friseSvg:active {
+    cursor: grabbing;
+}
+
+.friseAxe {
+    stroke: var(--grey-color);
+    opacity: 0.6;
+}
+
+.friseGrad {
+    fill: var(--grey-color);
+    font-size: 11.5px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.friseEpoque0 { fill: var(--epoque-a); }
+.friseEpoque1 { fill: var(--epoque-b); }
+
+.friseEpoqueNom {
+    fill: var(--dark-color);
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+}
+
+.frisePiste {
+    fill: var(--frise-piste);
+}
+
+.friseTitrePiste {
+    fill: var(--grey-color);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.friseLegende {
+    fill: var(--grey-color);
+    font-size: 11px;
+}
+
+.friseLien {
+    fill: var(--jaune-color);
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.friseAuteur,
+.friseOeuvre {
+    cursor: pointer;
+}
+
+.friseAuteur:hover rect:first-of-type {
+    fill-opacity: 0.45;
+}
+
+.friseNomAuteur {
+    fill: var(--dark-color);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.friseSel {
+    stroke: var(--dark-color);
+    stroke-width: 1.5;
+}
+
+.friseTrait {
+    stroke: var(--grey-color);
+    stroke-dasharray: 2 3;
+    opacity: 0.6;
+}
+
+.friseOeuvre circle {
+    transition: r 0.2s;
+}
+
+.friseOeuvre:hover circle {
+    stroke: var(--dark-color);
+    stroke-width: 2;
+}
+
+.friseTitreOeuvre {
+    fill: var(--grey-color);
+    font-size: 12px;
+    font-weight: 500;
+    stroke: var(--page-bg);
+    stroke-width: 3px;
+    paint-order: stroke;
+}
+
+.friseOeuvre:hover .friseTitreOeuvre,
+.friseTitreSel {
+    fill: var(--dark-color);
+    font-weight: 600;
+}
+
+.friseBulle {
+    fill: var(--jaune-color);
+    stroke: var(--page-bg);
+    stroke-width: 2;
+}
+
+.friseBulleNombre {
+    fill: #000;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.friseCurseur {
+    stroke: var(--jaune-color);
+    stroke-width: 2;
+}
+
+.frisePastille {
+    cursor: ew-resize;
+}
+
+.frisePastille rect {
+    fill: var(--jaune-color);
+}
+
+.frisePastille text {
+    fill: #000;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.friseZoom {
+    position: absolute;
+    right: 12px;
+    top: 44px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 999px;
+    background: rgba(var(--light-color-rgb), 0.85);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.friseZoom button {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    background: transparent;
+    color: var(--dark-color);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.friseZoom span {
+    height: 1px;
+    margin: 0 8px;
+    background: var(--light-grey-color);
+}
+
+.friseListe {
+    position: absolute;
+    z-index: 10;
+    width: 280px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 16px;
+    background: rgba(var(--light-color-rgb), 0.92);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.friseListeTete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+    padding: 0 4px;
+    color: var(--grey-color);
+    font-size: 12px;
+}
+
+.friseListe button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 6px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.friseListeTete button {
+    width: auto;
+    color: var(--grey-color);
+}
+
+.friseListe button:hover {
+    background: var(--light-grey-color);
+}
+
+.friseListe button i {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.friseListe button span {
+    margin-left: auto;
+    color: var(--grey-color);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* ---------- Onglets Œuvres et Auteurs : grilles de cartes ---------- */
+.auteursGrilleZone {
+    margin: 28px 10% 0;
+}
+
+.auteursRecherche {
+    margin-bottom: 16px;
+}
+
+.auteursGenres {
+    margin-bottom: 6px;
+}
+
+.auteursCompte {
+    margin: 14px 0 18px;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--grey-color);
+}
+
+.auteursGrille {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 22px;
+}
+
+.auteursVide {
+    text-align: center;
+    color: var(--grey-color);
+    margin: 60px 0;
+}
+
+.carteA {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    padding: 0;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(194, 169, 95, 0.35);
+    border-radius: 16px;
+    background: #0e0d0b;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s, border-color 0.5s;
+}
+
+.carteA:hover {
+    transform: translateY(-6px);
+    border-color: rgba(194, 169, 95, 0.9);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4), 0 0 22px rgba(194, 169, 95, 0.25);
+}
+
+.carteA img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9) saturate(0.95);
+    transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.7s;
+}
+
+.carteA:hover img {
+    transform: scale(1.08);
+    filter: brightness(1) saturate(1.08);
+}
+
+/* pas d'image : une grande initiale dorée */
+.carteAVide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30%;
+    font-family: var(--citation);
+    font-size: 96px;
+    color: var(--fiche-couleur);
+    background: radial-gradient(circle at 50% 35%, rgba(194, 169, 95, 0.18), transparent 60%), #15130f;
+}
+
+.carteA::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, transparent 45%, rgba(14, 13, 11, 0.65) 68%, rgba(14, 13, 11, 0.96) 98%);
+}
+
+.carteAFilet {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 31%;
+    z-index: 3;
+    height: 2px;
+    background: linear-gradient(90deg, var(--fiche-couleur), transparent);
+    transform: scaleX(0.22);
+    transform-origin: left;
+    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.carteA:hover .carteAFilet {
+    transform: scaleX(1);
+}
+
+.carteATexte {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.carteATexte small {
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #C2A95F;
+}
+
+.carteATexte strong {
+    font-family: var(--citation);
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #f5f1e6;
+}
+
+.carteATexte em {
+    font-size: 12px;
+    color: #d8d2c4;
+}
+
+/* ---------- Panneau de fiche (onglets en cartes) ---------- */
+.auteursPanneauFond {
+    position: fixed;
+    inset: 0;
+    z-index: 20000;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(3px);
+    animation: fondu 0.25s ease;
+}
+
+.auteursPanneau {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(760px, 100%);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 56px 36px 40px;
+    background: var(--page-bg);
+    box-shadow: -20px 0 40px rgba(0, 0, 0, 0.3);
+    animation: glisse 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.auteursFermer {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--dark-color);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auteursFermer:hover {
+    background: var(--light-grey-color);
+}
+
+@keyframes fondu {
+    from { opacity: 0; }
+}
+
+@keyframes glisse {
+    from { transform: translateX(40px); opacity: 0; }
+}
+
+/* ---------- La fiche ---------- */
+.ficheVide {
+    padding: 40px 0;
+    text-align: center;
+    color: var(--grey-color);
+    border-top: 1px solid var(--light-grey-color);
+}
+
+.ficheA {
+    border-top: 3px solid var(--fiche-couleur);
+    padding-top: 26px;
+}
+
+.ficheATete {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.ficheATexte {
+    flex: 1;
+    min-width: 0;
+}
+
+.ficheASurtitre {
+    margin: 0 0 6px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--fiche-couleur);
+}
+
+.ficheA h2 {
+    margin: 0;
+    font-family: var(--citation);
+    font-weight: 400;
+    font-size: 46px;
+    line-height: 1.05;
+}
+
+.ficheADates {
+    margin: 8px 0 0;
+    color: var(--grey-color);
+}
+
+.ficheALien {
+    margin: 14px 0 0;
+    color: var(--grey-color);
+}
+
+.ficheAResume {
+    margin: 14px 0 0;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.ficheAPuce {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 6px 6px 0;
+    padding: 6px 12px;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: border-color 0.25s, transform 0.25s;
+}
+
+.ficheAPuce:hover {
+    border-color: var(--fiche-couleur);
+    transform: translateY(-1px);
+}
+
+.ficheAPuce i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.ficheAPuce small {
+    color: var(--grey-color);
+    font-size: 11px;
+}
+
+.ficheAOeuvres {
+    margin-top: 18px;
+}
+
+.ficheAOeuvres > span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--grey-color);
+}
+
+.ficheAFrise {
+    margin-top: 14px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--jaune-color);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.ficheAImage {
+    flex: 0 0 38%;
+    margin: 0;
+}
+
+.ficheAImage img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    background: var(--light-grey-color);
+}
+
+.ficheAWiki {
+    margin-top: 24px;
+    max-width: 760px;
+}
+
+.ficheADescription {
+    margin: 0 0 8px;
+    font-style: italic;
+    color: var(--grey-color);
+}
+
+.ficheAExtrait,
+.ficheAArticle p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.ficheANote,
+.ficheAAttente,
+.ficheASource {
+    font-size: 13px;
+    color: var(--grey-color);
+}
+
+.ficheANote {
+    padding: 8px 12px;
+    border-left: 3px solid var(--fiche-couleur);
+    background: var(--light-grey-color);
+    border-radius: 0 8px 8px 0;
+}
+
+.ficheASource a {
+    color: inherit;
+}
+
+.ficheASuite {
+    margin: 8px 0 16px;
+    padding: 9px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--jaune-color);
+    color: #000;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.ficheASuite:hover {
+    filter: brightness(1.08);
+}
+
+.ficheAArticle {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 28px;
+    margin-top: 10px;
+}
+
+.ficheASommaire {
+    position: sticky;
+    top: calc(var(--nav-h) + 16px);
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-height: calc(100vh - var(--nav-h) - 40px);
+    overflow-y: auto;
+    border-left: 1px solid var(--light-grey-color);
+}
+
+.auteursPanneau .ficheAArticle {
+    grid-template-columns: 1fr;
+}
+
+.auteursPanneau .ficheASommaire {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-left: 0;
+}
+
+.ficheASommaire button {
+    padding: 5px 10px;
+    border: 0;
+    background: none;
+    color: var(--grey-color);
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.ficheASommaire button:hover {
+    color: var(--dark-color);
+}
+
+.ficheAArticle section {
+    scroll-margin-top: calc(var(--nav-h) + 16px);
+}
+
+.ficheAArticle h3 {
+    margin: 22px 0 10px;
+    font-family: var(--citation);
+    font-weight: 400;
+    font-size: 26px;
+}
+
+.ficheAArticle h4 {
+    margin: 16px 0 8px;
+    font-size: 15px;
+}
+
+/* ---------- Petits écrans ---------- */
+@media screen and (max-width: 900px) {
+    .auteursTete h1 {
+        font-size: 40px;
+    }
+
+    .auteursFiltres,
+    .auteursAnnee,
+    .auteursAide {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    .auteursGrilleZone {
+        margin: 24px 16px 0;
+    }
+
+    .auteursGrille {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 14px;
+    }
+
+    .auteursFiche {
+        padding: 0 16px;
+    }
+
+    .ficheATete {
+        flex-direction: column-reverse;
+    }
+
+    .ficheAImage {
+        width: 100%;
+    }
+
+    .ficheA h2 {
+        font-size: 34px;
+    }
+
+    .ficheAArticle {
+        grid-template-columns: 1fr;
+    }
+
+    .ficheASommaire {
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+        border-left: 0;
+    }
+
+    .auteursPanneau {
+        padding: 56px 18px 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .auteursOnglets button {
+        padding: 8px 13px;
+        font-size: 16px;
+    }
+
+    .auteursTete {
+        padding-top: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carteA, .carteA img, .carteAFilet, .auteursPanneau, .auteursPanneauFond { transition: none; animation: none; }
+}

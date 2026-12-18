@@ -28,11 +28,11 @@ const contents = [
         path: "/dictionnaire",
     },
     {
-        title: "Mythes",
-        text: "Les plus grands mythes mythologiques",
+        title: "Auteurs",
+        text: "Les poètes et les œuvres qui racontent les mythes",
         image:
             "https://www.lumieresdesetoiles.com/wp-content/uploads/2021/10/palais-du-te.jpeg",
-        path: "/mythes",
+        path: "/auteurs",
     },
 ];
 

@@ -1,4 +1,5 @@
 import "./CardArbre.css"
+import { useEffect, useState } from "react";
 import { Handle, Position, useStore } from 'reactflow';
 import { cardThumb, hasPhoto } from "../../lib/thumb";
 
@@ -25,7 +26,39 @@ interface custumNodeProps {
 }
 
 // En dessous de ce zoom, les cartes sont illisibles : on n'affiche plus ni image ni texte (beaucoup plus fluide).
-const ZOOM_DETAILS = 0.25;
+// MIS DE CÔTÉ (test) : à 0 les cartes gardent toujours leur image, le mode « nom seul » ne s'active plus jamais.
+// Pour le remettre : ZOOM_DETAILS = 0.18 (dernier réglage choisi ; à l'origine 0,25).
+const ZOOM_DETAILS = 0;
+
+// Qualité des images selon le zoom (« niveau de détail ») : de loin une carte fait 40 à 80 px à l'écran, inutile de
+// télécharger et décoder une image de 500 px. Paliers : zoom < 0,45 -> 120 px ; < 0,9 -> 330 px ; < 2 -> 500 px ; au-delà 960 px.
+// (largeurs standard de Wikimedia ; les images des autres sites restent telles quelles)
+const PALIERS_ZOOM = [0.45, 0.9, 2];
+const LARGEURS_ZOOM = [120, 330, 500, 960];
+
+// En dessous de ce zoom, on coupe les effets qu'on ne voit pas de loin (ombre floue, filtre, projecteur) : plus fluide.
+const ZOOM_EFFETS = 0.6;
+
+// Image d'une carte. Elle ne fait que MONTER en qualité : en dézoomant, une carte déjà chargée en grand garde son image
+// (pas de nouveau téléchargement). En zoomant, la petite image reste affichée jusqu'à ce que la grande soit prête : pas de flash.
+function useImageCarte(image: string, palier: number) {
+    const [max, setMax] = useState(palier);
+    const voulu = Math.max(max, palier);
+    const cible = cardThumb(image, LARGEURS_ZOOM[voulu]);
+    const [src, setSrc] = useState(cible);
+    useEffect(() => {
+        if (palier > max) setMax(palier);
+    }, [palier, max]);
+    useEffect(() => {
+        if (!cible || cible === src) return;
+        const img = new Image();
+        img.onload = () => setSrc(cible);
+        // grande version refusée (image d'origine plus petite que la largeur demandée) : on garde celle qu'on a
+        img.src = cible;
+        return () => { img.onload = null; };
+    }, [cible, src]);
+    return src;
+}
 
 // Taille de police du nom quand on est dézoomé : la plus grande possible tant que le nom tient dans la case (160x180 px,
 // on garde ~140x150 px utiles). Le nom peut passer sur plusieurs lignes ; plus il est long, plus la police est petite.
@@ -57,16 +90,19 @@ function suivreSouris(e: React.MouseEvent<HTMLDivElement>) {
 const CustomNode = ({ data }: custumNodeProps) => {
     // sélecteur booléen : la carte ne se redessine que quand on franchit le seuil, pas à chaque molette
     const showDetails = useStore((s) => s.transform[2] >= ZOOM_DETAILS);
+    const palier = useStore((s) => PALIERS_ZOOM.filter((z) => s.transform[2] >= z).length); // 0 à 3
+    const leger = useStore((s) => s.transform[2] < ZOOM_EFFETS);
+    const src = useImageCarte(data.image, palier);
     return (
-        <div className={showDetails ? "DivCardArbre" : "DivCardArbre CardDezoom"} onMouseMove={suivreSouris} style={showDetails ? undefined : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <div className={"DivCardArbre" + (showDetails ? "" : " CardDezoom") + (leger ? " CardLegere" : "")} onMouseMove={suivreSouris} style={showDetails ? undefined : { height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             {!showDetails && (
                 <span style={{ fontSize: fitFontSize(data.name), fontWeight: 700, lineHeight: 1.15, padding: '0 10px', textAlign: 'center', overflowWrap: 'normal', color: 'var(--dark-color)' }}>
                     {data.name.trim()}
                 </span>
             )}
             {showDetails && <>
-            {/* cardThumb : version réduite des images Wikimedia ; lazy + async : ne bloquent pas l'affichage */}
-            <img src={cardThumb(data.image)} alt={data.name} className={"ImgCardArbre" + (hasPhoto(data.image) ? "" : " ImgSansPhoto")} loading="lazy" decoding="async" onError={(e) => { if (hasPhoto(data.image) && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
+            {/* version réduite des images Wikimedia, à la taille du zoom (useImageCarte) ; lazy + async : ne bloquent pas l'affichage */}
+            <img src={src} alt={data.name} className={"ImgCardArbre" + (hasPhoto(data.image) ? "" : " ImgSansPhoto")} loading="lazy" decoding="async" onError={(e) => { if (hasPhoto(data.image) && e.currentTarget.src !== data.image) e.currentTarget.src = data.image; }} />
             <span className="ProjecteurCardArbre" />
             <span className="FiletCardArbre" />
             {/* panneau de verre dépoli posé sur le bas de l'image */}
@@ -80,6 +116,8 @@ const CustomNode = ({ data }: custumNodeProps) => {
             <Handle type="target" position={Position.Left} id="left" />
             <Handle type="source" position={Position.Bottom} id="bottom" />
             <Handle type="target" position={Position.Top} id="top" />
+            {/* départ par le haut : carte reliée à une union placée au-dessus d'elle (Héra -> Ixion) */}
+            <Handle type="source" position={Position.Top} id="top" />
             <Handle type="source" position={Position.Left} id="left" />
             <Handle type="target" position={Position.Right} id="right" />
         </div>

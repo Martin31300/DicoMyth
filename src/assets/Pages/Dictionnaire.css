@@ -1,7 +1,8 @@
 .mainDico {
-    margin-left: 12.5%;
-    margin-right: 12.5%;
+    margin-left: 10%;
+    margin-right: 10%;
     margin-top: 84px;
+    padding-bottom: 80px;
 }
 
 .heroDico {
@@ -13,78 +14,266 @@
 .h1Dictionnaire {
     text-align: center;
     font-size: 60px;
-    margin: 100px auto 20px auto;
+    margin: 100px auto 24px auto;
 }
 
+/* ---------- Recherche ---------- */
 .SearchBar {
-    background-color: var(--light-color);
-    padding: 10px;
-    border-radius: 10px;
+    position: relative;
     margin: auto;
-    width: 50%;
+    width: min(520px, 90%);
     display: flex;
-    justify-content: center;
+    align-items: center;
 }
 
 .SearchBar input {
     width: 100%;
-
+    box-sizing: border-box;
+    padding: 13px 44px 13px 44px;
     font-size: 16px;
+    font-family: inherit;
     background: var(--input-bg);
     color: var(--dark-color);
     border: 1px solid var(--input-border);
-    border-radius: 5px;
+    border-radius: 999px;
+    outline: none;
+    appearance: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.SearchBar input:focus {
+    border-color: var(--jaune-color);
+    box-shadow: 0 0 0 3px rgba(194, 169, 95, 0.25);
+}
+
+.SearchBar input::-webkit-search-cancel-button {
+    display: none;
+}
+
+.SearchBarLoupe {
+    position: absolute;
+    left: 16px;
+    color: var(--grey-color);
+    pointer-events: none;
+}
+
+.SearchBarEfface {
+    position: absolute;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--light-grey-color);
+    color: var(--dark-color);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.SearchBarEfface:hover {
+    background: var(--jaune-color);
+    color: #000;
+}
+
+.dicoCompteur {
+    text-align: center;
+    margin: 14px 0 0;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--grey-color);
+}
+
+/* ---------- Filtres par catégorie ---------- */
+.dicoFiltres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.dicoFiltres button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 15px;
+    border: 1px solid var(--light-grey-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.25s, border-color 0.25s, color 0.25s, transform 0.25s;
+}
+
+.dicoFiltres button span {
+    font-size: 11px;
+    color: var(--grey-color);
+}
+
+.dicoFiltres button:hover:not(:disabled) {
+    border-color: var(--jaune-color);
+    transform: translateY(-2px);
+}
+
+.dicoFiltres button.actif {
+    background: var(--jaune-color);
+    border-color: var(--jaune-color);
+    color: #000;
+}
+
+.dicoFiltres button.actif span {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.dicoFiltres button:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.dicoFiltres button:focus-visible {
+    outline: 2px solid var(--jaune-color);
+    outline-offset: 2px;
+}
+
+/* ---------- Index des lettres (reste collé sous le menu) ---------- */
+.dicoIndex {
+    position: sticky;
+    top: var(--nav-h);
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+    margin: 20px 0 0;
+    padding: 8px 6px;
+    background: rgba(var(--light-color-rgb), 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--light-grey-color);
+}
+
+.dicoIndex button {
+    min-width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--dark-color);
+    font-family: var(--citation);
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.25s, color 0.25s, transform 0.25s;
+}
+
+.dicoIndex button:hover:not(:disabled) {
+    background: var(--jaune-color);
+    color: #000;
+    transform: translateY(-2px);
+}
+
+.dicoIndex button:disabled {
+    opacity: 0.22;
+    cursor: default;
+}
+
+/* ---------- Lettres et grille ---------- */
+.lettreSection {
+    scroll-margin-top: calc(var(--nav-h) + 64px); /* laisse la place au menu et à l'index collés en haut */
+}
+
+.lettreTitre {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin: 56px 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--light-grey-color);
+    font-family: var(--citation);
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--dark-color);
+}
+
+.lettreTitre span {
+    color: var(--jaune-color);
+}
+
+.lettreTitre small {
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--grey-color);
 }
 
 .tabHeroes {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 22px;
 }
 
-.lettreTitre {
-    font-size: 40px;
-    margin-top: 60px;
-    color: var(--creme);
-    background-color: var(--lettre-bg);
-    padding-top: 8px;
-    padding-left: 20px;
-    padding-bottom: 8px;
+/* ---------- Aucun résultat ---------- */
+.dicoVide {
+    text-align: center;
+    margin: 80px 0;
+    color: var(--grey-color);
+}
+
+.dicoVide button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: 1px solid var(--jaune-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dark-color);
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.dicoVide button:hover {
+    background: var(--jaune-color);
+    color: #000;
 }
 
 @media screen and (max-width: 900px) {
-
-  .mainDico {
-    margin-left: 8%;
-    margin-right: 8%;
-    margin-top: 40px;	
+    .mainDico {
+        margin-left: 6%;
+        margin-right: 6%;
+        margin-top: 40px;
     }
 
-    .h1Dictionnaire{
+    .h1Dictionnaire {
         font-size: 36px;
-    }
-    .SearchBar {
-width: 70%;
+        margin-top: 70px;
     }
 
     .lettreTitre {
-        font-size: 32px;
-
+        font-size: 40px;
     }
 
     .tabHeroes {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 14px;
     }
 }
 
 @media screen and (max-width: 600px) {
-    .tabHeroes {
-        grid-template-columns: 1fr;
+    .mainDico {
+        margin-left: 14px;
+        margin-right: 14px;
     }
 
-    .mainDico {
-        margin-left: 16px;
-        margin-right: 16px;
-        margin-top: 40px;	
-        }
+    /* sur mobile l'index fait 3 lignes : collé en haut il cacherait la liste */
+    .dicoIndex {
+        position: static;
+    }
+
+    .dicoIndex button {
+        min-width: 26px;
+        height: 28px;
+        font-size: 15px;
+    }
 }

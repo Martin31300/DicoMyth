@@ -244,10 +244,135 @@
     "title": "Ulysse"
   },
   "Arcisios": {
-    "title": "Arcesius",
-    "lang": "en"
+    "title": "Arcésios"
   },
   "Céphale (époux de Procris)": {
     "title": "Céphale et Procris"
+  },
+  "Nemesis": {
+    "title": "Némésis"
+  },
+  "Ladon": {
+    "title": "Ladon (créature fantastique)"
+  },
+  "Scylla": {
+    "title": "Scylla (monstre)"
+  },
+  "Pontos ou Océan": {
+    "title": "Pontos"
+  },
+  "Phorcys": {
+    "title": "Phorcys (dieu)"
+  },
+  "Euryale": {
+    "title": "Gorgones"
+  },
+  "Xanthos et Balios": {
+    "title": "Xanthe et Balios"
+  },
+  "Phinée": {
+    "title": "Phinée (devin)"
+  },
+  "Cléopâtre": {
+    "title": "Cléopâtre fille de Borée"
+  },
+  "Chioné": {
+    "title": "Chioné fille de Borée"
+  },
+  "Persès": {
+    "title": "Persès (Titan)"
+  },
+  "Coronis": {
+    "title": "Coronis fille de Phlégias"
+  },
+  "Céphise": {
+    "title": "Céphise (dieu fleuve)"
+  },
+  "Thestor": {
+    "title": "Thestor fils d'Idmon"
+  },
+  "Podalaeirios": {
+    "title": "Podalire"
+  },
+  "Linos": {
+    "title": "Linos de Thrace"
+  },
+  "Thalie": {
+    "title": "Thalie (Muse)"
+  },
+  "Éiréné": {
+    "title": "Eiréné"
+  },
+  "les Hécaterides": {
+    "title": "Hécatéros"
+  },
+  "Éthra": {
+    "title": "Éthra (fille de Pitthée)"
+  },
+  "Glaucus": {
+    "title": "Glaucos (dieu)"
+  },
+  "Bélos": {
+    "title": "Bélos fils de Poséidon"
+  },
+  "Lybie": {
+    "title": "Libye (mythologie)"
+  },
+  "Danaos et Égyptos": {
+    "title": "Danaos"
+  },
+  "Céphée": {
+    "title": "Céphée (Éthiopie)"
+  },
+  "Echion": {
+    "title": "Échion (Thèbes)"
+  },
+  "Nicippé": {
+    "title": "Nicippé fille de Pélops"
+  },
+  "Sthénélos": {
+    "title": "Sthénélos (fils de Persée)"
+  },
+  "Ménécée": {
+    "title": "Ménécée fils d'Oclasos"
+  },
+  "Créon": {
+    "title": "Créon (Thèbes)"
+  },
+  "Ménécée (fils de Créon)": {
+    "title": "Ménécée fils de Créon"
+  },
+  "Hémon": {
+    "title": "Hémon (fils de Créon)"
+  },
+  "Électre (fille d'Agamemnon)": {
+    "title": "Électre"
+  },
+  "Teucer": {
+    "title": "Teucros (Troade)"
+  },
+  "Batca": {
+    "title": "Batia fille de Teucros"
+  },
+  "Ilus": {
+    "title": "Ilos (fils de Tros)"
+  },
+  "Assaracus": {
+    "title": "Assaracos"
+  },
+  "Capys": {
+    "title": "Capys fils d'Assaracos"
+  },
+  "Calais": {
+    "title": "Boréades"
+  },
+  "Xuthos": {
+    "title": "Xouthos"
+  },
+  "Procris": {
+    "title": "Céphale et Procris"
+  },
+  "Phinée (fils de Bélos)": {
+    "title": "Phinée fils de Bélos"
   }
 }

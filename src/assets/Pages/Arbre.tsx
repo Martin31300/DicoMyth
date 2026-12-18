@@ -1,10 +1,10 @@
 import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowInstance, Viewport } from 'reactflow';
 import CustomNode from '../Components/CardArbre';
-import UnionNode from '../Components/UnionNode';
+import UnionNode, { UnionOuverte } from '../Components/UnionNode';
 import TitreArbre from '../Components/TitreArbre';
 import LienEdge from '../Components/LienEdge';
 import { useNavigate } from 'react-router-dom';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { arbreNodes, arbreEdges } from '../../dataArbre';
 import 'reactflow/dist/style.css';
 import './Arbre.css';
@@ -47,6 +47,14 @@ function Arbre() {
     const navigate = useNavigate();
     const [searchTerm, setSearchTerm] = useState('');
     const reactFlowInstance = useRef<ReactFlowInstance | null>(null);
+    const [unionOuverte, setUnionOuverte] = useState<string | null>(null); // bulle du couple (voir UnionNode)
+
+    useEffect(() => {
+        if (!unionOuverte) return;
+        const touche = (e: KeyboardEvent) => e.key === 'Escape' && setUnionOuverte(null);
+        window.addEventListener('keydown', touche);
+        return () => window.removeEventListener('keydown', touche);
+    }, [unionOuverte]);
 
     const nodeTypes = useMemo(() => ({
         custom: CustomNode,
@@ -67,7 +75,15 @@ function Arbre() {
             })),
         []
     );
-    const edges = useMemo(() => arbreEdges, []);
+    // survol d'une union : ses liens (parents et enfants) prennent l'effet du survol d'un lien (classe lienAllume, Arbre.css)
+    const [unionSurvolee, setUnionSurvolee] = useState<string | null>(null);
+    const edges = useMemo(
+        () =>
+            unionSurvolee
+                ? arbreEdges.map((e) => (e.source === unionSurvolee || e.target === unionSurvolee ? { ...e, className: 'lienAllume' } : e))
+                : arbreEdges,
+        [unionSurvolee]
+    );
 
     const searchResults = useMemo(() => {
         const term = searchTerm.trim().toLowerCase();
@@ -88,7 +104,12 @@ function Arbre() {
     };
 
     const onNodeClick: NodeMouseHandler = (_, node) => {
-        if ((node as NodeData).data?.heroId && (node as NodeData).id !== 'Union') {
+        if (node.type === 'union') {
+            // une union n'a pas de page : son clic ouvre (ou referme) la bulle avec le nom du couple
+            setUnionOuverte((u) => (u === node.id ? null : node.id));
+            return;
+        }
+        if ((node as NodeData).data?.heroId) {
             navigate(`/profilHero/${(node as NodeData).data.heroId}`);
         }
     };
@@ -125,10 +146,14 @@ function Arbre() {
                     </ul>
                 )}
             </div>
+            <UnionOuverte.Provider value={unionOuverte}>
             <ReactFlow
                 nodes={nodes}
                 edges={edges}
                 onNodeClick={onNodeClick}
+                onPaneClick={() => setUnionOuverte(null)}
+                onNodeMouseEnter={(_, node) => node.type === 'union' && setUnionSurvolee(node.id)}
+                onNodeMouseLeave={(_, node) => node.type === 'union' && setUnionSurvolee(null)}
                 nodeTypes={nodeTypes}
                 edgeTypes={edgeTypes}
                 proOptions={{ hideAttribution: true }}
@@ -145,6 +170,7 @@ function Arbre() {
                 <Controls />
                 <MiniMap />
             </ReactFlow>
+            </UnionOuverte.Provider>
         </div>
     );
 }
