@@ -111,6 +111,9 @@
         {
             "id": "15",
             "name": "Hestia",
+            "x": 11975,
+            "y": 1550,
+            "targets": [],
             "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_XYeEef8wdq17-Fy7AU6KCW3csKc275ub8kso2zPJNLlWfeI73NJCzAbsBOdoxk9gVMfz1lw2d3D2oGx9ajqC6z2VrmqzCoKhK2GoytG3JxNrK8EtZQeeDdGQ9G7iXnqhSvVSRr23xEA/s1600/Divinit%25C3%25A0_sul_tipo_della_hera_borghese%252C_copia_romana_da_originale_della_scuola_di_fidia%252C_da_tor_bovacciana_%2528ostia%2529%252C_inv._2246.JPG",
             "imageProfil": "",
             "description": "Hestia est la déesse du foyer, de la famille et de la maison. Sœur de Zeus, elle est la gardienne du feu sacré. Elle symbolise la stabilité et l'harmonie domestique.",
@@ -5641,7 +5644,14 @@
             "type": "union",
             "x": 12045,
             "y": 980,
-            "targets": [],
+            "targets": [
+                "Hestia",
+                "  Poséidon  ",
+                "Déméter",
+                "Hadès",
+                "Zeus",
+                "Héra"
+            ],
             "image": "",
             "descriptionCard": "+"
         },
