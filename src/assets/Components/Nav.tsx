@@ -5,7 +5,7 @@ import ThemeToggle from "./ThemeToggle"
 function Nav() {
     return (
         <nav className="Nav">
-            <Link to="/"><img className="logo" src="/dedale-logo.svg" alt="Dédale" /></Link>
+            <Link to="/"><img className="logo" src="/atlas-logo.svg" alt="Atlas" /></Link>
 
             <div className="divNav">
                 <Link to="/arbre" className="linkNav">Arbre</Link>
