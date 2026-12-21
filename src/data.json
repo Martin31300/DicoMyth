@@ -10057,7 +10057,7 @@
                     "targetHandle": "right"
                 }
             ],
-            "image": "casque",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Odysseus3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Roi d'Ithaque"
@@ -10074,7 +10074,7 @@
                     "targetHandle": "left"
                 }
             ],
-            "image": "casque",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anticlea_in_the_Underworld.jpg/1280px-Anticlea_in_the_Underworld.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Fille d'Autolycos"
@@ -10103,7 +10103,7 @@
                     "targetHandle": "right"
                 }
             ],
-            "image": "casque",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dante_Gabriel_Rossetti_-_Penelope.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Épouse d'Ulysse"
@@ -10126,7 +10126,7 @@
             "x": -8434,
             "y": 2200,
             "targets": [],
-            "image": "casque",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jacques-Louis_David_-_The_Farewell_of_Telemachus_and_Eucharis_-_Google_Art_Project.jpg/1920px-Jacques-Louis_David_-_The_Farewell_of_Telemachus_and_Eucharis_-_Google_Art_Project.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Fils d'Ulysse"
