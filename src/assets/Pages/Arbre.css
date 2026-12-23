@@ -151,3 +151,37 @@
 .react-flow__minimap-mask {
     fill: rgba(var(--light-color-rgb), 0.6);
 }
+
+/* onglets des mythologies, en haut au centre (recherche à gauche, légende à droite) */
+.arbre-onglets {
+    position: absolute;
+    top: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: var(--light-color);
+    border: 1px solid var(--light-grey-color);
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.arbre-onglets a {
+    padding: 7px 18px;
+    border-radius: 999px;
+    color: var(--dark-color);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.arbre-onglets a:hover {
+    background: color-mix(in srgb, var(--jaune-color) 25%, transparent);
+}
+
+.arbre-onglets a.actif {
+    background: var(--jaune-color);
+    color: #000;
+}

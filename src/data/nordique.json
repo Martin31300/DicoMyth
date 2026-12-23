@@ -1,0 +1,2047 @@
+{
+  "titres": [
+    {
+      "name": "Les origines",
+      "x": 290,
+      "y": -160
+    },
+    {
+      "name": "Les Ases",
+      "x": 3690,
+      "y": -160
+    },
+    {
+      "name": "La Nuit, le Jour, le Soleil et la Lune",
+      "x": 7330,
+      "y": -160
+    },
+    {
+      "name": "Loki et sa descendance",
+      "x": 9435,
+      "y": -160
+    },
+    {
+      "name": "Les Vanes",
+      "x": 11635,
+      "y": -160
+    },
+    {
+      "name": "Géants et autres familles",
+      "x": 14510,
+      "y": -160
+    },
+    {
+      "name": "Les Völsungs",
+      "x": 17340,
+      "y": -160
+    },
+    {
+      "name": "Les Gjukungs et la famille de Hreidmar",
+      "x": 20085,
+      "y": -160
+    }
+  ],
+  "heroes": [
+    {
+      "id": "n1",
+      "name": "Ymir",
+      "x": 0,
+      "y": 0,
+      "targets": [
+        "Thrúdgelmir"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ymir_gets_killed_by_Froelich.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ymir_gets_killed_by_Froelich.jpg",
+      "description": "Premier être vivant, né de la rencontre de la glace de Niflheim et du feu de Muspellheim. Les dieux façonnent le monde à partir de son corps.",
+      "descriptionCard": "Premier géant, né de la glace"
+    },
+    {
+      "id": "n2",
+      "name": "Thrúdgelmir",
+      "x": 0,
+      "y": 430,
+      "targets": [
+        "Bergelmir"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géant à six têtes, né des pieds d'Ymir.",
+      "descriptionCard": "Géant, fils d'Ymir"
+    },
+    {
+      "id": "n3",
+      "name": "Bergelmir",
+      "x": 0,
+      "y": 860,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Petit-fils d'Ymir. Il survit avec sa femme au déluge de sang d'Ymir et refonde la race des géants.",
+      "descriptionCard": "Géant, survivant du déluge"
+    },
+    {
+      "id": "n4",
+      "name": "Audhumla",
+      "x": 420,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manuscript_Audhumla.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/47/Manuscript_Audhumla.jpg",
+      "description": "Vache née de la glace fondante. Son lait nourrit Ymir et, en léchant la glace, elle libère Búri.",
+      "descriptionCard": "Vache primordiale"
+    },
+    {
+      "id": "n5",
+      "name": "Búri",
+      "x": 2980,
+      "y": 0,
+      "targets": [
+        "Bor"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Treated_NKS_audhumla.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/93/Treated_NKS_audhumla.jpg",
+      "description": "Premier des dieux, dégagé de la glace par la vache Audhumla. Père de Bor.",
+      "descriptionCard": "Ancêtre des dieux, libéré de la glace"
+    },
+    {
+      "id": "n6",
+      "name": "Bor",
+      "x": 2865,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Bor-Bestla",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Búri. Avec la géante Bestla, il a trois fils : Odin, Vili et Vé.",
+      "descriptionCard": "Fils de Búri, père d'Odin"
+    },
+    {
+      "id": "nu7",
+      "name": "Union-Bor-Bestla",
+      "type": "union",
+      "x": 3050,
+      "y": 510,
+      "targets": [
+        "Vili",
+        "Odin",
+        "Vé"
+      ]
+    },
+    {
+      "id": "n8",
+      "name": "Bestla",
+      "x": 3095,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Bor-Bestla",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géante, fille de Bölthorn. Avec Bor, elle est la mère d'Odin, Vili et Vé.",
+      "descriptionCard": "Géante, mère d'Odin"
+    },
+    {
+      "id": "n9",
+      "name": "Vili",
+      "x": 1280,
+      "y": 860,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Frère d'Odin et de Vé. Les trois frères tuent Ymir et créent le monde, puis les premiers humains.",
+      "descriptionCard": "Frère d'Odin"
+    },
+    {
+      "id": "n10",
+      "name": "Gríd",
+      "x": 2520,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Gríd-Odin",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géante, mère de Vidar. Elle prête à Thor sa ceinture, ses gants et son bâton.",
+      "descriptionCard": "Géante, mère de Vidar"
+    },
+    {
+      "id": "nu11",
+      "name": "Union-Gríd-Odin",
+      "type": "union",
+      "x": 2705,
+      "y": 940,
+      "targets": [
+        "Vidar"
+      ]
+    },
+    {
+      "id": "n12",
+      "name": "Rind",
+      "x": 2750,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Rind-Odin",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Comptée parmi les déesses par Snorri, mère de Váli, qu'elle a eu d'Odin.",
+      "descriptionCard": "Déesse, mère de Váli"
+    },
+    {
+      "id": "nu13",
+      "name": "Union-Rind-Odin",
+      "type": "union",
+      "x": 2935,
+      "y": 940,
+      "targets": [
+        "Váli"
+      ]
+    },
+    {
+      "id": "n14",
+      "name": "Frigg",
+      "x": 2980,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Frigg-Odin",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/FriggSpinning.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b6/FriggSpinning.jpg",
+      "description": "Épouse d'Odin et reine des Ases, déesse du mariage et de la maternité. Elle connaît le destin de tous.",
+      "descriptionCard": "Déesse du mariage, épouse d'Odin"
+    },
+    {
+      "id": "nu15",
+      "name": "Union-Frigg-Odin",
+      "type": "union",
+      "x": 3165,
+      "y": 940,
+      "targets": [
+        "Baldr"
+      ]
+    },
+    {
+      "id": "n16",
+      "name": "Odin",
+      "x": 3210,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Gríd-Odin",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Rind-Odin",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Frigg-Odin",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Odin-Jörd",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Höd",
+        "Hermód",
+        "Týr",
+        "Bragi"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Odin_riding_Sleipnir.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/11/Odin_riding_Sleipnir.jpg",
+      "description": "Chef des Ases, dieu de la sagesse, de la poésie, de la magie et des morts au combat. Il a sacrifié un œil pour boire à la source de Mímir.",
+      "descriptionCard": "Dieu suprême, de la sagesse et de la guerre"
+    },
+    {
+      "id": "nu17",
+      "name": "Union-Odin-Jörd",
+      "type": "union",
+      "x": 3395,
+      "y": 940,
+      "targets": [
+        "Thor"
+      ]
+    },
+    {
+      "id": "n18",
+      "name": "Jörd",
+      "x": 3440,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Odin-Jörd",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Moder_Jord.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Moder_Jord.jpg",
+      "description": "Personnification de la terre, fille de Nótt. Elle est la mère de Thor, qu'elle a eu d'Odin.",
+      "descriptionCard": "La Terre, mère de Thor"
+    },
+    {
+      "id": "n19",
+      "name": "Vidar",
+      "x": 1490,
+      "y": 1290,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vidar_by_Collingwood.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vidar_by_Collingwood.jpg",
+      "description": "Fils d'Odin et de la géante Gríd. Au Ragnarök, il venge son père en tuant Fenrir.",
+      "descriptionCard": "Dieu de la vengeance, fils d'Odin"
+    },
+    {
+      "id": "n20",
+      "name": "Váli",
+      "x": 1760,
+      "y": 1290,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/AM_738_4to%2C_39v%2C_BW_V%C3%A1li.jpeg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/04/AM_738_4to%2C_39v%2C_BW_V%C3%A1li.jpeg",
+      "description": "Fils d'Odin et de Rind, né pour venger Baldr : il tue Höd un jour après sa naissance.",
+      "descriptionCard": "Dieu vengeur, fils d'Odin"
+    },
+    {
+      "id": "n21",
+      "name": "Baldr",
+      "x": 2030,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Baldr-Nanna",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Balder_the_Good_by_Jacques_Reich.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Balder_the_Good_by_Jacques_Reich.jpg",
+      "description": "Fils d'Odin et de Frigg, le plus aimé des dieux. Sa mort, causée par Loki, annonce le Ragnarök.",
+      "descriptionCard": "Dieu de la lumière et de la beauté"
+    },
+    {
+      "id": "nu22",
+      "name": "Union-Baldr-Nanna",
+      "type": "union",
+      "x": 2215,
+      "y": 1370,
+      "targets": [
+        "Forseti"
+      ]
+    },
+    {
+      "id": "n23",
+      "name": "Nanna",
+      "x": 2260,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Baldr-Nanna",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Épouse de Baldr et mère de Forseti. Elle meurt de chagrin aux funérailles de son mari.",
+      "descriptionCard": "Déesse, épouse de Baldr"
+    },
+    {
+      "id": "n24",
+      "name": "Forseti",
+      "x": 2145,
+      "y": 1720,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Forseti_zu_Gericht_sitzend.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Forseti_zu_Gericht_sitzend.jpg",
+      "description": "Fils de Baldr et de Nanna, dieu qui règle les querelles dans sa salle Glitnir.",
+      "descriptionCard": "Dieu de la justice"
+    },
+    {
+      "id": "n25",
+      "name": "Höd",
+      "x": 2530,
+      "y": 1290,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Loki_and_Hod.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/52/Loki_and_Hod.jpg",
+      "description": "Fils d'Odin, aveugle. Trompé par Loki, il tue son frère Baldr avec une branche de gui.",
+      "descriptionCard": "Dieu aveugle, fils d'Odin"
+    },
+    {
+      "id": "n26",
+      "name": "Hermód",
+      "x": 2740,
+      "y": 1290,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Treated_NKS_hermodr.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/03/Treated_NKS_hermodr.jpg",
+      "description": "Fils d'Odin. Il chevauche Sleipnir jusqu'au royaume de Hel pour tenter de ramener Baldr.",
+      "descriptionCard": "Messager des dieux, fils d'Odin"
+    },
+    {
+      "id": "n27",
+      "name": "Týr",
+      "x": 2950,
+      "y": 1290,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tyr_and_Fenrir-John_Bauer_%28cropped%29.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tyr_and_Fenrir-John_Bauer_%28cropped%29.jpg",
+      "description": "Fils d'Odin, dieu du combat et de la justice. Il perd une main dans la gueule de Fenrir.",
+      "descriptionCard": "Dieu de la guerre et du droit"
+    },
+    {
+      "id": "n28",
+      "name": "Bragi",
+      "x": 3160,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Bragi-Idunn",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Idunn_and_Bragi_by_Blommer.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Idunn_and_Bragi_by_Blommer.jpg",
+      "description": "Fils d'Odin, dieu de la poésie et de l'éloquence, époux d'Idunn.",
+      "descriptionCard": "Dieu de la poésie"
+    },
+    {
+      "id": "nu29",
+      "name": "Union-Bragi-Idunn",
+      "type": "union",
+      "x": 3345,
+      "y": 1370,
+      "targets": []
+    },
+    {
+      "id": "n30",
+      "name": "Idunn",
+      "x": 3390,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Bragi-Idunn",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Idun_and_the_Apples.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Idun_and_the_Apples.jpg",
+      "description": "Épouse de Bragi. Elle garde les pommes qui conservent la jeunesse éternelle des dieux.",
+      "descriptionCard": "Déesse de la jeunesse"
+    },
+    {
+      "id": "n31",
+      "name": "Sif",
+      "x": 3835,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Sif-Thor",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Ull"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sif_Was_Queen_of_the_Fields.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sif_Was_Queen_of_the_Fields.jpg",
+      "description": "Épouse de Thor. Loki lui coupe les cheveux ; les nains lui en forgent de nouveaux, en or.",
+      "descriptionCard": "Déesse aux cheveux d'or, épouse de Thor"
+    },
+    {
+      "id": "nu32",
+      "name": "Union-Sif-Thor",
+      "type": "union",
+      "x": 4020,
+      "y": 1370,
+      "targets": [
+        "Thrúd"
+      ]
+    },
+    {
+      "id": "n33",
+      "name": "Thor",
+      "x": 4065,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Sif-Thor",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Thor-Járnsaxa",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Módi"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bronzestatue_%E2%80%9EChrist_or_Thor%E2%80%9C_aus_dem_isl%C3%A4ndischen_Nationalmuseum.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bronzestatue_%E2%80%9EChrist_or_Thor%E2%80%9C_aus_dem_isl%C3%A4ndischen_Nationalmuseum.jpg",
+      "description": "Fils d'Odin et de Jörd, dieu du tonnerre et protecteur des dieux et des hommes. Il porte le marteau Mjöllnir.",
+      "descriptionCard": "Dieu du tonnerre"
+    },
+    {
+      "id": "nu34",
+      "name": "Union-Thor-Járnsaxa",
+      "type": "union",
+      "x": 4250,
+      "y": 1370,
+      "targets": [
+        "Magni"
+      ]
+    },
+    {
+      "id": "n35",
+      "name": "Járnsaxa",
+      "x": 4295,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Thor-Járnsaxa",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géante, amante de Thor et mère de Magni.",
+      "descriptionCard": "Géante, mère de Magni"
+    },
+    {
+      "id": "n36",
+      "name": "Ull",
+      "x": 3660,
+      "y": 1720,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Manuscript_Ullr.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/14/Manuscript_Ullr.jpg",
+      "description": "Fils de Sif et beau-fils de Thor, dieu archer, skieur et chasseur.",
+      "descriptionCard": "Dieu de l'hiver et de la chasse"
+    },
+    {
+      "id": "n37",
+      "name": "Thrúd",
+      "x": 3930,
+      "y": 1720,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Alv%C3%ADss_and_%C3%9Er%C3%BA%C3%B0r_by_Fr%C3%B8lich.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Alv%C3%ADss_and_%C3%9Er%C3%BA%C3%B0r_by_Fr%C3%B8lich.jpg",
+      "description": "Fille de Thor et de Sif, dont le nom signifie « force ».",
+      "descriptionCard": "Déesse, fille de Thor"
+    },
+    {
+      "id": "n38",
+      "name": "Módi",
+      "x": 4200,
+      "y": 1720,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Thor. Avec son frère Magni, il survivra au Ragnarök.",
+      "descriptionCard": "Dieu du courage, fils de Thor"
+    },
+    {
+      "id": "n39",
+      "name": "Magni",
+      "x": 4470,
+      "y": 1720,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Thor et de la géante Járnsaxa. Il survivra au Ragnarök et héritera de Mjöllnir.",
+      "descriptionCard": "Dieu de la force, fils de Thor"
+    },
+    {
+      "id": "n40",
+      "name": "Vé",
+      "x": 4680,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Odin_and_his_brothers_create_the_world.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Odin_and_his_brothers_create_the_world.jpg",
+      "description": "Frère d'Odin et de Vili, avec qui il crée le monde et les premiers humains, Ask et Embla.",
+      "descriptionCard": "Frère d'Odin"
+    },
+    {
+      "id": "n41",
+      "name": "Heimdall",
+      "x": 5100,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Treated_NKS_heimdallr.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Treated_NKS_heimdallr.jpg",
+      "description": "Dieu gardien des dieux, né de neuf mères. Il sonnera du cor Gjallarhorn au début du Ragnarök.",
+      "descriptionCard": "Gardien du pont Bifröst"
+    },
+    {
+      "id": "n42",
+      "name": "Hœnir",
+      "x": 5520,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/AM_738_4to%2C_40v%2C_BW_Hoenir.jpeg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/80/AM_738_4to%2C_40v%2C_BW_Hoenir.jpeg",
+      "description": "Ase envoyé en otage chez les Vanes avec Mímir après la guerre des dieux.",
+      "descriptionCard": "Dieu, compagnon d'Odin"
+    },
+    {
+      "id": "n43",
+      "name": "Mímir",
+      "x": 5940,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Oden_vid_Mims_lik.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/19/Oden_vid_Mims_lik.jpg",
+      "description": "Ase réputé pour sa sagesse. Décapité par les Vanes, sa tête conseille encore Odin.",
+      "descriptionCard": "Dieu de la sagesse"
+    },
+    {
+      "id": "n44",
+      "name": "Nörfi",
+      "x": 6935,
+      "y": 0,
+      "targets": [
+        "Nótt"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géant de Jötunheim, père de Nótt.",
+      "descriptionCard": "Géant, père de la Nuit"
+    },
+    {
+      "id": "n45",
+      "name": "Nótt",
+      "x": 6820,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Nótt-Delling",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        " Jörd "
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Peter_Nicolai_Arbo_-_Natten_-_Nasjonalmuseet_-_NG.M.03666.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/db/Peter_Nicolai_Arbo_-_Natten_-_Nasjonalmuseet_-_NG.M.03666.jpg",
+      "description": "Géante, personnification de la nuit. Elle parcourt le ciel sur son cheval Hrímfaxi.",
+      "descriptionCard": "La Nuit"
+    },
+    {
+      "id": "nu46",
+      "name": "Union-Nótt-Delling",
+      "type": "union",
+      "x": 7005,
+      "y": 510,
+      "targets": [
+        "Dagr"
+      ]
+    },
+    {
+      "id": "n47",
+      "name": "Delling",
+      "x": 7050,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Nótt-Delling",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Dieu de l'aube, de la race des Ases selon Snorri. Avec Nótt, il est le père de Dagr, le Jour.",
+      "descriptionCard": "Dieu de l'aube"
+    },
+    {
+      "id": "n48",
+      "name": " Jörd ",
+      "type": "EnTrop",
+      "x": 6800,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Moder_Jord.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Moder_Jord.jpg",
+      "description": "Personnification de la terre, fille de Nótt. Elle est la mère de Thor, qu'elle a eu d'Odin.",
+      "descriptionCard": "La Terre, mère de Thor"
+    },
+    {
+      "id": "n49",
+      "name": "Dagr",
+      "x": 7070,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dagr_by_Arbo.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dagr_by_Arbo.jpg",
+      "description": "Personnification du jour, fils de Nótt et de Delling. Il parcourt le ciel sur son cheval Skinfaxi.",
+      "descriptionCard": "Le Jour"
+    },
+    {
+      "id": "n50",
+      "name": "Mundilfari",
+      "x": 7595,
+      "y": 0,
+      "targets": [
+        "Sól",
+        "Máni"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Homme qui donne à ses enfants les noms du Soleil et de la Lune ; les dieux les placent dans le ciel.",
+      "descriptionCard": "Homme, père du Soleil et de la Lune"
+    },
+    {
+      "id": "n51",
+      "name": "Sól",
+      "x": 7490,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Solvognen_-_Do_2010_1276.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Solvognen_-_Do_2010_1276.jpg",
+      "description": "Déesse du soleil, fille de Mundilfari. Elle conduit le char du soleil, poursuivie par le loup Sköll.",
+      "descriptionCard": "Le Soleil"
+    },
+    {
+      "id": "n52",
+      "name": "Máni",
+      "x": 7700,
+      "y": 430,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Dieu de la lune, frère de Sól. Il conduit la lune, poursuivi par le loup Hati.",
+      "descriptionCard": "La Lune"
+    },
+    {
+      "id": "n53",
+      "name": "Fárbauti",
+      "x": 9240,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Fárbauti-Laufey",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géant, père de Loki. Son nom signifie « celui qui frappe cruellement ».",
+      "descriptionCard": "Géant, père de Loki"
+    },
+    {
+      "id": "nu54",
+      "name": "Union-Fárbauti-Laufey",
+      "type": "union",
+      "x": 9425,
+      "y": 80,
+      "targets": [
+        "Helblindi",
+        "Loki",
+        "Býleist"
+      ]
+    },
+    {
+      "id": "n55",
+      "name": "Laufey",
+      "x": 9470,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Fárbauti-Laufey",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Mère de Loki, aussi appelée Nál.",
+      "descriptionCard": "Géante, mère de Loki"
+    },
+    {
+      "id": "n56",
+      "name": "Helblindi",
+      "x": 8560,
+      "y": 430,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Frère de Loki, fils de Fárbauti et de Laufey.",
+      "descriptionCard": "Frère de Loki"
+    },
+    {
+      "id": "n57",
+      "name": "Angrboda",
+      "x": 9010,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Angrboda-Loki",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lokis_Gez%C3%BCcht.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lokis_Gez%C3%BCcht.jpg",
+      "description": "Géante du bois de Fer, avec qui Loki a Fenrir, Jörmungand et Hel.",
+      "descriptionCard": "Géante, mère des monstres de Loki"
+    },
+    {
+      "id": "nu58",
+      "name": "Union-Angrboda-Loki",
+      "type": "union",
+      "x": 9195,
+      "y": 510,
+      "targets": [
+        "Fenrir",
+        "Jörmungand",
+        "Hel"
+      ]
+    },
+    {
+      "id": "n59",
+      "name": "Loki",
+      "x": 9240,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Angrboda-Loki",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Loki-Sigyn",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        {
+          "target": "Union-Loki-Svadilfari",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Treated_NKS_loki.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Treated_NKS_loki.jpg",
+      "description": "Fils de géants, compté parmi les Ases. Rusé et changeant, il cause la mort de Baldr et combat les dieux au Ragnarök.",
+      "descriptionCard": "Dieu de la ruse, né de géants"
+    },
+    {
+      "id": "nu60",
+      "name": "Union-Loki-Sigyn",
+      "type": "union",
+      "x": 9425,
+      "y": 510,
+      "targets": [
+        "Narfi",
+        "Váli (fils de Loki)"
+      ]
+    },
+    {
+      "id": "n61",
+      "name": "Sigyn",
+      "x": 9470,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Loki-Sigyn",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Loke_and_Sigyn_%28M%C3%A5rten_Winge%29_-_Nationalmuseum_-_18041.tif/lossy-page1-960px-Loke_and_Sigyn_%28M%C3%A5rten_Winge%29_-_Nationalmuseum_-_18041.tif.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Loke_and_Sigyn_%28M%C3%A5rten_Winge%29_-_Nationalmuseum_-_18041.tif/lossy-page1-960px-Loke_and_Sigyn_%28M%C3%A5rten_Winge%29_-_Nationalmuseum_-_18041.tif.jpg",
+      "description": "Épouse de Loki. Quand il est enchaîné, elle recueille dans un bol le venin qui coule sur lui.",
+      "descriptionCard": "Déesse, épouse fidèle de Loki"
+    },
+    {
+      "id": "nu62",
+      "name": "Union-Loki-Svadilfari",
+      "type": "union",
+      "x": 9655,
+      "y": 510,
+      "targets": [
+        "Sleipnir"
+      ]
+    },
+    {
+      "id": "n63",
+      "name": "Svadilfari",
+      "x": 9700,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Loki-Svadilfari",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Loki_and_Svadilfari_by_Hardy.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Loki_and_Svadilfari_by_Hardy.jpg",
+      "description": "Cheval du géant qui bâtit l'enceinte d'Asgard. Loki, changé en jument, l'éloigne du chantier.",
+      "descriptionCard": "Cheval du géant bâtisseur"
+    },
+    {
+      "id": "n64",
+      "name": "Fenrir",
+      "x": 8770,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tyr_and_Fenrir-John_Bauer.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tyr_and_Fenrir-John_Bauer.jpg",
+      "description": "Loup géant, fils de Loki. Enchaîné par les dieux, il dévorera Odin au Ragnarök.",
+      "descriptionCard": "Loup monstrueux, fils de Loki"
+    },
+    {
+      "id": "n65",
+      "name": "Jörmungand",
+      "x": 8980,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Thor_and_J%C3%B6rmungandr_by_Fr%C3%B8lich.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Thor_and_J%C3%B6rmungandr_by_Fr%C3%B8lich.svg",
+      "description": "Serpent géant, fils de Loki, qui entoure le monde. Thor et lui s'entretuent au Ragnarök.",
+      "descriptionCard": "Serpent de Midgard"
+    },
+    {
+      "id": "n66",
+      "name": "Hel",
+      "x": 9190,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hermod_before_Hela.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hermod_before_Hela.jpg",
+      "description": "Fille de Loki et d'Angrboda, à moitié vivante et à moitié morte. Elle règne sur le royaume des morts.",
+      "descriptionCard": "Déesse du royaume des morts"
+    },
+    {
+      "id": "n67",
+      "name": "Narfi",
+      "x": 9460,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Punishment_Of_Loki.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Punishment_Of_Loki.jpg",
+      "description": "Fils de Loki et de Sigyn. Ses entrailles servent à enchaîner son père.",
+      "descriptionCard": "Fils de Loki et de Sigyn"
+    },
+    {
+      "id": "n68",
+      "name": "Váli (fils de Loki)",
+      "x": 9670,
+      "y": 860,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Loki et de Sigyn, changé en loup par les dieux ; il déchire son frère Narfi.",
+      "descriptionCard": "Fils de Loki et de Sigyn"
+    },
+    {
+      "id": "n69",
+      "name": "Sleipnir",
+      "x": 9940,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/S%C3%81M_66%2C_80v%2C_Odin_on_Sleipnir.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/66/S%C3%81M_66%2C_80v%2C_Odin_on_Sleipnir.jpg",
+      "description": "Cheval à huit jambes, né de Loki changé en jument et du cheval Svadilfari. Monture d'Odin.",
+      "descriptionCard": "Cheval à huit jambes d'Odin"
+    },
+    {
+      "id": "n70",
+      "name": "Býleist",
+      "x": 10150,
+      "y": 430,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Frère de Loki, fils de Fárbauti et de Laufey.",
+      "descriptionCard": "Frère de Loki"
+    },
+    {
+      "id": "n71",
+      "name": "Nerthus",
+      "x": 11115,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Nerthus-Njörd",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nerthus_by_Emil_Doepler.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nerthus_by_Emil_Doepler.jpg",
+      "description": "Déesse de la terre décrite par Tacite. On l'identifie souvent à la sœur de Njörd, mère de Freyr et Freyja.",
+      "descriptionCard": "Sœur et épouse de Njörd"
+    },
+    {
+      "id": "nu72",
+      "name": "Union-Nerthus-Njörd",
+      "type": "union",
+      "x": 11300,
+      "y": 80,
+      "targets": [
+        "Freyr",
+        "Freyja"
+      ]
+    },
+    {
+      "id": "n73",
+      "name": "Njörd",
+      "x": 11345,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Nerthus-Njörd",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Njörd-Skadi",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Njord_dieu_de_la_mer.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Njord_dieu_de_la_mer.jpg",
+      "description": "Dieu vane de la mer, des vents et de la prospérité, père de Freyr et de Freyja.",
+      "descriptionCard": "Dieu de la mer et des vents"
+    },
+    {
+      "id": "nu74",
+      "name": "Union-Njörd-Skadi",
+      "type": "union",
+      "x": 11530,
+      "y": 80,
+      "targets": []
+    },
+    {
+      "id": "n75",
+      "name": "Skadi",
+      "x": 11575,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Njörd-Skadi",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Skadi_Hunting_in_the_Mountains_by_H._L._M.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/06/Skadi_Hunting_in_the_Mountains_by_H._L._M.jpg",
+      "description": "Géante, fille de Thiazi. Pour venger son père, elle obtient d'épouser Njörd, mais le couple se sépare.",
+      "descriptionCard": "Géante de l'hiver et de la chasse"
+    },
+    {
+      "id": "n76",
+      "name": "Freyr",
+      "x": 11010,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Freyr-Gerd",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Freyr_art.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Freyr_art.jpg",
+      "description": "Fils de Njörd, dieu de la fertilité, du soleil et de la paix. Il donne son épée pour obtenir la géante Gerd.",
+      "descriptionCard": "Dieu de la fertilité et de l'abondance"
+    },
+    {
+      "id": "nu77",
+      "name": "Union-Freyr-Gerd",
+      "type": "union",
+      "x": 11195,
+      "y": 510,
+      "targets": [
+        "Fjölnir"
+      ]
+    },
+    {
+      "id": "n78",
+      "name": "Gerd",
+      "x": 11240,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Freyr-Gerd",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Skirnir%27s_message_to_Gerd.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Skirnir%27s_message_to_Gerd.jpg",
+      "description": "Géante d'une grande beauté, fille de Gymir. Freyr l'épouse après avoir donné son épée.",
+      "descriptionCard": "Géante, épouse de Freyr"
+    },
+    {
+      "id": "n79",
+      "name": "Fjölnir",
+      "x": 11125,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fliolmus_-_Iohannes_Magnus_1554%27s_edition.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fliolmus_-_Iohannes_Magnus_1554%27s_edition.png",
+      "description": "Fils de Freyr et de Gerd, roi légendaire de Suède. Il se noie dans une cuve d'hydromel.",
+      "descriptionCard": "Roi de Suède, fils de Freyr"
+    },
+    {
+      "id": "n80",
+      "name": "Freyja",
+      "x": 11450,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Freyja-Ód",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Freya.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/93/Freya.jpg",
+      "description": "Fille de Njörd, déesse de l'amour, de la beauté et de la magie. Elle reçoit la moitié des guerriers morts.",
+      "descriptionCard": "Déesse de l'amour et de la guerre"
+    },
+    {
+      "id": "nu81",
+      "name": "Union-Freyja-Ód",
+      "type": "union",
+      "x": 11635,
+      "y": 510,
+      "targets": [
+        "Hnoss",
+        "Gersemi"
+      ]
+    },
+    {
+      "id": "n82",
+      "name": "Ód",
+      "x": 11680,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Freyja-Ód",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Odur_verl%C3%A4sst_abermals_die_trauernde_Gattin.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Odur_verl%C3%A4sst_abermals_die_trauernde_Gattin.jpg",
+      "description": "Époux de Freyja, toujours en voyage. Freyja le cherche en pleurant des larmes d'or.",
+      "descriptionCard": "Époux de Freyja"
+    },
+    {
+      "id": "n83",
+      "name": "Hnoss",
+      "x": 11460,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Heimdall_and_little_Hnossa_by_Willy_Pogany.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Heimdall_and_little_Hnossa_by_Willy_Pogany.png",
+      "description": "Fille de Freyja et d'Ód, si belle que son nom signifie « trésor ».",
+      "descriptionCard": "Déesse, fille de Freyja"
+    },
+    {
+      "id": "n84",
+      "name": "Gersemi",
+      "x": 11670,
+      "y": 860,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fille de Freyja et d'Ód, sœur de Hnoss ; son nom signifie aussi « trésor ».",
+      "descriptionCard": "Déesse, fille de Freyja"
+    },
+    {
+      "id": "n85",
+      "name": "Kvasir",
+      "x": 12100,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Processed_SAM_mjodr.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Processed_SAM_mjodr.jpg",
+      "description": "Né de la trêve entre Ases et Vanes. Tué par deux nains, son sang devient l'hydromel de la poésie.",
+      "descriptionCard": "Le plus sage des êtres"
+    },
+    {
+      "id": "n86",
+      "name": "Bölthorn",
+      "x": 12960,
+      "y": 0,
+      "targets": [
+        " Bestla "
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géant, père de Bestla et grand-père d'Odin.",
+      "descriptionCard": "Géant, grand-père d'Odin"
+    },
+    {
+      "id": "n87",
+      "name": " Bestla ",
+      "type": "EnTrop",
+      "x": 12960,
+      "y": 430,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géante, fille de Bölthorn. Avec Bor, elle est la mère d'Odin, Vili et Vé.",
+      "descriptionCard": "Géante, mère d'Odin"
+    },
+    {
+      "id": "n88",
+      "name": "Thiazi",
+      "x": 13380,
+      "y": 0,
+      "targets": [
+        " Skadi "
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/He_flapped_away_with_her%2C_magic_apples_and_all_by_Elmer_Boyd_Smith.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/e/ee/He_flapped_away_with_her%2C_magic_apples_and_all_by_Elmer_Boyd_Smith.jpg",
+      "description": "Géant qui enlève Idunn et ses pommes. Il est tué par les dieux ; ses yeux deviennent des étoiles.",
+      "descriptionCard": "Géant, ravisseur d'Idunn"
+    },
+    {
+      "id": "n89",
+      "name": " Skadi ",
+      "type": "EnTrop",
+      "x": 13380,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Skadi_Hunting_in_the_Mountains_by_H._L._M.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/06/Skadi_Hunting_in_the_Mountains_by_H._L._M.jpg",
+      "description": "Géante, fille de Thiazi. Pour venger son père, elle obtient d'épouser Njörd, mais le couple se sépare.",
+      "descriptionCard": "Géante de l'hiver et de la chasse"
+    },
+    {
+      "id": "n90",
+      "name": "Gymir",
+      "x": 13800,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Gymir-Aurboda",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géant, père de Gerd.",
+      "descriptionCard": "Géant, père de Gerd"
+    },
+    {
+      "id": "nu91",
+      "name": "Union-Gymir-Aurboda",
+      "type": "union",
+      "x": 13985,
+      "y": 80,
+      "targets": [
+        " Gerd "
+      ]
+    },
+    {
+      "id": "n92",
+      "name": "Aurboda",
+      "x": 14030,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Gymir-Aurboda",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Géante, épouse de Gymir et mère de Gerd.",
+      "descriptionCard": "Géante, mère de Gerd"
+    },
+    {
+      "id": "n93",
+      "name": " Gerd ",
+      "type": "EnTrop",
+      "x": 13915,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Skirnir%27s_message_to_Gerd.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Skirnir%27s_message_to_Gerd.jpg",
+      "description": "Géante d'une grande beauté, fille de Gymir. Freyr l'épouse après avoir donné son épée.",
+      "descriptionCard": "Géante, épouse de Freyr"
+    },
+    {
+      "id": "n94",
+      "name": "Suttung",
+      "x": 14450,
+      "y": 0,
+      "targets": [
+        "Gunnlöd"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Louis_Huard_-_Giant_Suttung_and_the_Dwarfs.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Louis_Huard_-_Giant_Suttung_and_the_Dwarfs.jpg",
+      "description": "Géant qui garde l'hydromel de la poésie, qu'Odin lui dérobe.",
+      "descriptionCard": "Géant, gardien de l'hydromel"
+    },
+    {
+      "id": "n95",
+      "name": "Gunnlöd",
+      "x": 14450,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gunnlod.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gunnlod.jpg",
+      "description": "Fille de Suttung. Séduite par Odin, elle le laisse boire l'hydromel de la poésie.",
+      "descriptionCard": "Géante, gardienne de l'hydromel"
+    },
+    {
+      "id": "n96",
+      "name": "Ægir",
+      "x": 14870,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Ægir-Rán",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Daughters_of_%C3%86gir_and_R%C3%A1n.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Daughters_of_%C3%86gir_and_R%C3%A1n.jpg",
+      "description": "Géant de la mer qui reçoit les dieux à ses banquets.",
+      "descriptionCard": "Géant de la mer, hôte des dieux"
+    },
+    {
+      "id": "nu97",
+      "name": "Union-Ægir-Rán",
+      "type": "union",
+      "x": 15055,
+      "y": 80,
+      "targets": [
+        "Les filles d'Ægir"
+      ]
+    },
+    {
+      "id": "n98",
+      "name": "Rán",
+      "x": 15100,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Ægir-Rán",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shipwrecked_Man_and_the_Sea.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Shipwrecked_Man_and_the_Sea.jpg",
+      "description": "Épouse d'Ægir. Elle prend dans son filet les marins noyés.",
+      "descriptionCard": "Déesse de la mer"
+    },
+    {
+      "id": "n99",
+      "name": "Les filles d'Ægir",
+      "x": 14985,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Daughters_of_%C3%86gir_and_R%C3%A1n.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Daughters_of_%C3%86gir_and_R%C3%A1n.jpg",
+      "description": "Les neuf filles d'Ægir et de Rán, personnifications des vagues.",
+      "descriptionCard": "Les neuf vagues"
+    },
+    {
+      "id": "n100",
+      "name": "Les neuf mères",
+      "x": 15520,
+      "y": 0,
+      "targets": [
+        " Heimdall "
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Heimdal_and_his_Nine_Mothers.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/02/Heimdal_and_his_Nine_Mothers.jpg",
+      "description": "Neuf sœurs qui ont ensemble donné naissance à Heimdall.",
+      "descriptionCard": "Mères de Heimdall"
+    },
+    {
+      "id": "n101",
+      "name": " Heimdall ",
+      "type": "EnTrop",
+      "x": 15520,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Treated_NKS_heimdallr.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Treated_NKS_heimdallr.jpg",
+      "description": "Dieu gardien des dieux, né de neuf mères. Il sonnera du cor Gjallarhorn au début du Ragnarök.",
+      "descriptionCard": "Gardien du pont Bifröst"
+    },
+    {
+      "id": "n102",
+      "name": "Surt",
+      "x": 12960,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_giant_with_the_flaming_sword_by_Dollman.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_giant_with_the_flaming_sword_by_Dollman.jpg",
+      "description": "Géant de feu armé d'une épée flamboyante. Au Ragnarök, il tue Freyr et embrase le monde.",
+      "descriptionCard": "Géant de feu de Muspellheim"
+    },
+    {
+      "id": "n103",
+      "name": "Hrungnir",
+      "x": 13380,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Thor_und_Hrungnir.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Thor_und_Hrungnir.jpg",
+      "description": "Le plus fort des géants, tué par Thor en duel.",
+      "descriptionCard": "Géant au cœur de pierre"
+    },
+    {
+      "id": "n104",
+      "name": "Thrym",
+      "x": 13800,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Thrym%27s_Wedding-feast.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Thrym%27s_Wedding-feast.jpg",
+      "description": "Roi des géants qui vole le marteau de Thor et exige Freyja en échange.",
+      "descriptionCard": "Roi des géants, voleur de Mjöllnir"
+    },
+    {
+      "id": "n105",
+      "name": "Útgarda-Loki",
+      "x": 14220,
+      "y": 860,
+      "targets": [],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Roi des géants d'Útgard qui trompe Thor et Loki par ses illusions.",
+      "descriptionCard": "Roi des géants, maître des illusions"
+    },
+    {
+      "id": "n106",
+      "name": "Hymir",
+      "x": 14640,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ed0013.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ed0013.jpg",
+      "description": "Géant avec qui Thor part pêcher et ferre le serpent Jörmungand.",
+      "descriptionCard": "Géant de la mer"
+    },
+    {
+      "id": "n107",
+      "name": "Les Nornes",
+      "x": 15060,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nornorna_spinner_%C3%B6dets_tr%C3%A5dar_vid_Yggdrasil.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nornorna_spinner_%C3%B6dets_tr%C3%A5dar_vid_Yggdrasil.jpg",
+      "description": "Urd, Verdandi et Skuld, qui tissent le destin au pied de l'arbre Yggdrasil.",
+      "descriptionCard": "Fileuses du destin"
+    },
+    {
+      "id": "n108",
+      "name": "Les Valkyries",
+      "x": 15480,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/ValkyrieOnHorse.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/61/ValkyrieOnHorse.jpg",
+      "description": "Messagères d'Odin qui choisissent les guerriers morts au combat et les mènent au Valhalla.",
+      "descriptionCard": "Guerrières d'Odin"
+    },
+    {
+      "id": "n109",
+      "name": "Les Nains",
+      "x": 15900,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Two_V%C3%B6lusp%C3%A1_Dwarves_by_Fr%C3%B8lich.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/48/Two_V%C3%B6lusp%C3%A1_Dwarves_by_Fr%C3%B8lich.jpg",
+      "description": "Habitants des profondeurs, forgerons des trésors des dieux : Mjöllnir, Gungnir, Draupnir…",
+      "descriptionCard": "Forgerons des dieux"
+    },
+    {
+      "id": "n110",
+      "name": " Odin ",
+      "type": "EnTrop",
+      "x": 17260,
+      "y": 0,
+      "targets": [
+        "Sigi"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Odin_riding_Sleipnir.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/11/Odin_riding_Sleipnir.jpg",
+      "description": "Chef des Ases, dieu de la sagesse, de la poésie, de la magie et des morts au combat. Il a sacrifié un œil pour boire à la source de Mímir.",
+      "descriptionCard": "Dieu suprême, de la sagesse et de la guerre"
+    },
+    {
+      "id": "n111",
+      "name": "Sigi",
+      "x": 17260,
+      "y": 430,
+      "targets": [
+        "Rerir"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils d'Odin et premier ancêtre de la lignée des Völsungs.",
+      "descriptionCard": "Roi, fils d'Odin"
+    },
+    {
+      "id": "n112",
+      "name": "Rerir",
+      "x": 17260,
+      "y": 860,
+      "targets": [
+        "Völsung"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Sigi. Odin et Frigg lui envoient la pomme qui permet la naissance de Völsung.",
+      "descriptionCard": "Roi des Huns, fils de Sigi"
+    },
+    {
+      "id": "n113",
+      "name": "Völsung",
+      "x": 17145,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Völsung-Hljód",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Odin_in_der_Halle_Wolsungs_by_Emil_Doepler.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/22/Odin_in_der_Halle_Wolsungs_by_Emil_Doepler.jpg",
+      "description": "Roi des Huns qui donne son nom à la lignée. Il est tué par le roi Siggeir.",
+      "descriptionCard": "Roi, ancêtre des Völsungs"
+    },
+    {
+      "id": "nu114",
+      "name": "Union-Völsung-Hljód",
+      "type": "union",
+      "x": 17330,
+      "y": 1370,
+      "targets": [
+        "Sigmund",
+        "Signy"
+      ]
+    },
+    {
+      "id": "n115",
+      "name": "Hljód",
+      "x": 17375,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Völsung-Hljód",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fille du géant Hrímnir. Elle apporte la pomme de fertilité de Frigg, puis épouse Völsung.",
+      "descriptionCard": "Géante, épouse de Völsung"
+    },
+    {
+      "id": "n116",
+      "name": "Borghild",
+      "x": 16915,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Borghild-Sigmund",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Première épouse de Sigmund et mère de Helgi. Elle empoisonne Sinfjötli.",
+      "descriptionCard": "Reine, première épouse de Sigmund"
+    },
+    {
+      "id": "nu117",
+      "name": "Union-Borghild-Sigmund",
+      "type": "union",
+      "x": 17100,
+      "y": 1800,
+      "targets": [
+        "Helgi"
+      ]
+    },
+    {
+      "id": "n118",
+      "name": "Sigmund",
+      "x": 17145,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Borghild-Sigmund",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Sigmund-Signy",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        {
+          "target": "Union-Sigmund-Hjördis",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ring21.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ring21.jpg",
+      "description": "Fils de Völsung. Il retire l'épée qu'Odin a plantée dans l'arbre Barnstokkr.",
+      "descriptionCard": "Héros, père de Sigurd"
+    },
+    {
+      "id": "nu119",
+      "name": "Union-Sigmund-Signy",
+      "type": "union",
+      "x": 17330,
+      "y": 1800,
+      "targets": [
+        "Sinfjötli"
+      ]
+    },
+    {
+      "id": "n120",
+      "name": "Signy",
+      "x": 17375,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Sigmund-Signy",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Signhild.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/03/Signhild.jpg",
+      "description": "Fille de Völsung, mariée de force au roi Siggeir. Elle aide son frère Sigmund à venger leur père.",
+      "descriptionCard": "Héroïne, sœur de Sigmund"
+    },
+    {
+      "id": "nu121",
+      "name": "Union-Sigmund-Hjördis",
+      "type": "union",
+      "x": 17560,
+      "y": 1800,
+      "targets": [
+        "Sigurd"
+      ]
+    },
+    {
+      "id": "n122",
+      "name": "Hjördis",
+      "x": 17605,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Sigmund-Hjördis",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Seconde épouse de Sigmund et mère de Sigurd.",
+      "descriptionCard": "Reine, mère de Sigurd"
+    },
+    {
+      "id": "n123",
+      "name": "Helgi",
+      "x": 16760,
+      "y": 2150,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Hundingsbane.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/60/Hundingsbane.jpg",
+      "description": "Fils de Sigmund et de Borghild, aimé de la valkyrie Sigrún.",
+      "descriptionCard": "Héros, tueur de Hunding"
+    },
+    {
+      "id": "n124",
+      "name": "Sinfjötli",
+      "x": 17030,
+      "y": 2150,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Odin_entf%C3%BChrt_Sinfj%C3%B6tlis_Leiche_%281883%29_by_Johannes_Gehrts.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Odin_entf%C3%BChrt_Sinfj%C3%B6tlis_Leiche_%281883%29_by_Johannes_Gehrts.jpg",
+      "description": "Fils de Sigmund et de Signy, élevé pour venger les Völsungs.",
+      "descriptionCard": "Héros, fils de Sigmund et de Signy"
+    },
+    {
+      "id": "n125",
+      "name": "Brynhild",
+      "x": 17300,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Brynhild-Sigurd",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "description": "Valkyrie punie par Odin, réveillée par Sigurd. Trompée, elle provoque sa mort puis se tue sur son bûcher.",
+      "descriptionCard": "Valkyrie, héroïne"
+    },
+    {
+      "id": "nu126",
+      "name": "Union-Brynhild-Sigurd",
+      "type": "union",
+      "x": 17485,
+      "y": 2230,
+      "targets": [
+        "Aslaug"
+      ]
+    },
+    {
+      "id": "n127",
+      "name": "Sigurd",
+      "x": 17530,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Brynhild-Sigurd",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Sigurd-Gudrun",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sigurdsristningen_-_KMB_-_16000300013664_%28cropped%29.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sigurdsristningen_-_KMB_-_16000300013664_%28cropped%29.jpg",
+      "description": "Fils de Sigmund. Il tue le dragon Fafnir avec l'épée Gram et s'empare du trésor maudit.",
+      "descriptionCard": "Héros, tueur du dragon Fafnir"
+    },
+    {
+      "id": "nu128",
+      "name": "Union-Sigurd-Gudrun",
+      "type": "union",
+      "x": 17715,
+      "y": 2230,
+      "targets": [
+        "Svanhild"
+      ]
+    },
+    {
+      "id": "n129",
+      "name": "Gudrun",
+      "x": 17760,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Sigurd-Gudrun",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gudrun_setting_fire.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gudrun_setting_fire.png",
+      "description": "Fille de Gjuki, épouse de Sigurd puis d'Atli, qu'elle tue pour venger ses frères.",
+      "descriptionCard": "Héroïne, épouse de Sigurd"
+    },
+    {
+      "id": "n130",
+      "name": "Aslaug",
+      "x": 17415,
+      "y": 2580,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Kraka_by_Winge.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/91/Kraka_by_Winge.jpg",
+      "description": "Fille de Sigurd et de Brynhild, élevée en secret ; elle épouse le roi Ragnar Lodbrok.",
+      "descriptionCard": "Reine, fille de Sigurd et de Brynhild"
+    },
+    {
+      "id": "n131",
+      "name": "Svanhild",
+      "x": 17685,
+      "y": 2580,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ed0044.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ed0044.jpg",
+      "description": "Fille de Sigurd et de Gudrun, piétinée par des chevaux sur ordre du roi Jörmunrekk.",
+      "descriptionCard": "Fille de Sigurd et de Gudrun"
+    },
+    {
+      "id": "n132",
+      "name": "Gjuki",
+      "x": 18945,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Gjuki-Grimhild",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Roi, père de Gunnar, Högni et Gudrun.",
+      "descriptionCard": "Roi des Burgondes"
+    },
+    {
+      "id": "nu133",
+      "name": "Union-Gjuki-Grimhild",
+      "type": "union",
+      "x": 19130,
+      "y": 80,
+      "targets": [
+        "Gunnar",
+        "Högni",
+        " Gudrun "
+      ]
+    },
+    {
+      "id": "n134",
+      "name": "Grimhild",
+      "x": 19175,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Gjuki-Grimhild",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Épouse de Gjuki. Par un philtre, elle fait oublier Brynhild à Sigurd pour qu'il épouse Gudrun.",
+      "descriptionCard": "Reine magicienne"
+    },
+    {
+      "id": "n135",
+      "name": "Gunnar",
+      "x": 18620,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Gunnar-Brynhild",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Fils de Gjuki. Il épouse Brynhild avec l'aide de Sigurd ; prisonnier d'Atli, il meurt dans une fosse aux serpents.",
+      "descriptionCard": "Roi des Burgondes, héros"
+    },
+    {
+      "id": "nu136",
+      "name": "Union-Gunnar-Brynhild",
+      "type": "union",
+      "x": 18805,
+      "y": 510,
+      "targets": []
+    },
+    {
+      "id": "n137",
+      "name": "  Brynhild  ",
+      "type": "EnTrop",
+      "x": 18850,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Gunnar-Brynhild",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "description": "Valkyrie punie par Odin, réveillée par Sigurd. Trompée, elle provoque sa mort puis se tue sur son bûcher.",
+      "descriptionCard": "Valkyrie, héroïne"
+    },
+    {
+      "id": "n138",
+      "name": "Högni",
+      "x": 19060,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ring59.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ring59.jpg",
+      "description": "Fils de Gjuki, frère de Gunnar. Atli lui fait arracher le cœur.",
+      "descriptionCard": "Héros, frère de Gunnar"
+    },
+    {
+      "id": "n139",
+      "name": " Gudrun ",
+      "type": "EnTrop",
+      "x": 19270,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Gudrun-Atli",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gudrun_setting_fire.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gudrun_setting_fire.png",
+      "description": "Fille de Gjuki, épouse de Sigurd puis d'Atli, qu'elle tue pour venger ses frères.",
+      "descriptionCard": "Héroïne, épouse de Sigurd"
+    },
+    {
+      "id": "nu140",
+      "name": "Union-Gudrun-Atli",
+      "type": "union",
+      "x": 19455,
+      "y": 510,
+      "targets": []
+    },
+    {
+      "id": "n141",
+      "name": "Atli",
+      "x": 19500,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Gudrun-Atli",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/14/Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg",
+      "description": "Frère de Brynhild, second époux de Gudrun. Il fait tuer Gunnar et Högni pour leur or.",
+      "descriptionCard": "Roi des Huns"
+    },
+    {
+      "id": "n142",
+      "name": "Budli",
+      "x": 20025,
+      "y": 0,
+      "targets": [
+        " Brynhild ",
+        " Atli "
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Faroe_stamp_320_Brynhild_%26_Bu%C3%B0li.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/00/Faroe_stamp_320_Brynhild_%26_Bu%C3%B0li.jpg",
+      "description": "Roi, père d'Atli et de Brynhild.",
+      "descriptionCard": "Roi, père d'Atli et de Brynhild"
+    },
+    {
+      "id": "n143",
+      "name": " Brynhild ",
+      "type": "EnTrop",
+      "x": 19920,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Brynhildr_by_Robert_Engels.jpg",
+      "description": "Valkyrie punie par Odin, réveillée par Sigurd. Trompée, elle provoque sa mort puis se tue sur son bûcher.",
+      "descriptionCard": "Valkyrie, héroïne"
+    },
+    {
+      "id": "n144",
+      "name": " Atli ",
+      "type": "EnTrop",
+      "x": 20130,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/14/Eugene_Ferdinand_Victor_Delacroix_Attila_fragment.jpg",
+      "description": "Frère de Brynhild, second époux de Gudrun. Il fait tuer Gunnar et Högni pour leur or.",
+      "descriptionCard": "Roi des Huns"
+    },
+    {
+      "id": "n145",
+      "name": "Hreidmar",
+      "x": 20760,
+      "y": 0,
+      "targets": [
+        "Fafnir",
+        "Regin",
+        "Otr"
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Père de Fafnir, Regin et Otr. Il exige des dieux une rançon en or pour la mort d'Otr.",
+      "descriptionCard": "Roi magicien, père de Fafnir"
+    },
+    {
+      "id": "n146",
+      "name": "Fafnir",
+      "x": 20550,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Siegfried_and_the_Twilight_of_the_Gods_p_056.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Siegfried_and_the_Twilight_of_the_Gods_p_056.jpg",
+      "description": "Fils de Hreidmar, changé en dragon pour garder l'or maudit. Il est tué par Sigurd.",
+      "descriptionCard": "Dragon, gardien du trésor"
+    },
+    {
+      "id": "n147",
+      "name": "Regin",
+      "x": 20760,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ring35.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ring35.jpg",
+      "description": "Fils de Hreidmar, forgeron. Il élève Sigurd et le pousse à tuer son frère Fafnir.",
+      "descriptionCard": "Forgeron, mentor de Sigurd"
+    },
+    {
+      "id": "n148",
+      "name": "Otr",
+      "x": 20970,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sigurdsristningen_-_KMB_-_16000300013670.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sigurdsristningen_-_KMB_-_16000300013670.jpg",
+      "description": "Fils de Hreidmar qui prend la forme d'une loutre ; Loki le tue d'une pierre.",
+      "descriptionCard": "Fils de Hreidmar, changé en loutre"
+    },
+    {
+      "id": "n149",
+      "name": "Andvari",
+      "x": 21390,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andvari_and_the_Rhinemaidens_by_Harry_George_Theaker_1920.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andvari_and_the_Rhinemaidens_by_Harry_George_Theaker_1920.jpg",
+      "description": "Nain changé en brochet, à qui Loki vole son or. Il maudit l'anneau Andvaranaut.",
+      "descriptionCard": "Nain, maître du trésor maudit"
+    }
+  ]
+}

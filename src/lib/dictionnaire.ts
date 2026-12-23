@@ -3,7 +3,7 @@
 // Ici on les regroupe (même règle que family.ts : noms sans espaces superflus), on choisit la copie la mieux
 // renseignée (photo, sous-titre) pour l'affichage, et on prépare le tri par lettre et la recherche sans accents.
 
-import data from "../data.json";
+import { MYTHOLOGIES, type MythoCle } from "../data/mythologies";
 import { hasPhoto } from "./thumb";
 import { AUTEURS, OEUVRES, auteurParId, formatAnnee, formatPeriode, ROLE_LABELS } from "../data/auteurs";
 
@@ -23,6 +23,7 @@ export type Entree = {
     sorte: "personnage" | "auteur" | "oeuvre"; // les auteurs et œuvres viennent de data/auteurs.ts (page Auteurs)
     lien: string;          // page ouverte au clic
     wiki?: string;         // auteurs et œuvres : article Wikipédia d'où vient l'image
+    mytho?: MythoCle;      // personnages : mythologie de l'arbre d'où vient la carte
 };
 
 // Catégories pour les filtres. data.json n'a pas de champ « catégorie » : on les DÉDUIT des mots du sous-titre
@@ -293,9 +294,69 @@ const CLASSEMENT: Record<string, string[]> = {
     "Ixion": ["rois"],
 };
 
-// nom d'abord (liste ci-dessus), sinon les mots du sous-titre
+// Mythologie nordique : chaque personnage est classé à la main (les mots-clés se trompent : « tueur du dragon »
+// rangeait Sigurd parmi les monstres). « famille » = enfant ou parent connu surtout par sa parenté.
+const CLASSEMENT_NORDIQUE: Record<string, string[]> = {
+    // primordiaux & astres
+    "Ymir": ["titans"], "Audhumla": ["dieux", "monstres"], "Búri": ["dieux"], "Bor": ["dieux", "famille"],
+    "Nótt": ["dieux"], "Dagr": ["dieux", "famille"], "Jörd": ["dieux"], "Sól": ["dieux"], "Máni": ["dieux"],
+    // Ases
+    "Odin": ["dieux"], "Vili": ["dieux", "famille"], "Vé": ["dieux", "famille"], "Frigg": ["dieux"], "Thor": ["dieux"],
+    "Baldr": ["dieux"], "Höd": ["dieux"], "Hermód": ["dieux"], "Týr": ["dieux"], "Bragi": ["dieux"], "Idunn": ["dieux"],
+    "Vidar": ["dieux"], "Váli": ["dieux"], "Rind": ["dieux"], "Forseti": ["dieux"], "Nanna": ["dieux"], "Sif": ["dieux"],
+    "Ull": ["dieux"], "Thrúd": ["dieux", "famille"], "Magni": ["dieux"], "Módi": ["dieux"], "Heimdall": ["dieux"],
+    "Hœnir": ["dieux"], "Mímir": ["dieux"], "Delling": ["dieux"], "Loki": ["dieux"], "Sigyn": ["dieux"],
+    "Narfi": ["dieux", "famille"], "Váli (fils de Loki)": ["dieux", "famille"],
+    // Vanes
+    "Njörd": ["dieux"], "Nerthus": ["dieux"], "Freyr": ["dieux"], "Freyja": ["dieux"], "Ód": ["dieux"],
+    "Hnoss": ["dieux", "famille"], "Gersemi": ["dieux", "famille"], "Kvasir": ["dieux"],
+    // géants
+    "Thrúdgelmir": ["titans", "famille"], "Bergelmir": ["titans"], "Bestla": ["titans"], "Bölthorn": ["titans"],
+    "Gríd": ["titans"], "Járnsaxa": ["titans"], "Fárbauti": ["titans"], "Laufey": ["titans"], "Helblindi": ["titans", "famille"],
+    "Býleist": ["titans", "famille"], "Angrboda": ["titans"], "Skadi": ["titans"], "Thiazi": ["titans"], "Gerd": ["titans"],
+    "Gymir": ["titans"], "Aurboda": ["titans"], "Nörfi": ["titans"], "Suttung": ["titans"], "Gunnlöd": ["titans"],
+    "Surt": ["titans"], "Hrungnir": ["titans"], "Thrym": ["titans", "rois"], "Útgarda-Loki": ["titans", "rois"], "Hymir": ["titans"],
+    "Hljód": ["titans"],
+    // autres divinités & êtres
+    "Hel": ["dieux"], "Ægir": ["titans", "dieux"], "Rán": ["dieux"], "Les filles d'Ægir": ["dieux", "famille"],
+    "Les neuf mères": ["dieux"], "Les Nornes": ["dieux"], "Les Valkyries": ["dieux"], "Les Nains": ["monstres"], "Andvari": ["monstres"],
+    // héros & héroïnes
+    "Sigmund": ["heros"], "Signy": ["heros"], "Sinfjötli": ["heros", "famille"], "Helgi": ["heros"], "Sigurd": ["heros"],
+    "Brynhild": ["heros"], "Gudrun": ["heros", "rois"], "Gunnar": ["heros", "rois"], "Högni": ["heros"],
+    // rois & mortels
+    "Sigi": ["rois"], "Rerir": ["rois"], "Völsung": ["rois"], "Borghild": ["rois"], "Hjördis": ["rois"], "Aslaug": ["rois", "famille"],
+    "Svanhild": ["heros", "famille"], "Gjuki": ["rois"], "Grimhild": ["rois"], "Budli": ["rois"], "Atli": ["rois"],
+    "Hreidmar": ["rois"], "Otr": ["heros", "famille"], "Regin": ["heros"], "Mundilfari": ["heros"], "Fjölnir": ["rois"],
+    // monstres
+    "Fenrir": ["monstres"], "Jörmungand": ["monstres"], "Sleipnir": ["monstres"], "Svadilfari": ["monstres"], "Fafnir": ["monstres"],
+};
+
+// Mythologie égyptienne : classée à la main elle aussi.
+const CLASSEMENT_EGYPTIEN: Record<string, string[]> = {
+    // primordiaux, Ennéade et grands dieux
+    "Noun": ["dieux"], "Naunet": ["dieux"], "Amaunet": ["dieux"], "Heh": ["dieux"], "Hauhet": ["dieux"], "Kek": ["dieux"],
+    "Kauket": ["dieux"], "Atoum": ["dieux"], "Shou": ["dieux"], "Tefnout": ["dieux"], "Geb": ["dieux"], "Nout": ["dieux"],
+    "Osiris": ["dieux"], "Isis": ["dieux"], "Seth": ["dieux"], "Nephthys": ["dieux"], "Haroëris": ["dieux"], "Horus": ["dieux"],
+    "Anubis": ["dieux"], "Râ": ["dieux"], "Hathor": ["dieux"], "Sekhmet": ["dieux"], "Bastet": ["dieux"], "Maât": ["dieux"],
+    "Thot": ["dieux"], "Ptah": ["dieux"], "Amon": ["dieux"], "Mout": ["dieux"], "Khonsou": ["dieux", "famille"],
+    "Neith": ["dieux"], "Sobek": ["dieux"], "Khnoum": ["dieux"],
+    // divinités mineures
+    "Anput": ["dieux"], "Kebehout": ["dieux", "famille"], "Ihy": ["dieux", "famille"], "Les quatre fils d'Horus": ["dieux", "famille"],
+    "Néfertoum": ["dieux", "famille"], "Mahès": ["dieux", "famille"], "Hou": ["dieux"], "Sia": ["dieux"], "Satis": ["dieux"],
+    "Anoukis": ["dieux", "famille"], "Seshat": ["dieux"], "Serket": ["dieux"], "Ouadjet": ["dieux"], "Nekhbet": ["dieux"],
+    "Hâpy": ["dieux"], "Min": ["dieux"], "Bès": ["dieux"], "Taouret": ["dieux"], "Khépri": ["dieux"], "Montou": ["dieux"],
+    "Heka": ["dieux"], "Meskhenet": ["dieux"], "Renenoutet": ["dieux"], "Sokaris": ["dieux"],
+    // mortels divinisés
+    "Imhotep": ["heros"], "Amenhotep fils de Hapou": ["heros"],
+    // animaux sacrés et monstres
+    "Apis": ["monstres"], "Bennou": ["monstres"], "Apophis": ["monstres"], "Ammit": ["monstres"],
+};
+
+// nom d'abord (listes ci-dessus), sinon les mots du sous-titre
 function categoriesDe(nom: string, texte: string): string[] {
     if (CLASSEMENT[nom]) return CLASSEMENT[nom];
+    if (CLASSEMENT_NORDIQUE[nom]) return CLASSEMENT_NORDIQUE[nom];
+    if (CLASSEMENT_EGYPTIEN[nom]) return CLASSEMENT_EGYPTIEN[nom];
     const mots = new Set(sansAccents(texte).split(/[^a-z0-9]+/).filter(Boolean));
     return CATEGORIES.filter((c) => c.mots.some((m) => mots.has(m))).map((c) => c.cle);
 }
@@ -321,12 +382,16 @@ const score = (h: Raw) => (hasPhoto(h.image) ? 2 : 0) + (h.descriptionCard ? 1 :
 
 function construire(): Entree[] {
     const groupes = new Map<string, Raw[]>();
-    for (const h of data.heroes as unknown as Raw[]) {
-        if (h.type === "union" || h.type === "EnTrop") continue;
-        const nom = canon(h.name);
-        const liste = groupes.get(nom) ?? [];
-        liste.push(h);
-        groupes.set(nom, liste);
+    const mythoDe = new Map<string, MythoCle>();
+    for (const m of MYTHOLOGIES) {
+        for (const h of m.heroes as Raw[]) {
+            if (h.type === "union" || h.type === "EnTrop") continue;
+            const nom = canon(h.name);
+            const liste = groupes.get(nom) ?? [];
+            liste.push(h);
+            groupes.set(nom, liste);
+            mythoDe.set(nom, m.cle);
+        }
     }
 
     const entrees: Entree[] = [];
@@ -351,6 +416,7 @@ function construire(): Entree[] {
             cleRecherche: sansAccents(nom),
             sorte: "personnage",
             lien: `/profilHero/${rep.id}`,
+            mytho: mythoDe.get(nom),
         });
     }
 

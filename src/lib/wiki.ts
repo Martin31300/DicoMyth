@@ -35,18 +35,18 @@ export function canonicalName(name: string): string {
 // ---------- Réglages par langue ----------
 const LANGS = {
   fr: {
-    suffixes: [" (mythologie)", " (mythologie grecque)", " (mythologie romaine)"],
+    suffixes: [" (mythologie)", " (mythologie grecque)", " (mythologie romaine)", " (mythologie nordique)", " (mythologie égyptienne)"],
     // Sécurité : l'article doit parler de mythologie (description courte ou début du texte).
     // On préfère « pas de fiche » à la fiche d'un homonyme (ex : « Python » le langage).
-    mythRegex: /mytholog|divinité|déesse|dieu |dieux|titan|nymphe|héros|héroïne|légend|argonaute|monstre|créature|personnage (grec|de la)/i,
+    mythRegex: /mytholog|divinité|divinis|déesse|dieu |dieux|titan|nymphe|héros|héroïne|légend|argonaute|monstre|créature|personnage (grec|de la)/i, // « divinisé » : Imhotep, Amenhotep…
     ignored: [
       "notes et références", "notes", "références", "voir aussi", "articles connexes", "bibliographie",
       "liens externes", "sources", "sources antiques", "sources modernes", "annexes", "galerie",
     ],
   },
   en: {
-    suffixes: [" (mythology)", " (Greek mythology)"],
-    mythRegex: /mytholog|\bgods?\b|goddess|titan|nymph|hero|demigod|legendary|monster|creature/i,
+    suffixes: [" (mythology)", " (Greek mythology)", " (Norse mythology)", " (Egyptian mythology)"],
+    mythRegex: /mytholog|\bgods?\b|goddess|deity|deif|religion|titan|nymph|hero|demigod|legendary|monster|creature/i, // religion / deified : dieux égyptiens
     ignored: [
       "notes", "references", "see also", "external links", "sources", "bibliography",
       "further reading", "footnotes", "gallery", "citations", "ancient sources", "modern sources",

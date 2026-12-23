@@ -4,6 +4,7 @@ import "./Dictionnaire.css";
 import HeroCard from "../Components/HeroCard";
 import SearchBar from "../Components/SearchBar";
 import { entrees, LETTRES, CATEGORIES, CATEGORIES_LIVRES, AUTRES, sansAccents, type Entree } from "../../lib/dictionnaire";
+import { MYTHOLOGIES } from "../../data/mythologies";
 
 // Dictionnaire : une carte par personnage (les copies de l'arbre sont regroupées, voir lib/dictionnaire.ts),
 // rangées par lettre, avec recherche sans accents et index des lettres.
@@ -11,12 +12,14 @@ function Dictionnaire() {
     const [search, setSearch] = useState("");
 
     const [categorie, setCategorie] = useState("tous"); // "tous", une clé de CATEGORIES ou "autres"
+    const [mytho, setMytho] = useState("toutes"); // "toutes" ou une mythologie : n'affiche que ses personnages
 
-    // la recherche d'abord ; les compteurs des filtres se calculent sur ce résultat (« 5 » = 5 de plus si je clique)
+    // la mythologie et la recherche d'abord ; les compteurs des filtres se calculent sur ce résultat (« 5 » = 5 de plus si je clique)
     const trouves = useMemo(() => {
         const q = sansAccents(search).trim();
-        return q ? entrees.filter((e) => e.cleRecherche.includes(q)) : entrees;
-    }, [search]);
+        const parMytho = mytho === "toutes" ? entrees : entrees.filter((e) => e.mytho === mytho);
+        return q ? parMytho.filter((e) => e.cleRecherche.includes(q)) : parMytho;
+    }, [search, mytho]);
 
     const compteurs = useMemo(() => {
         const n: Record<string, number> = { tous: trouves.length, autres: 0 };
@@ -65,6 +68,20 @@ function Dictionnaire() {
                 </p>
             </article>
 
+            <div className="dicoFiltres dicoMythos" role="group" aria-label="Filtrer par mythologie">
+                {[{ cle: "toutes", label: "Toutes les mythologies" }, ...MYTHOLOGIES].map((m) => (
+                    <button
+                        key={m.cle}
+                        type="button"
+                        className={mytho === m.cle ? "actif" : ""}
+                        aria-pressed={mytho === m.cle}
+                        onClick={() => setMytho(m.cle)}
+                    >
+                        {m.cle === "toutes" ? m.label : `Mythologie ${m.label.toLowerCase()}`}
+                    </button>
+                ))}
+            </div>
+
             <div className="dicoFiltres" role="group" aria-label="Filtrer par catégorie">
                 {filtres.map((f) => (
                     <button
@@ -92,7 +109,7 @@ function Dictionnaire() {
             {resultats.length === 0 && (
                 <div className="dicoVide">
                     <p>Rien ne correspond{search ? <> à « {search} »</> : ""}{categorie !== "tous" ? " dans cette catégorie" : ""}.</p>
-                    <button type="button" onClick={() => { setSearch(""); setCategorie("tous"); }}>Tout réafficher</button>
+                    <button type="button" onClick={() => { setSearch(""); setCategorie("tous"); setMytho("toutes"); }}>Tout réafficher</button>
                 </div>
             )}
 

@@ -368,5 +368,693 @@
   },
   "Phinée (fils de Bélos)": {
     "title": "Phinée fils de Bélos"
+  },
+  "Ymir": {
+    "title": "Ymir",
+    "lang": "fr"
+  },
+  "Audhumla": {
+    "title": "Audhumla",
+    "lang": "fr"
+  },
+  "Búri": {
+    "title": "Búri",
+    "lang": "fr"
+  },
+  "Bor": {
+    "title": "Bur (mythologie nordique)",
+    "lang": "fr"
+  },
+  "Nótt": {
+    "title": "Nótt",
+    "lang": "fr"
+  },
+  "Dagr": {
+    "title": "Dagr",
+    "lang": "en"
+  },
+  "Jörd": {
+    "title": "Jörð",
+    "lang": "en"
+  },
+  "Sól": {
+    "title": "Sól (mythologie)",
+    "lang": "fr"
+  },
+  "Máni": {
+    "title": "Máni",
+    "lang": "fr"
+  },
+  "Odin": {
+    "title": "Odin",
+    "lang": "fr"
+  },
+  "Vili": {
+    "title": "Vili (mythologie)",
+    "lang": "fr"
+  },
+  "Vé": {
+    "title": "Vili and Vé",
+    "lang": "en"
+  },
+  "Frigg": {
+    "title": "Frigg",
+    "lang": "fr"
+  },
+  "Thor": {
+    "title": "Thor",
+    "lang": "fr"
+  },
+  "Baldr": {
+    "title": "Baldr",
+    "lang": "fr"
+  },
+  "Höd": {
+    "title": "Höd",
+    "lang": "fr"
+  },
+  "Hermód": {
+    "title": "Hermod",
+    "lang": "fr"
+  },
+  "Týr": {
+    "title": "Týr",
+    "lang": "fr"
+  },
+  "Bragi": {
+    "title": "Bragi",
+    "lang": "fr"
+  },
+  "Idunn": {
+    "title": "Idunn",
+    "lang": "fr"
+  },
+  "Vidar": {
+    "title": "Vidar",
+    "lang": "fr"
+  },
+  "Váli": {
+    "title": "Váli",
+    "lang": "en"
+  },
+  "Rind": {
+    "title": "Rind",
+    "lang": "fr"
+  },
+  "Forseti": {
+    "title": "Forseti",
+    "lang": "en"
+  },
+  "Nanna": {
+    "title": "Nanna (Norse deity)",
+    "lang": "en"
+  },
+  "Sif": {
+    "title": "Sif",
+    "lang": "en"
+  },
+  "Ull": {
+    "title": "Ull",
+    "lang": "fr"
+  },
+  "Thrúd": {
+    "title": "Thrúd",
+    "lang": "fr"
+  },
+  "Magni": {
+    "title": "Magni",
+    "lang": "fr"
+  },
+  "Módi": {
+    "title": "Móði and Magni",
+    "lang": "en"
+  },
+  "Heimdall": {
+    "title": "Heimdall",
+    "lang": "fr"
+  },
+  "Hœnir": {
+    "title": "Hœnir",
+    "lang": "fr"
+  },
+  "Mímir": {
+    "title": "Mímir",
+    "lang": "fr"
+  },
+  "Delling": {
+    "title": "Delling",
+    "lang": "fr"
+  },
+  "Loki": {
+    "title": "Loki",
+    "lang": "fr"
+  },
+  "Sigyn": {
+    "title": "Sigyn",
+    "lang": "fr"
+  },
+  "Narfi": {
+    "title": "Narfi (son of Loki)",
+    "lang": "en"
+  },
+  "Váli (fils de Loki)": {
+    "title": "Váli (son of Loki)",
+    "lang": "en"
+  },
+  "Njörd": {
+    "title": "Njörd",
+    "lang": "fr"
+  },
+  "Nerthus": {
+    "title": "Nerthus",
+    "lang": "fr"
+  },
+  "Freyr": {
+    "title": "Freyr",
+    "lang": "fr"
+  },
+  "Freyja": {
+    "title": "Freyja",
+    "lang": "fr"
+  },
+  "Ód": {
+    "title": "Ód",
+    "lang": "fr"
+  },
+  "Hnoss": {
+    "title": "Hnoss et Gersimi",
+    "lang": "fr"
+  },
+  "Gersemi": {
+    "title": "Hnoss et Gersimi",
+    "lang": "fr"
+  },
+  "Kvasir": {
+    "title": "Kvasir",
+    "lang": "fr"
+  },
+  "Thrúdgelmir": {
+    "title": "Þrúðgelmir",
+    "lang": "fr"
+  },
+  "Bergelmir": {
+    "title": "Bergelmir",
+    "lang": "en"
+  },
+  "Bestla": {
+    "title": "Bestla",
+    "lang": "en"
+  },
+  "Bölthorn": {
+    "title": "Bölþorn",
+    "lang": "en"
+  },
+  "Gríd": {
+    "title": "Gríðr",
+    "lang": "fr"
+  },
+  "Járnsaxa": {
+    "title": "Járnsaxa",
+    "lang": "fr"
+  },
+  "Fárbauti": {
+    "title": "Fárbauti",
+    "lang": "en"
+  },
+  "Laufey": {
+    "title": "Laufey",
+    "lang": "fr"
+  },
+  "Helblindi": {
+    "title": "Helblindi",
+    "lang": "fr"
+  },
+  "Býleist": {
+    "title": "Býleistr",
+    "lang": "en"
+  },
+  "Angrboda": {
+    "title": "Angrboda",
+    "lang": "fr"
+  },
+  "Skadi": {
+    "title": "Skadi",
+    "lang": "fr"
+  },
+  "Thiazi": {
+    "title": "Thjazi",
+    "lang": "fr"
+  },
+  "Gerd": {
+    "title": "Gerd",
+    "lang": "fr"
+  },
+  "Gymir": {
+    "title": "Gymir",
+    "lang": "fr"
+  },
+  "Aurboda": {
+    "title": "Aurboða",
+    "lang": "en"
+  },
+  "Nörfi": {
+    "title": "Narfi",
+    "lang": "fr"
+  },
+  "Suttung": {
+    "title": "Suttungr (mythologie)",
+    "lang": "fr"
+  },
+  "Gunnlöd": {
+    "title": "Gunnlöð",
+    "lang": "fr"
+  },
+  "Surt": {
+    "title": "Surt",
+    "lang": "fr"
+  },
+  "Hrungnir": {
+    "title": "Hrungnir",
+    "lang": "fr"
+  },
+  "Thrym": {
+    "title": "Þrymr",
+    "lang": "fr"
+  },
+  "Útgarda-Loki": {
+    "title": "Útgarða-Loki",
+    "lang": "fr"
+  },
+  "Hymir": {
+    "title": "Hymir",
+    "lang": "fr"
+  },
+  "Hljód": {
+    "title": "Hljód",
+    "lang": "fr"
+  },
+  "Hel": {
+    "title": "Hel (déesse)",
+    "lang": "fr"
+  },
+  "Ægir": {
+    "title": "Ægir",
+    "lang": "fr"
+  },
+  "Rán": {
+    "title": "Rán",
+    "lang": "fr"
+  },
+  "Les filles d'Ægir": {
+    "title": "Filles d'Ægir",
+    "lang": "fr"
+  },
+  "Les neuf mères": {
+    "title": "Nine Mothers of Heimdallr",
+    "lang": "en"
+  },
+  "Les Nornes": {
+    "title": "Nornes",
+    "lang": "fr"
+  },
+  "Les Valkyries": {
+    "title": "Valkyrie",
+    "lang": "fr"
+  },
+  "Les Nains": {
+    "title": "Nain (mythologie nordique)",
+    "lang": "fr"
+  },
+  "Andvari": {
+    "title": "Andvari",
+    "lang": "fr"
+  },
+  "Sigmund": {
+    "title": "Sigmund (mythologie nordique)",
+    "lang": "fr"
+  },
+  "Signy": {
+    "title": "Signý",
+    "lang": "fr"
+  },
+  "Sinfjötli": {
+    "title": "Sinfjötli",
+    "lang": "fr"
+  },
+  "Helgi": {
+    "title": "Helgi Hundingsbane",
+    "lang": "en"
+  },
+  "Sigurd": {
+    "title": "Sigurd",
+    "lang": "en"
+  },
+  "Brynhild": {
+    "title": "Brunehilde (mythologie)",
+    "lang": "fr"
+  },
+  "Gudrun": {
+    "title": "Gudrun",
+    "lang": "en"
+  },
+  "Gunnar": {
+    "title": "Gunther",
+    "lang": "en"
+  },
+  "Högni": {
+    "title": "Hagen von Tronje",
+    "lang": "fr"
+  },
+  "Sigi": {
+    "title": "Sigi",
+    "lang": "fr"
+  },
+  "Rerir": {
+    "title": "Rerir",
+    "lang": "fr"
+  },
+  "Völsung": {
+    "title": "Völsung",
+    "lang": "fr"
+  },
+  "Borghild": {
+    "title": "Borghild",
+    "lang": "en"
+  },
+  "Hjördis": {
+    "title": "Hjördís",
+    "lang": "en"
+  },
+  "Aslaug": {
+    "title": "Aslaug",
+    "lang": "fr"
+  },
+  "Svanhild": {
+    "title": "Svanhildr",
+    "lang": "en"
+  },
+  "Gjuki": {
+    "title": "Gjúki",
+    "lang": "en"
+  },
+  "Grimhild": {
+    "title": "Grimhild",
+    "lang": "en"
+  },
+  "Budli": {
+    "title": "Buðli",
+    "lang": "en"
+  },
+  "Atli": {
+    "title": "Atlakviða",
+    "lang": "en"
+  },
+  "Hreidmar": {
+    "title": "Hreiðmarr",
+    "lang": "fr"
+  },
+  "Otr": {
+    "title": "Ótr",
+    "lang": "fr"
+  },
+  "Regin": {
+    "title": "Regin",
+    "lang": "fr"
+  },
+  "Mundilfari": {
+    "title": "Mundilfari",
+    "lang": "fr"
+  },
+  "Fjölnir": {
+    "title": "Fjölnir (roi)",
+    "lang": "fr"
+  },
+  "Fenrir": {
+    "title": "Fenrir",
+    "lang": "fr"
+  },
+  "Jörmungand": {
+    "title": "Jörmungand",
+    "lang": "fr"
+  },
+  "Sleipnir": {
+    "title": "Sleipnir",
+    "lang": "fr"
+  },
+  "Svadilfari": {
+    "title": "Svadilfari",
+    "lang": "fr"
+  },
+  "Fafnir": {
+    "title": "Fáfnir",
+    "lang": "fr"
+  },
+  "Noun": {
+    "title": "Noun",
+    "lang": "fr"
+  },
+  "Naunet": {
+    "title": "Nounet",
+    "lang": "fr"
+  },
+  "Amaunet": {
+    "title": "Amunet",
+    "lang": "en"
+  },
+  "Heh": {
+    "title": "Heh",
+    "lang": "fr"
+  },
+  "Hauhet": {
+    "title": "Heh (god)",
+    "lang": "en"
+  },
+  "Kek": {
+    "title": "Kek (mythology)",
+    "lang": "en"
+  },
+  "Kauket": {
+    "title": "Kek (mythology)",
+    "lang": "en"
+  },
+  "Atoum": {
+    "title": "Atoum",
+    "lang": "fr"
+  },
+  "Shou": {
+    "title": "Shou",
+    "lang": "fr"
+  },
+  "Tefnout": {
+    "title": "Tefnout",
+    "lang": "fr"
+  },
+  "Geb": {
+    "title": "Geb",
+    "lang": "fr"
+  },
+  "Nout": {
+    "title": "Nout",
+    "lang": "fr"
+  },
+  "Osiris": {
+    "title": "Osiris",
+    "lang": "fr"
+  },
+  "Isis": {
+    "title": "Isis",
+    "lang": "fr"
+  },
+  "Seth": {
+    "title": "Seth",
+    "lang": "fr"
+  },
+  "Nephthys": {
+    "title": "Nephtys",
+    "lang": "fr"
+  },
+  "Haroëris": {
+    "title": "Haroëris",
+    "lang": "fr"
+  },
+  "Horus": {
+    "title": "Horus",
+    "lang": "fr"
+  },
+  "Anubis": {
+    "title": "Anubis",
+    "lang": "fr"
+  },
+  "Râ": {
+    "title": "Rê",
+    "lang": "fr"
+  },
+  "Hathor": {
+    "title": "Hathor",
+    "lang": "fr"
+  },
+  "Sekhmet": {
+    "title": "Sekhmet",
+    "lang": "fr"
+  },
+  "Bastet": {
+    "title": "Bastet",
+    "lang": "fr"
+  },
+  "Maât": {
+    "title": "Maât",
+    "lang": "fr"
+  },
+  "Thot": {
+    "title": "Thot",
+    "lang": "fr"
+  },
+  "Ptah": {
+    "title": "Ptah",
+    "lang": "fr"
+  },
+  "Amon": {
+    "title": "Amon",
+    "lang": "fr"
+  },
+  "Mout": {
+    "title": "Mout",
+    "lang": "fr"
+  },
+  "Khonsou": {
+    "title": "Khonsou",
+    "lang": "fr"
+  },
+  "Neith": {
+    "title": "Neith",
+    "lang": "fr"
+  },
+  "Sobek": {
+    "title": "Sobek",
+    "lang": "fr"
+  },
+  "Khnoum": {
+    "title": "Khnoum",
+    "lang": "fr"
+  },
+  "Anput": {
+    "title": "Anput",
+    "lang": "en"
+  },
+  "Kebehout": {
+    "title": "Kebechet",
+    "lang": "en"
+  },
+  "Ihy": {
+    "title": "Ihi",
+    "lang": "fr"
+  },
+  "Les quatre fils d'Horus": {
+    "title": "Enfants d'Horus",
+    "lang": "fr"
+  },
+  "Néfertoum": {
+    "title": "Néfertoum",
+    "lang": "fr"
+  },
+  "Mahès": {
+    "title": "Miysis",
+    "lang": "fr"
+  },
+  "Hou": {
+    "title": "Hou",
+    "lang": "fr"
+  },
+  "Sia": {
+    "title": "Sia (mythologie)",
+    "lang": "fr"
+  },
+  "Satis": {
+    "title": "Satis",
+    "lang": "fr"
+  },
+  "Anoukis": {
+    "title": "Anoukis",
+    "lang": "fr"
+  },
+  "Seshat": {
+    "title": "Seshat",
+    "lang": "fr"
+  },
+  "Serket": {
+    "title": "Serket",
+    "lang": "fr"
+  },
+  "Ouadjet": {
+    "title": "Ouadjet",
+    "lang": "fr"
+  },
+  "Nekhbet": {
+    "title": "Nekhbet",
+    "lang": "fr"
+  },
+  "Hâpy": {
+    "title": "Hâpy",
+    "lang": "fr"
+  },
+  "Min": {
+    "title": "Min (dieu)",
+    "lang": "fr"
+  },
+  "Bès": {
+    "title": "Bès",
+    "lang": "fr"
+  },
+  "Taouret": {
+    "title": "Taouret",
+    "lang": "fr"
+  },
+  "Khépri": {
+    "title": "Khépri",
+    "lang": "fr"
+  },
+  "Montou": {
+    "title": "Montou",
+    "lang": "fr"
+  },
+  "Heka": {
+    "title": "Heka",
+    "lang": "fr"
+  },
+  "Meskhenet": {
+    "title": "Meskhenet",
+    "lang": "fr"
+  },
+  "Renenoutet": {
+    "title": "Rénénoutet",
+    "lang": "fr"
+  },
+  "Sokaris": {
+    "title": "Sokaris",
+    "lang": "fr"
+  },
+  "Imhotep": {
+    "title": "Imhotep",
+    "lang": "en"
+  },
+  "Amenhotep fils de Hapou": {
+    "title": "Amenhotep fils de Hapou",
+    "lang": "fr"
+  },
+  "Apis": {
+    "title": "Apis",
+    "lang": "fr"
+  },
+  "Bennou": {
+    "title": "Bénou",
+    "lang": "fr"
+  },
+  "Apophis": {
+    "title": "Apophis",
+    "lang": "fr"
+  },
+  "Ammit": {
+    "title": "Ammout",
+    "lang": "fr"
   }
 }

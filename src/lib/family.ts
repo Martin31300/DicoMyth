@@ -1,14 +1,14 @@
-// Famille d'un personnage, lue dans TON arbre (data.json) : rien n'est inventé, rien n'est écrit.
+// Famille d'un personnage, lue dans TES arbres (data/*.json, toutes mythologies) : rien n'est inventé, rien n'est écrit.
 // Dans l'arbre, un couple est un nœud « Union-A-B » : ses sources sont les parents, ses cibles les enfants.
 // Les doublons (« Zeus » copié plusieurs fois) sont regroupés : on lit les liens de TOUTES les copies.
 
-import data from "../data.json";
+import { TOUS_LES_HEROS } from "../data/mythologies";
 
 type Raw = { id: string; name: string; type?: string; targets?: (string | { target: string; relation?: string })[] };
 export type Relative = { name: string; id: string };
 export type Family = { parents: Relative[]; partners: Relative[]; children: Relative[] };
 
-const heroes = data.heroes as unknown as Raw[];
+const heroes = TOUS_LES_HEROS as Raw[];
 const canon = (s: string) => s.replace(/\s+/g, " ").trim();
 const isUnion = (n: Raw) => n.type === "union";
 const targetsOf = (n: Raw) => (n.targets ?? []).map((t) => (typeof t === "string" ? t : t.target));

@@ -1,0 +1,1101 @@
+{
+  "titres": [
+    {
+      "name": "L'Ogdoade d'Hermopolis",
+      "x": 845,
+      "y": -160
+    },
+    {
+      "name": "L'Ennéade d'Héliopolis",
+      "x": 3180,
+      "y": -160
+    },
+    {
+      "name": "Râ et ses enfants",
+      "x": 5390,
+      "y": -160
+    },
+    {
+      "name": "Les triades de Memphis, Thèbes et Éléphantine",
+      "x": 7990,
+      "y": -160
+    },
+    {
+      "name": "Autres divinités et créatures",
+      "x": 11420,
+      "y": -160
+    }
+  ],
+  "heroes": [
+    {
+      "id": "e1",
+      "name": " Amon ",
+      "type": "EnTrop",
+      "x": 0,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Amon-Amaunet",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Amun.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/57/Amun.svg",
+      "description": "Dieu caché de l'Ogdoade, devenu à Thèbes le roi des dieux sous le nom d'Amon-Râ.",
+      "descriptionCard": "Roi des dieux, dieu caché"
+    },
+    {
+      "id": "eu2",
+      "name": "Union-Amon-Amaunet",
+      "type": "union",
+      "x": 185,
+      "y": 80,
+      "targets": []
+    },
+    {
+      "id": "e3",
+      "name": "Amaunet",
+      "x": 230,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Amon-Amaunet",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Amunet.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Amunet.svg",
+      "description": "Parèdre d'Amon dans l'Ogdoade d'Hermopolis, déesse de ce qui est invisible.",
+      "descriptionCard": "Déesse du caché, épouse d'Amon"
+    },
+    {
+      "id": "e4",
+      "name": "Heh",
+      "x": 650,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Heh-Hauhet",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heh.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heh.svg",
+      "description": "Dieu de l'Ogdoade qui personnifie l'infini et l'éternité.",
+      "descriptionCard": "Dieu de l'infini"
+    },
+    {
+      "id": "eu5",
+      "name": "Union-Heh-Hauhet",
+      "type": "union",
+      "x": 835,
+      "y": 80,
+      "targets": []
+    },
+    {
+      "id": "e6",
+      "name": "Hauhet",
+      "x": 880,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Heh-Hauhet",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Parèdre de Heh dans l'Ogdoade d'Hermopolis.",
+      "descriptionCard": "Déesse de l'infini, épouse de Heh"
+    },
+    {
+      "id": "e7",
+      "name": "Kek",
+      "x": 1300,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Kek-Kauket",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kek_god.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kek_god.svg",
+      "description": "Dieu de l'Ogdoade qui personnifie l'obscurité d'avant la création.",
+      "descriptionCard": "Dieu des ténèbres"
+    },
+    {
+      "id": "eu8",
+      "name": "Union-Kek-Kauket",
+      "type": "union",
+      "x": 1485,
+      "y": 80,
+      "targets": []
+    },
+    {
+      "id": "e9",
+      "name": "Kauket",
+      "x": 1530,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Kek-Kauket",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kauket.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kauket.svg",
+      "description": "Parèdre de Kek dans l'Ogdoade d'Hermopolis.",
+      "descriptionCard": "Déesse des ténèbres, épouse de Kek"
+    },
+    {
+      "id": "e10",
+      "name": "Noun",
+      "x": 2985,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Noun-Naunet",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Atoum"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nun_budge.gif",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nun_budge.gif",
+      "description": "L'océan sans limite d'où tout a émergé. Atoum en est sorti pour créer le monde.",
+      "descriptionCard": "Océan primordial"
+    },
+    {
+      "id": "eu11",
+      "name": "Union-Noun-Naunet",
+      "type": "union",
+      "x": 3170,
+      "y": 80,
+      "targets": []
+    },
+    {
+      "id": "e12",
+      "name": "Naunet",
+      "x": 3215,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Noun-Naunet",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "casque",
+      "imageProfil": "",
+      "description": "Parèdre de Noun dans l'Ogdoade d'Hermopolis, personnification des eaux d'en haut.",
+      "descriptionCard": "Ciel primordial, épouse de Noun"
+    },
+    {
+      "id": "e13",
+      "name": "Atoum",
+      "x": 3100,
+      "y": 430,
+      "targets": [
+        "Shou",
+        "Tefnout"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/GD-EG-Louxor-106-2.JPG",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fc/GD-EG-Louxor-106-2.JPG",
+      "description": "Dieu créateur d'Héliopolis, sorti de Noun. Seul, il engendre Shou et Tefnout.",
+      "descriptionCard": "Dieu créateur"
+    },
+    {
+      "id": "e14",
+      "name": "Shou",
+      "x": 2985,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Shou-Tefnout",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Shu_with_feather.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Shu_with_feather.svg",
+      "description": "Fils d'Atoum, dieu de l'air et de la lumière. Il sépare le ciel (Nout) de la terre (Geb).",
+      "descriptionCard": "Dieu de l'air"
+    },
+    {
+      "id": "eu15",
+      "name": "Union-Shou-Tefnout",
+      "type": "union",
+      "x": 3170,
+      "y": 940,
+      "targets": [
+        "Geb",
+        "Nout"
+      ]
+    },
+    {
+      "id": "e16",
+      "name": "Tefnout",
+      "x": 3215,
+      "y": 860,
+      "targets": [
+        {
+          "target": "Union-Shou-Tefnout",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tefnut.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tefnut.svg",
+      "description": "Fille d'Atoum, sœur et épouse de Shou, déesse de l'humidité.",
+      "descriptionCard": "Déesse de l'humidité"
+    },
+    {
+      "id": "e17",
+      "name": "Geb",
+      "x": 2985,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Geb-Nout",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Djedkhonsuifeankh.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/04/Djedkhonsuifeankh.jpg",
+      "description": "Fils de Shou et de Tefnout, dieu de la terre, époux de sa sœur Nout.",
+      "descriptionCard": "Dieu de la terre"
+    },
+    {
+      "id": "eu18",
+      "name": "Union-Geb-Nout",
+      "type": "union",
+      "x": 3170,
+      "y": 1370,
+      "targets": [
+        "Osiris",
+        "Nephthys",
+        "Isis",
+        "Haroëris",
+        "Seth"
+      ]
+    },
+    {
+      "id": "e19",
+      "name": "Nout",
+      "x": 3215,
+      "y": 1290,
+      "targets": [
+        {
+          "target": "Union-Geb-Nout",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Geb_end_Nut01.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Geb_end_Nut01.jpg",
+      "description": "Fille de Shou et de Tefnout, déesse du ciel. Elle avale le soleil le soir et le remet au monde le matin.",
+      "descriptionCard": "Déesse du ciel"
+    },
+    {
+      "id": "e20",
+      "name": "Nephthys",
+      "x": 2545,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Nephthys-Osiris",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nepthys.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nepthys.svg",
+      "description": "Fille de Geb et de Nout, épouse de Seth. Selon Plutarque, elle a d'Osiris un fils, Anubis.",
+      "descriptionCard": "Déesse protectrice des morts"
+    },
+    {
+      "id": "eu21",
+      "name": "Union-Nephthys-Osiris",
+      "type": "union",
+      "x": 2730,
+      "y": 1800,
+      "targets": [
+        "Anubis"
+      ]
+    },
+    {
+      "id": "e22",
+      "name": "Osiris",
+      "x": 2775,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Nephthys-Osiris",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        },
+        {
+          "target": "Union-Osiris-Isis",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Egyptian_-_Osiris%2C_Lord_of_the_Dead_-_Walters_22207_-_Three_Quarter.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Egyptian_-_Osiris%2C_Lord_of_the_Dead_-_Walters_22207_-_Three_Quarter.jpg",
+      "description": "Fils de Geb et de Nout, roi d'Égypte tué par Seth. Ramené à la vie par Isis, il règne sur le monde des morts.",
+      "descriptionCard": "Dieu des morts et de la renaissance"
+    },
+    {
+      "id": "eu23",
+      "name": "Union-Osiris-Isis",
+      "type": "union",
+      "x": 2960,
+      "y": 1800,
+      "targets": [
+        "Horus"
+      ]
+    },
+    {
+      "id": "e24",
+      "name": "Isis",
+      "x": 3005,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Osiris-Isis",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egyptian_-_Isis_with_Horus_the_Child_-_Walters_54416_-_Three_Quarter_Right.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egyptian_-_Isis_with_Horus_the_Child_-_Walters_54416_-_Three_Quarter_Right.jpg",
+      "description": "Fille de Geb et de Nout, sœur et épouse d'Osiris. Elle rassemble son corps et lui donne un fils, Horus.",
+      "descriptionCard": "Déesse de la magie, épouse d'Osiris"
+    },
+    {
+      "id": "e25",
+      "name": "Anubis",
+      "x": 2390,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Anubis-Anput",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Museo_archeologico_di_Firenze%2C_Museo_Egizio%2C_urnetta.JPG",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/97/Museo_archeologico_di_Firenze%2C_Museo_Egizio%2C_urnetta.JPG",
+      "description": "Dieu à tête de chacal qui veille sur les morts et pèse leur cœur. Selon Plutarque, fils d'Osiris et de Nephthys.",
+      "descriptionCard": "Dieu de l'embaumement"
+    },
+    {
+      "id": "eu26",
+      "name": "Union-Anubis-Anput",
+      "type": "union",
+      "x": 2575,
+      "y": 2230,
+      "targets": [
+        "Kebehout"
+      ]
+    },
+    {
+      "id": "e27",
+      "name": "Anput",
+      "x": 2620,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Anubis-Anput",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Anput.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/19/Anput.svg",
+      "description": "Déesse à tête de chacal, épouse d'Anubis et mère de Kebehout.",
+      "descriptionCard": "Déesse, épouse d'Anubis"
+    },
+    {
+      "id": "e28",
+      "name": "Kebehout",
+      "x": 2505,
+      "y": 2580,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kebechet.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kebechet.svg",
+      "description": "Fille d'Anubis, déesse qui rafraîchit et purifie les morts.",
+      "descriptionCard": "Déesse de la purification"
+    },
+    {
+      "id": "e29",
+      "name": "Horus",
+      "x": 2910,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Horus-Hathor",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Les quatre fils d'Horus"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Horus_standing.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Horus_standing.svg",
+      "description": "Fils d'Osiris et d'Isis, dieu faucon. Il venge son père contre Seth et devient roi d'Égypte.",
+      "descriptionCard": "Dieu du ciel et de la royauté"
+    },
+    {
+      "id": "eu30",
+      "name": "Union-Horus-Hathor",
+      "type": "union",
+      "x": 3095,
+      "y": 2230,
+      "targets": [
+        "Ihy"
+      ]
+    },
+    {
+      "id": "e31",
+      "name": "Hathor",
+      "x": 3140,
+      "y": 2150,
+      "targets": [
+        {
+          "target": "Union-Horus-Hathor",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hathor.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hathor.svg",
+      "description": "Fille de Râ, déesse de l'amour, de la joie et de la musique, souvent figurée en vache. Épouse d'Horus à Edfou.",
+      "descriptionCard": "Déesse de l'amour et de la musique"
+    },
+    {
+      "id": "e32",
+      "name": "Les quatre fils d'Horus",
+      "x": 2890,
+      "y": 2580,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Four_sons_of_Horus.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/29/Four_sons_of_Horus.svg",
+      "description": "Amset, Hâpi, Douamoutef et Qébehsénouf, qui protègent les organes des morts.",
+      "descriptionCard": "Gardiens des vases canopes"
+    },
+    {
+      "id": "e33",
+      "name": "Ihy",
+      "x": 3160,
+      "y": 2580,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ihy_%28God%29.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ihy_%28God%29.png",
+      "description": "Fils d'Hathor et d'Horus à Dendérah, enfant musicien au sistre.",
+      "descriptionCard": "Dieu de la musique, fils d'Hathor"
+    },
+    {
+      "id": "e34",
+      "name": "Haroëris",
+      "x": 3370,
+      "y": 1720,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Wall_relief_Kom_Ombo13.JPG",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/37/Wall_relief_Kom_Ombo13.JPG",
+      "description": "Horus l'Ancien, dieu du ciel. Selon Plutarque, l'un des cinq enfants de Geb et de Nout.",
+      "descriptionCard": "Horus l'Ancien"
+    },
+    {
+      "id": "e35",
+      "name": "Seth",
+      "x": 3580,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Seth-Nephthys",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Set.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Set.svg",
+      "description": "Fils de Geb et de Nout. Il tue son frère Osiris et dispute le trône à Horus.",
+      "descriptionCard": "Dieu du désordre et des orages"
+    },
+    {
+      "id": "eu36",
+      "name": "Union-Seth-Nephthys",
+      "type": "union",
+      "x": 3765,
+      "y": 1800,
+      "targets": []
+    },
+    {
+      "id": "e37",
+      "name": " Nephthys ",
+      "type": "EnTrop",
+      "x": 3810,
+      "y": 1720,
+      "targets": [
+        {
+          "target": "Union-Seth-Nephthys",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nepthys.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nepthys.svg",
+      "description": "Fille de Geb et de Nout, épouse de Seth. Selon Plutarque, elle a d'Osiris un fils, Anubis.",
+      "descriptionCard": "Déesse protectrice des morts"
+    },
+    {
+      "id": "e38",
+      "name": "Râ",
+      "x": 5310,
+      "y": 0,
+      "targets": [
+        " Hathor ",
+        " Sekhmet ",
+        "Bastet",
+        "Maât",
+        "Hou",
+        "Sia"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Re-Horakhty.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Re-Horakhty.svg",
+      "description": "Dieu soleil qui traverse le ciel dans sa barque le jour et le monde souterrain la nuit. Souvent uni à Atoum ou à Amon.",
+      "descriptionCard": "Dieu du soleil"
+    },
+    {
+      "id": "e39",
+      "name": " Hathor ",
+      "type": "EnTrop",
+      "x": 4670,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hathor.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hathor.svg",
+      "description": "Fille de Râ, déesse de l'amour, de la joie et de la musique, souvent figurée en vache. Épouse d'Horus à Edfou.",
+      "descriptionCard": "Déesse de l'amour et de la musique"
+    },
+    {
+      "id": "e40",
+      "name": " Sekhmet ",
+      "type": "EnTrop",
+      "x": 4880,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sekhmet.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sekhmet.svg",
+      "description": "Fille de Râ, déesse lionne qui manque d'exterminer l'humanité. Épouse de Ptah à Memphis.",
+      "descriptionCard": "Déesse lionne de la guerre"
+    },
+    {
+      "id": "e41",
+      "name": "Bastet",
+      "x": 5090,
+      "y": 430,
+      "targets": [
+        "Mahès"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bastet.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bastet.svg",
+      "description": "Fille de Râ, déesse à tête de chatte qui protège les foyers et les naissances.",
+      "descriptionCard": "Déesse chatte, protectrice du foyer"
+    },
+    {
+      "id": "e42",
+      "name": "Mahès",
+      "x": 5090,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Figurine_of_a_Lion_Headed_Deity_Holding_Knife_LACMA_M.80.203.107_%281_of_2%29.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/72/Figurine_of_a_Lion_Headed_Deity_Holding_Knife_LACMA_M.80.203.107_%281_of_2%29.jpg",
+      "description": "Dieu lion de la guerre, fils de Bastet.",
+      "descriptionCard": "Dieu lion, fils de Bastet"
+    },
+    {
+      "id": "e43",
+      "name": "Maât",
+      "x": 5300,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Maât-Thot",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Maat.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Maat.svg",
+      "description": "Fille de Râ, déesse de la vérité, de la justice et de l'ordre du monde. Sa plume sert à peser le cœur des morts.",
+      "descriptionCard": "Déesse de la vérité et de l'ordre"
+    },
+    {
+      "id": "eu44",
+      "name": "Union-Maât-Thot",
+      "type": "union",
+      "x": 5485,
+      "y": 510,
+      "targets": []
+    },
+    {
+      "id": "e45",
+      "name": "Thot",
+      "x": 5530,
+      "y": 430,
+      "targets": [
+        {
+          "target": "Union-Maât-Thot",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Thoth.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Thoth.svg",
+      "description": "Dieu à tête d'ibis, scribe des dieux, maître de l'écriture, du calcul et de la lune.",
+      "descriptionCard": "Dieu de l'écriture et du savoir"
+    },
+    {
+      "id": "e46",
+      "name": "Hou",
+      "x": 5740,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nepret%2C_Renenutet_and_Hu_as_cobras_%28KV11%29.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nepret%2C_Renenutet_and_Hu_as_cobras_%28KV11%29.jpg",
+      "description": "Né du sang de Râ, il personnifie la parole qui crée.",
+      "descriptionCard": "Dieu de la parole créatrice"
+    },
+    {
+      "id": "e47",
+      "name": "Sia",
+      "x": 5950,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sia_god.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sia_god.svg",
+      "description": "Né du sang de Râ, il personnifie la pensée et la connaissance.",
+      "descriptionCard": "Dieu de la connaissance"
+    },
+    {
+      "id": "e48",
+      "name": "Ptah",
+      "x": 6830,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Ptah-Sekhmet",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        },
+        "Imhotep"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ptah_standing.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ptah_standing.svg",
+      "description": "Dieu créateur de Memphis, patron des artisans. Il crée le monde par la pensée et la parole.",
+      "descriptionCard": "Dieu créateur des artisans"
+    },
+    {
+      "id": "eu49",
+      "name": "Union-Ptah-Sekhmet",
+      "type": "union",
+      "x": 7015,
+      "y": 80,
+      "targets": [
+        "Néfertoum"
+      ]
+    },
+    {
+      "id": "e50",
+      "name": "Sekhmet",
+      "x": 7060,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Ptah-Sekhmet",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sekhmet.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sekhmet.svg",
+      "description": "Fille de Râ, déesse lionne qui manque d'exterminer l'humanité. Épouse de Ptah à Memphis.",
+      "descriptionCard": "Déesse lionne de la guerre"
+    },
+    {
+      "id": "e51",
+      "name": "Imhotep",
+      "x": 6810,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Imhotep-Louvre.JPG",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/95/Imhotep-Louvre.JPG",
+      "description": "Architecte de la pyramide de Djéser. Vénéré après sa mort comme dieu de la médecine et fils de Ptah.",
+      "descriptionCard": "Architecte divinisé, fils de Ptah"
+    },
+    {
+      "id": "e52",
+      "name": "Néfertoum",
+      "x": 7080,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Nefertum.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/88/Nefertum.svg",
+      "description": "Fils de Ptah et de Sekhmet, dieu du lotus et des parfums.",
+      "descriptionCard": "Dieu du lotus, fils de Ptah"
+    },
+    {
+      "id": "e53",
+      "name": "Amon",
+      "x": 7500,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Amon-Mout",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Amun.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/57/Amun.svg",
+      "description": "Dieu caché de l'Ogdoade, devenu à Thèbes le roi des dieux sous le nom d'Amon-Râ.",
+      "descriptionCard": "Roi des dieux, dieu caché"
+    },
+    {
+      "id": "eu54",
+      "name": "Union-Amon-Mout",
+      "type": "union",
+      "x": 7685,
+      "y": 80,
+      "targets": [
+        "Khonsou"
+      ]
+    },
+    {
+      "id": "e55",
+      "name": "Mout",
+      "x": 7730,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Amon-Mout",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mut.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mut.svg",
+      "description": "Déesse mère de Thèbes, épouse d'Amon et mère de Khonsou.",
+      "descriptionCard": "Déesse mère, épouse d'Amon"
+    },
+    {
+      "id": "e56",
+      "name": "Khonsou",
+      "x": 7615,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Karnak_Khonsou_080519.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Karnak_Khonsou_080519.jpg",
+      "description": "Fils d'Amon et de Mout, dieu de la lune et du temps qui passe.",
+      "descriptionCard": "Dieu de la lune"
+    },
+    {
+      "id": "e57",
+      "name": "Khnoum",
+      "x": 8150,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Khnoum-Satis",
+          "sourceHandle": "right",
+          "targetHandle": "left"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Khnum.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Khnum.svg",
+      "description": "Dieu bélier d'Éléphantine qui façonne les hommes sur son tour de potier.",
+      "descriptionCard": "Dieu potier, créateur des hommes"
+    },
+    {
+      "id": "eu58",
+      "name": "Union-Khnoum-Satis",
+      "type": "union",
+      "x": 8335,
+      "y": 80,
+      "targets": [
+        "Anoukis"
+      ]
+    },
+    {
+      "id": "e59",
+      "name": "Satis",
+      "x": 8380,
+      "y": 0,
+      "targets": [
+        {
+          "target": "Union-Khnoum-Satis",
+          "sourceHandle": "left",
+          "targetHandle": "right"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Louvres-antiquites-egyptiennes-p1020113.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/28/Louvres-antiquites-egyptiennes-p1020113.jpg",
+      "description": "Déesse d'Éléphantine qui envoie la crue du Nil, épouse de Khnoum.",
+      "descriptionCard": "Déesse de la crue, épouse de Khnoum"
+    },
+    {
+      "id": "e60",
+      "name": "Anoukis",
+      "x": 8265,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Anuket.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Anuket.svg",
+      "description": "Fille de Khnoum et de Satis, déesse des cataractes du Nil.",
+      "descriptionCard": "Déesse des cataractes"
+    },
+    {
+      "id": "e61",
+      "name": "Neith",
+      "x": 8905,
+      "y": 0,
+      "targets": [
+        "Sobek",
+        "Apophis"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Neith.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Neith.svg",
+      "description": "Déesse de Saïs, guerrière et créatrice. À Esna, elle est la mère de Sobek et d'Apophis.",
+      "descriptionCard": "Déesse de la guerre et du tissage"
+    },
+    {
+      "id": "e62",
+      "name": "Sobek",
+      "x": 8800,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sobek.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sobek.svg",
+      "description": "Dieu à tête de crocodile, maître des eaux et de la fertilité, fils de Neith.",
+      "descriptionCard": "Dieu crocodile du Nil"
+    },
+    {
+      "id": "e63",
+      "name": "Apophis",
+      "x": 9010,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Apep_2.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Apep_2.jpg",
+      "description": "Serpent géant du chaos qui attaque chaque nuit la barque de Râ. À Esna, il naît de la salive de Neith.",
+      "descriptionCard": "Serpent du chaos"
+    },
+    {
+      "id": "e64",
+      "name": "Seshat",
+      "x": 9870,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Seshat.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/7/71/Seshat.svg",
+      "description": "Déesse de l'écriture et des mesures, compagne de Thot.",
+      "descriptionCard": "Déesse de l'écriture"
+    },
+    {
+      "id": "e65",
+      "name": "Serket",
+      "x": 10290,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Selket_eg_mus_kairo_2002.png",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/22/Selket_eg_mus_kairo_2002.png",
+      "description": "Déesse scorpion qui guérit les piqûres et protège les morts.",
+      "descriptionCard": "Déesse scorpion"
+    },
+    {
+      "id": "e66",
+      "name": "Ouadjet",
+      "x": 10710,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wadjet_N5139_mp3h8831.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wadjet_N5139_mp3h8831.jpg",
+      "description": "Déesse cobra de Basse-Égypte, protectrice du pharaon.",
+      "descriptionCard": "Déesse cobra, protectrice du Nord"
+    },
+    {
+      "id": "e67",
+      "name": "Nekhbet",
+      "x": 11130,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Egypt.Nekhbet.01.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Egypt.Nekhbet.01.jpg",
+      "description": "Déesse vautour de Haute-Égypte, protectrice du pharaon.",
+      "descriptionCard": "Déesse vautour, protectrice du Sud"
+    },
+    {
+      "id": "e68",
+      "name": "Hâpy",
+      "x": 11550,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hapy_tying.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hapy_tying.svg",
+      "description": "Dieu de la crue du Nil, figuré en homme au ventre rond, porteur d'offrandes.",
+      "descriptionCard": "Dieu de la crue du Nil"
+    },
+    {
+      "id": "e69",
+      "name": "Min",
+      "x": 11970,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amun-Ra_kamutef_2.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amun-Ra_kamutef_2.jpg",
+      "description": "Dieu de la fertilité et des routes du désert.",
+      "descriptionCard": "Dieu de la fertilité"
+    },
+    {
+      "id": "e70",
+      "name": "Bès",
+      "x": 12390,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Egypt%2C_Late_Period%2C_Dynasty_27_or_later_-_Statuette_of_Bes_-_1976.10_-_Cleveland_Museum_of_Art.tif/lossy-page1-960px-Egypt%2C_Late_Period%2C_Dynasty_27_or_later_-_Statuette_of_Bes_-_1976.10_-_Cleveland_Museum_of_Art.tif.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Egypt%2C_Late_Period%2C_Dynasty_27_or_later_-_Statuette_of_Bes_-_1976.10_-_Cleveland_Museum_of_Art.tif/lossy-page1-960px-Egypt%2C_Late_Period%2C_Dynasty_27_or_later_-_Statuette_of_Bes_-_1976.10_-_Cleveland_Museum_of_Art.tif.jpg",
+      "description": "Dieu nain grimaçant qui protège les maisons, les femmes enceintes et les enfants.",
+      "descriptionCard": "Dieu protecteur des foyers"
+    },
+    {
+      "id": "e71",
+      "name": "Taouret",
+      "x": 12810,
+      "y": 0,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Taweret.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Taweret.svg",
+      "description": "Déesse hippopotame qui protège les femmes enceintes et les accouchements.",
+      "descriptionCard": "Déesse hippopotame des naissances"
+    },
+    {
+      "id": "e72",
+      "name": "Khépri",
+      "x": 9870,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Khepri.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Khepri.svg",
+      "description": "Forme de Râ au lever du jour, figurée par un scarabée qui pousse le soleil.",
+      "descriptionCard": "Dieu scarabée du soleil levant"
+    },
+    {
+      "id": "e73",
+      "name": "Montou",
+      "x": 10290,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Montu.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Montu.svg",
+      "description": "Dieu guerrier de Thèbes, à tête de faucon.",
+      "descriptionCard": "Dieu faucon de la guerre"
+    },
+    {
+      "id": "e74",
+      "name": "Heka",
+      "x": 10710,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Heka_god.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/5/53/Heka_god.svg",
+      "description": "Personnification de la magie, force qui a servi à créer le monde.",
+      "descriptionCard": "Dieu de la magie"
+    },
+    {
+      "id": "e75",
+      "name": "Meskhenet",
+      "x": 11130,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Meskhenet_standing.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Meskhenet_standing.svg",
+      "description": "Déesse qui préside aux naissances et fixe le destin de l'enfant.",
+      "descriptionCard": "Déesse de la naissance"
+    },
+    {
+      "id": "e76",
+      "name": "Renenoutet",
+      "x": 11550,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/DiosaEgipcia.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/6/60/DiosaEgipcia.jpg",
+      "description": "Déesse cobra des récoltes et de la nourriture.",
+      "descriptionCard": "Déesse cobra des moissons"
+    },
+    {
+      "id": "e77",
+      "name": "Sokaris",
+      "x": 11970,
+      "y": 430,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Egypt.KV34.07.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Egypt.KV34.07.jpg",
+      "description": "Dieu faucon de la nécropole de Memphis, uni à Ptah et à Osiris.",
+      "descriptionCard": "Dieu faucon des nécropoles"
+    },
+    {
+      "id": "e78",
+      "name": "Amenhotep fils de Hapou",
+      "x": 9870,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Luxor_Museum_Statue_Amenophis_Sohn_des_Hapu_04.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Luxor_Museum_Statue_Amenophis_Sohn_des_Hapu_04.jpg",
+      "description": "Scribe et architecte d'Amenhotep III, vénéré après sa mort comme un sage guérisseur.",
+      "descriptionCard": "Scribe et architecte divinisé"
+    },
+    {
+      "id": "e79",
+      "name": "Apis",
+      "x": 10290,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Apis-AF_12545-IMG_7838-gradient_%28cropped%29.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/33/Apis-AF_12545-IMG_7838-gradient_%28cropped%29.jpg",
+      "description": "Taureau sacré de Memphis, incarnation de Ptah.",
+      "descriptionCard": "Taureau sacré de Memphis"
+    },
+    {
+      "id": "e80",
+      "name": "Bennou",
+      "x": 10710,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bennu_bird.svg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bennu_bird.svg",
+      "description": "Héron sacré d'Héliopolis, âme de Râ, modèle du phénix des Grecs.",
+      "descriptionCard": "Oiseau de la création"
+    },
+    {
+      "id": "e81",
+      "name": "Ammit",
+      "x": 11130,
+      "y": 860,
+      "targets": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ammit_BD.jpg",
+      "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ammit_BD.jpg",
+      "description": "Monstre à tête de crocodile qui dévore le cœur des morts jugés indignes.",
+      "descriptionCard": "La dévoreuse des morts"
+    }
+  ]
+}

@@ -1,14 +1,23 @@
-import heroesData from './data.json';
+import { mythologie, type HeroBrut, type MythoCle } from './data/mythologies';
 
-const heroes = heroesData.heroes;
+// Nœuds et liens d'UN arbre (une mythologie). Calculés une seule fois par mythologie, puis gardés.
+const cache = new Map<MythoCle, ReturnType<typeof construire>>();
+export function arbreDe(cle: MythoCle) {
+    if (!cache.has(cle)) cache.set(cle, construire(cle));
+    return cache.get(cle)!;
+}
+
+const cible = (t: unknown) => (typeof t === 'string' ? t : (t as { target: string }).target);
+
+function construire(cle: MythoCle) {
+const { heroes, titres: titresBruts } = mythologie(cle)!;
 
 // Nom affiché d'une union (bulle au clic) : ses deux parents, de gauche à droite.
 // On ne lit pas le nom technique (« Union-Cyrène-Appolon ») : il contient des fautes et des espaces.
 const parNom = new Map(heroes.map(h => [h.name, h]));
-const cible = (t: unknown) => (typeof t === 'string' ? t : (t as { target: string }).target);
 // parents = cartes dont le lien VA vers l'union (par n'importe quel côté), sauf ses enfants (cartes que l'union désigne :
 // Arion, Ploutos…). S'il n'y a pas exactement deux parents, on lit le nom de l'union (« Union-Perséphone-Zeus »).
-const parents = new Map<string, typeof heroes>();
+const parents = new Map<string, HeroBrut[]>();
 for (const h of heroes) {
     if (h.type === 'union') continue;
     for (const t of h.targets || []) {
@@ -34,15 +43,8 @@ const heroNodes = heroes.map(h => ({
 
 }));
 
-// Titres au-dessus des arbres de gauche (x = centre du titre, y = au-dessus de la 1re rangée).
-// Si tu déplaces un arbre dans data.json, déplace son titre ici.
-const titres = [
-    { name: 'Maison royale de Thèbes et des Atrides', x: -5871, y: -120 },
-    { name: 'Maison des Atrides', x: -4554, y: 1150 },
-    { name: 'Descendance de Prométhée', x: -2854, y: -120 },
-    { name: 'La Maison de Troie', x: -7588, y: -120 },
-    { name: "La Maison d'Athènes", x: -8732, y: -120 },
-].map(t => ({
+// Titres au-dessus des arbres (voir data/mythologies.ts pour les titres grecs, nordique.json pour les nordiques).
+const titres = titresBruts.map(t => ({
     id: `Titre-${t.name}`,
     position: { x: t.x - 450, y: t.y },
     data: { name: t.name },
@@ -52,9 +54,9 @@ const titres = [
     focusable: false,
 }));
 
-export const arbreNodes = [...heroNodes, ...titres];
+const arbreNodes = [...heroNodes, ...titres];
 
-export const arbreEdges = heroes.flatMap(h =>
+const arbreEdges = heroes.flatMap(h =>
     (h.targets || []).map(t => {
       const targetObj = typeof t === 'string' ? { target: t } : t;
   
@@ -75,4 +77,6 @@ export const arbreEdges = heroes.flatMap(h =>
       };
     })
   );
-  
+
+return { arbreNodes, arbreEdges };
+}

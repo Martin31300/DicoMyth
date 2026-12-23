@@ -24,8 +24,13 @@ const Routes = createBrowserRouter([
                 path: "/profilHero/:id",
             },
             {
+                // /arbre seul mène à l'arbre grec (voir Pages/Arbre.tsx)
                 element: <Arbre />,
                 path: "/arbre",
+            },
+            {
+                element: <Arbre />,
+                path: "/arbre/:mytho",
             },
             {
                 element: <Auteurs />,

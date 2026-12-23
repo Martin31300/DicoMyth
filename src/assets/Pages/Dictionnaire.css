@@ -94,6 +94,15 @@
     margin-top: 22px;
 }
 
+/* rangée des mythologies, au-dessus des catégories : un peu plus discrète */
+.dicoMythos {
+    margin-top: 18px;
+}
+
+.dicoMythos + .dicoFiltres {
+    margin-top: 10px;
+}
+
 .dicoFiltres button {
     display: inline-flex;
     align-items: center;

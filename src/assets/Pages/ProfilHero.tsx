@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
-import data from "../../data.json";
+import { TOUS_LES_HEROS } from "../../data/mythologies";
 import { getWikiProfile, originalOf, type WikiProfile, type WikiImage } from "../../lib/wiki";
 import { getFamily, type Relative } from "../../lib/family";
 import { hasPhoto } from "../../lib/thumb";
@@ -69,7 +69,7 @@ function ProfilHero() {
   useEffect(() => { setPortraitFailed(false); setLeadOpen(false); }, [id]); // nouvelle fiche : on réessaie l'image
 
   useEffect(() => {
-    const found = data.heroes.find((h) => h.id === id);
+    const found = TOUS_LES_HEROS.find((h) => h.id === id);
     if (
       found &&
       typeof found.name === "string" &&

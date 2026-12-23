@@ -4,9 +4,11 @@ import UnionNode, { UnionOuverte } from '../Components/UnionNode';
 import TitreArbre from '../Components/TitreArbre';
 import LienEdge from '../Components/LienEdge';
 import LegendeFamilles from '../Components/LegendeFamilles';
-import { useNavigate } from 'react-router-dom';
+import { Navigate, NavLink, useNavigate, useParams } from 'react-router-dom';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { arbreNodes, arbreEdges } from '../../dataArbre';
+import { arbreDe } from '../../dataArbre';
+import { MYTHOLOGIES, mythologie, type MythoCle } from '../../data/mythologies';
+import { FAMILLES_PAR_MYTHO } from '../../lib/familles';
 import 'reactflow/dist/style.css';
 import './Arbre.css';
 
@@ -23,7 +25,9 @@ interface NodeData {
     id: string
 }
 
-function getPartnersLabel(node: (typeof arbreNodes)[number]): string {
+type ArbreNode = ReturnType<typeof arbreDe>['arbreNodes'][number];
+
+function getPartnersLabel(node: ArbreNode): string {
     const rawTargets = (node.data as { targets?: unknown[] }).targets ?? [];
     const partners = rawTargets
         .map((t) => (typeof t === 'string' ? t : (t as { target?: string })?.target))
@@ -33,18 +37,29 @@ function getPartnersLabel(node: (typeof arbreNodes)[number]): string {
     return partners.length > 0 ? `avec ${partners.join(', ')}` : '';
 }
 
-const VIEWPORT_STORAGE_KEY = 'arbre-viewport';
+// une position mémorisée par arbre (l'arbre grec garde l'ancienne clé pour ne pas perdre la position des visiteurs)
+const cleVue = (mytho: MythoCle) => (mytho === 'grecque' ? 'arbre-viewport' : `arbre-viewport-${mytho}`);
 
-function getStoredViewport(): Viewport | undefined {
+function getStoredViewport(mytho: MythoCle): Viewport | undefined {
     try {
-        const raw = sessionStorage.getItem(VIEWPORT_STORAGE_KEY);
+        const raw = sessionStorage.getItem(cleVue(mytho));
         return raw ? JSON.parse(raw) : undefined;
     } catch {
         return undefined
     }
 }
 
+// /arbre/:mytho : une adresse inconnue (ou /arbre seul) mène à l'arbre grec. La clé remonte tout l'arbre quand on
+// change d'onglet : recherche, légende, bulle et position repartent de zéro.
 function Arbre() {
+    const { mytho } = useParams();
+    if (!mythologie(mytho)) return <Navigate to="/arbre/grecque" replace />;
+    return <ArbreMytho key={mytho} mytho={mytho as MythoCle} />;
+}
+
+function ArbreMytho({ mytho }: { mytho: MythoCle }) {
+    const { arbreNodes, arbreEdges } = arbreDe(mytho);
+    const vueMemorisee = useMemo(() => getStoredViewport(mytho), [mytho]);
     const navigate = useNavigate();
     const [searchTerm, setSearchTerm] = useState('');
     const reactFlowInstance = useRef<ReactFlowInstance | null>(null);
@@ -75,7 +90,7 @@ function Arbre() {
                     y: node.position.y ?? 0,
                 },
             })),
-        []
+        [arbreNodes]
     );
     // survol d'une union : ses liens (parents et enfants) prennent l'effet du survol d'un lien (classe lienAllume, Arbre.css)
     const [unionSurvolee, setUnionSurvolee] = useState<string | null>(null);
@@ -84,7 +99,7 @@ function Arbre() {
             unionSurvolee
                 ? arbreEdges.map((e) => (e.source === unionSurvolee || e.target === unionSurvolee ? { ...e, className: 'lienAllume' } : e))
                 : arbreEdges,
-        [unionSurvolee]
+        [unionSurvolee, arbreEdges]
     );
 
     const searchResults = useMemo(() => {
@@ -95,9 +110,9 @@ function Arbre() {
             .filter((n) => n.type !== 'union' && n.type !== 'titre')
             .filter((n) => (n.data as { name: string }).name.trim().toLowerCase().includes(term))
             .slice(0, 8);
-    }, [searchTerm]);
+    }, [searchTerm, arbreNodes]);
 
-    const focusNode = (node: (typeof arbreNodes)[number]) => {
+    const focusNode = (node: ArbreNode) => {
         reactFlowInstance.current?.setCenter(node.position.x as number, node.position.y as number, {
             zoom: 1.5,
             duration: 800,
@@ -118,7 +133,7 @@ function Arbre() {
 
     const onMoveEnd = (_: unknown, viewport: Viewport) => {
         try {
-            sessionStorage.setItem(VIEWPORT_STORAGE_KEY, JSON.stringify(viewport))
+            sessionStorage.setItem(cleVue(mytho), JSON.stringify(viewport))
         } catch {
             // sessionStorage indisponible, on ignore
         }
@@ -148,7 +163,14 @@ function Arbre() {
                     </ul>
                 )}
             </div>
-            <LegendeFamilles focus={familleFocus} onChange={setFamilleFocus} />
+            <nav className="arbre-onglets" aria-label="Choisir une mythologie">
+                {MYTHOLOGIES.map((m) => (
+                    <NavLink key={m.cle} to={`/arbre/${m.cle}`} className={({ isActive }) => (isActive ? 'actif' : '')}>
+                        {m.label}
+                    </NavLink>
+                ))}
+            </nav>
+            <LegendeFamilles familles={FAMILLES_PAR_MYTHO[mytho]} focus={familleFocus} onChange={setFamilleFocus} />
             <UnionOuverte.Provider value={unionOuverte}>
             <ReactFlow
                 nodes={nodes}
@@ -166,7 +188,8 @@ function Arbre() {
                 maxZoom={4}
                 zoomActivationKeyCode="Alt"
                 onInit={(instance) => { reactFlowInstance.current = instance; }}
-                defaultViewport={getStoredViewport()}
+                defaultViewport={vueMemorisee}
+                fitView={!vueMemorisee && mytho !== 'grecque' /* 1re visite d'un nouvel arbre : on le montre en entier */}
                 onMoveEnd={onMoveEnd}
             >
                 <Background />
