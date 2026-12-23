@@ -1,0 +1,88 @@
+/* Mondes du schéma d'Yggdrasil (arbre nordique) */
+.MondeNode {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 16px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #fff;
+    background: var(--monde);
+    border: 3px solid color-mix(in srgb, var(--monde) 60%, #fff);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35), 0 0 30px 4px color-mix(in srgb, var(--monde) 55%, transparent);
+    cursor: default;
+}
+
+.MondeNode strong {
+    font-family: var(--font-titre, serif);
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+.MondeNode span {
+    font-size: 15px;
+    line-height: 1.3;
+    opacity: 0.9;
+}
+
+.MondeNode-cercle {
+    border-radius: 50%;
+}
+
+/* un lieu (Valhalla, Fólkvang, Útgard) : cartouche au toit pointu */
+.MondeNode-maison {
+    clip-path: polygon(50% 0, 100% 22%, 100% 100%, 0 100%, 0 22%);
+    border: none;
+    padding-top: 26px;
+}
+
+.MondeNode-maison strong {
+    font-size: 22px;
+}
+
+.MondeNode-maison span {
+    font-size: 12px;
+}
+
+/* simple texte (« Les trois racines d'Yggdrasil ») */
+.MondeNode-etiquette {
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: var(--dark-color);
+    padding: 0;
+}
+
+.MondeNode-etiquette strong {
+    font-size: 22px;
+}
+
+/* points d'accroche invisibles, comme pour les unions */
+.MondeNode .react-flow__handle {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* liens du schéma */
+.lienMonde .react-flow__edge-path {
+    stroke: var(--grey-color, #888);
+    stroke-width: 3;
+}
+
+.lienMonde-bifrost .react-flow__edge-path {
+    stroke: #4C9BD6;
+    stroke-width: 5;
+}
+
+.lienMonde .react-flow__edge-text {
+    fill: var(--dark-color);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lienMonde .react-flow__edge-textbg {
+    fill: var(--light-color);
+}

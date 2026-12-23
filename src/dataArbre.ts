@@ -1,3 +1,4 @@
+import { MarkerType } from 'reactflow';
 import { mythologie, type HeroBrut, type MythoCle } from './data/mythologies';
 
 // Nœuds et liens d'UN arbre (une mythologie). Calculés une seule fois par mythologie, puis gardés.
@@ -10,7 +11,7 @@ export function arbreDe(cle: MythoCle) {
 const cible = (t: unknown) => (typeof t === 'string' ? t : (t as { target: string }).target);
 
 function construire(cle: MythoCle) {
-const { heroes, titres: titresBruts } = mythologie(cle)!;
+const { heroes, titres: titresBruts, mondes = [], liensMondes = [] } = mythologie(cle)!;
 
 // Nom affiché d'une union (bulle au clic) : ses deux parents, de gauche à droite.
 // On ne lit pas le nom technique (« Union-Cyrène-Appolon ») : il contient des fautes et des espaces.
@@ -54,7 +55,18 @@ const titres = titresBruts.map(t => ({
     focusable: false,
 }));
 
-const arbreNodes = [...heroNodes, ...titres];
+// Mondes (arbre nordique) : cercles, lieux et étiquettes du schéma d'Yggdrasil (voir Components/MondeNode.tsx).
+const mondeNodes = mondes.map(m => ({
+    id: m.id,
+    position: { x: m.x, y: m.y },
+    data: m,
+    type: 'monde',
+    draggable: false,
+    selectable: false,
+    focusable: false,
+}));
+
+const arbreNodes = [...heroNodes, ...titres, ...mondeNodes];
 
 const arbreEdges = heroes.flatMap(h =>
     (h.targets || []).map(t => {
@@ -78,5 +90,22 @@ const arbreEdges = heroes.flatMap(h =>
     })
   );
 
-return { arbreNodes, arbreEdges };
+// Liens du schéma des mondes : les axes de l'arbre (droits, avec la direction), le pont Bifröst (courbe bleue),
+// et les flèches des lieux (Valhalla -> Ásgard).
+const lienMondeEdges = liensMondes.map(l => ({
+    id: `m-${l.source}-${l.target}`,
+    source: l.source,
+    target: l.target,
+    sourceHandle: l.sourceHandle,
+    targetHandle: l.targetHandle,
+    type: l.style === 'bifrost' ? 'default' : 'straight',
+    label: l.label || undefined,
+    className: `lienMonde lienMonde-${l.style}`,
+    labelBgPadding: [8, 4] as [number, number],
+    labelBgBorderRadius: 4,
+    style: l.style === 'bifrost' ? { stroke: '#4C9BD6', strokeWidth: 6 } : { stroke: '#8a8a8a', strokeWidth: 3 },
+    ...(l.style === 'fleche' ? { markerEnd: { type: MarkerType.ArrowClosed, width: 18, height: 18 } } : {}),
+}));
+
+return { arbreNodes, arbreEdges: [...arbreEdges, ...lienMondeEdges] };
 }

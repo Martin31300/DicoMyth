@@ -33,7 +33,7 @@ const FAMILLES_NORDIQUES: Famille[] = [
     { cle: "etres", label: "Autres divinités & êtres", detail: "Hel, divinités de la mer, Nornes, Valkyries, nains…", couleur: "#4C9BD6" },
     { cle: "heros", label: "Héros & héroïnes", detail: "Sigmund, Sigurd, Brynhild, Gudrun, Gunnar…", couleur: "#D4453A" },
     { cle: "mortels", label: "Rois & mortels", detail: "Rois, reines et ancêtres des Völsungs et des Gjukungs", couleur: "#B2559E" },
-    { cle: "monstres", label: "Monstres & créatures", detail: "Fenrir, Jörmungand, Sleipnir, Fafnir…", couleur: "#7E9A2A" },
+    { cle: "monstres", label: "Monstres & créatures", detail: "Fenrir, Jörmungand, Sleipnir, Fafnir, les animaux d'Yggdrasil…", couleur: "#7E9A2A" },
 ];
 
 const FAMILLES_EGYPTIENNES: Famille[] = [
@@ -121,7 +121,7 @@ const LISTES_NORDIQUES: Partial<Record<FamilleCle, string[]>> = {
         "Audhumla", "Bor", "Búri", "Dagr", "Jörd", "Máni", "Nótt", "Sól", "Ymir",
     ],
     ases: [
-        "Baldr", "Bragi", "Delling", "Forseti", "Frigg", "Heimdall", "Hermód", "Höd", "Hœnir", "Idunn", "Loki", "Magni", "Mímir",
+        "Baldr", "Bragi", "Delling", "Forseti", "Frigg", "Fulla", "Meili", "Heimdall", "Hermód", "Höd", "Hœnir", "Idunn", "Loki", "Magni", "Mímir",
         "Módi", "Nanna", "Narfi", "Odin", "Rind", "Sif", "Sigyn", "Thor", "Thrúd", "Týr", "Ull", "Vidar", "Vili", "Váli",
         "Váli (fils de Loki)", "Vé",
     ],
@@ -129,6 +129,7 @@ const LISTES_NORDIQUES: Partial<Record<FamilleCle, string[]>> = {
         "Freyja", "Freyr", "Gersemi", "Hnoss", "Kvasir", "Nerthus", "Njörd", "Ód",
     ],
     jotnar: [
+        "Les Géants (Jötnar)", "Fjörgyn", "Mundilfari",
         "Angrboda", "Aurboda", "Bergelmir", "Bestla", "Bölthorn", "Býleist", "Fárbauti", "Gerd", "Gríd", "Gunnlöd", "Gymir",
         "Helblindi", "Hljód", "Hrungnir", "Hymir", "Járnsaxa", "Laufey", "Nörfi", "Skadi", "Surt", "Suttung", "Thiazi", "Thrym",
         "Thrúdgelmir", "Útgarda-Loki",
@@ -140,11 +141,12 @@ const LISTES_NORDIQUES: Partial<Record<FamilleCle, string[]>> = {
         "Brynhild", "Gudrun", "Gunnar", "Helgi", "Högni", "Sigmund", "Signy", "Sigurd", "Sinfjötli",
     ],
     mortels: [
-        "Aslaug", "Atli", "Borghild", "Budli", "Fjölnir", "Gjuki", "Grimhild", "Hjördis", "Hreidmar", "Mundilfari", "Otr",
+        "Aslaug", "Atli", "Borghild", "Budli", "Fjölnir", "Gjuki", "Grimhild", "Hjördis", "Hreidmar", "Skjöld", "Otr",
         "Regin", "Rerir", "Sigi", "Svanhild", "Völsung",
     ],
     monstres: [
         "Fafnir", "Fenrir", "Jörmungand", "Sleipnir", "Svadilfari",
+        "Hugin et Munin", "Ratatosk", "Nídhögg", "Vedrfölnir", "Les quatre cerfs",
     ],
 };
 

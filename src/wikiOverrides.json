@@ -1056,5 +1056,45 @@
   "Ammit": {
     "title": "Ammout",
     "lang": "fr"
+  },
+  "Les Géants (Jötnar)": {
+    "title": "Jötunn",
+    "lang": "fr"
+  },
+  "Fjörgyn": {
+    "title": "Fjörgyn and Fjörgynn",
+    "lang": "en"
+  },
+  "Fulla": {
+    "title": "Fulla",
+    "lang": "en"
+  },
+  "Meili": {
+    "title": "Meili",
+    "lang": "fr"
+  },
+  "Skjöld": {
+    "title": "Skjöld",
+    "lang": "fr"
+  },
+  "Hugin et Munin": {
+    "title": "Hugin et Munin",
+    "lang": "fr"
+  },
+  "Ratatosk": {
+    "title": "Ratatosk",
+    "lang": "fr"
+  },
+  "Nídhögg": {
+    "title": "Nidhogg",
+    "lang": "en"
+  },
+  "Vedrfölnir": {
+    "title": "Veðrfölnir and eagle",
+    "lang": "en"
+  },
+  "Les quatre cerfs": {
+    "title": "Dáinn, Dvalinn, Duneyrr and Duraþrór",
+    "lang": "en"
   }
 }

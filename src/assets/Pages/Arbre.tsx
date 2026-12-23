@@ -2,6 +2,7 @@ import ReactFlow, { Background, Controls, MiniMap, NodeMouseHandler, ReactFlowIn
 import CustomNode from '../Components/CardArbre';
 import UnionNode, { UnionOuverte } from '../Components/UnionNode';
 import TitreArbre from '../Components/TitreArbre';
+import MondeNode from '../Components/MondeNode';
 import LienEdge from '../Components/LienEdge';
 import LegendeFamilles from '../Components/LegendeFamilles';
 import { Navigate, NavLink, useNavigate, useParams } from 'react-router-dom';
@@ -77,6 +78,7 @@ function ArbreMytho({ mytho }: { mytho: MythoCle }) {
         custom: CustomNode,
         union: UnionNode,
         titre: TitreArbre,
+        monde: MondeNode,
     }), []);
 
     const edgeTypes = useMemo(() => ({ lien: LienEdge }), []);
@@ -107,7 +109,7 @@ function ArbreMytho({ mytho }: { mytho: MythoCle }) {
         if (!term) return [];
         return arbreNodes
             .filter((n) => typeof n.position.x === 'number' && typeof n.position.y === 'number')
-            .filter((n) => n.type !== 'union' && n.type !== 'titre')
+            .filter((n) => n.type === 'custom') // personnages seulement (pas les unions, titres ni mondes)
             .filter((n) => (n.data as { name: string }).name.trim().toLowerCase().includes(term))
             .slice(0, 8);
     }, [searchTerm, arbreNodes]);

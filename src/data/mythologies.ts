@@ -25,6 +25,12 @@ export type HeroBrut = {
 // titre au-dessus d'un arbre (x = centre du titre, y = au-dessus de la 1re rangée)
 export type Titre = { name: string; x: number; y: number };
 
+// Schéma des mondes (arbre nordique : Yggdrasil et les neuf mondes). Ce ne sont pas des personnages : pas de fiche.
+// x, y = coin en haut à gauche ; w, h = taille. forme : cercle (un monde), maison (un lieu), etiquette (un simple texte).
+export type Monde = { id: string; name: string; description: string; couleur: string; forme: string; x: number; y: number; w: number; h: number };
+// style : axe (trait de l'arbre), bifrost (le pont arc-en-ciel), fleche (lieu -> monde)
+export type LienMonde = { source: string; sourceHandle: string; target: string; targetHandle: string; label: string; style: string };
+
 // Titres de l'arbre grec. Si tu déplaces un arbre dans grecque.json, déplace son titre ici.
 const TITRES_GRECS: Titre[] = [
     { name: "Maison royale de Thèbes et des Atrides", x: -5871, y: -120 },
@@ -34,9 +40,12 @@ const TITRES_GRECS: Titre[] = [
     { name: "La Maison d'Athènes", x: -8732, y: -120 },
 ];
 
-export const MYTHOLOGIES: { cle: MythoCle; label: string; heroes: HeroBrut[]; titres: Titre[] }[] = [
+export const MYTHOLOGIES: { cle: MythoCle; label: string; heroes: HeroBrut[]; titres: Titre[]; mondes?: Monde[]; liensMondes?: LienMonde[] }[] = [
     { cle: "grecque", label: "Grecque", heroes: grecque.heroes as unknown as HeroBrut[], titres: TITRES_GRECS },
-    { cle: "nordique", label: "Nordique", heroes: nordique.heroes as HeroBrut[], titres: nordique.titres },
+    {
+        cle: "nordique", label: "Nordique", heroes: nordique.heroes as HeroBrut[], titres: nordique.titres,
+        mondes: nordique.mondes, liensMondes: nordique.liensMondes,
+    },
     { cle: "egyptienne", label: "Égyptienne", heroes: egyptienne.heroes as HeroBrut[], titres: egyptienne.titres },
 ];
 

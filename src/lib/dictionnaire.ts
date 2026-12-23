@@ -326,7 +326,12 @@ const CLASSEMENT_NORDIQUE: Record<string, string[]> = {
     // rois & mortels
     "Sigi": ["rois"], "Rerir": ["rois"], "Völsung": ["rois"], "Borghild": ["rois"], "Hjördis": ["rois"], "Aslaug": ["rois", "famille"],
     "Svanhild": ["heros", "famille"], "Gjuki": ["rois"], "Grimhild": ["rois"], "Budli": ["rois"], "Atli": ["rois"],
-    "Hreidmar": ["rois"], "Otr": ["heros", "famille"], "Regin": ["heros"], "Mundilfari": ["heros"], "Fjölnir": ["rois"],
+    "Hreidmar": ["rois"], "Otr": ["heros", "famille"], "Regin": ["heros"], "Mundilfari": ["titans"], "Fjölnir": ["rois"],
+    "Skjöld": ["rois", "famille"],
+    // ajoutés avec le schéma Ymir -> géants
+    "Les Géants (Jötnar)": ["titans"], "Fjörgyn": ["titans"], "Fulla": ["dieux"], "Meili": ["dieux", "famille"],
+    "Hugin et Munin": ["monstres"], "Ratatosk": ["monstres"], "Nídhögg": ["monstres"], "Vedrfölnir": ["monstres"],
+    "Les quatre cerfs": ["monstres"],
     // monstres
     "Fenrir": ["monstres"], "Jörmungand": ["monstres"], "Sleipnir": ["monstres"], "Svadilfari": ["monstres"], "Fafnir": ["monstres"],
 };
