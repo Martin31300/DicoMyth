@@ -36,7 +36,7 @@ const LISTES: Record<FamilleCle, string[]> = {
         "Euterpe", "Glaucus", "Géras", "Harmonie", "Hermaphrodite", "Hersé", "Hespéris", "Hespéros", "Hypnos", "Hébé", "Hécate",
         "Hécatéros", "Ilithye", "Inachos", "Iris", "Kratos", "Kères", "Les Charites", "Les heures", "Les moires", "Libye", "Melpomène",
         "Momos", "Moros", "Morphée", "Mégère", "Mélinoé", "Nemesis", "Niké", "Nil", "Notos", "Néritès", "Nérée", "Oizys", "Oneiroi", "Pan",
-        "Pandia", "Phobos", "Phorcys", "Ploutos", "Polymnie", "Potamoi", "Protée", "Terpsichore", "Thalatte", "Thalie", "Thanatos",
+        "Pandia", "Phobos", "Phorcys", "Ploutos", "Polymnie", "Potamoi", "Priape", "Protée", "Tyché", "Terpsichore", "Thalatte", "Thalie", "Thanatos",
         "Thaumas", "Tisiphone", "Triton", "Uranie", "Zelos", "Zéphyr", "Éiréné", "Éléos", "Éosphoros et Hespéros", "Épiphron", "Érato",
         "Érinyes", "Éris",
     ],

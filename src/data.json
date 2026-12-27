@@ -92,7 +92,13 @@
             "name": "Artémis",
             "x": 7020,
             "y": 1800,
-            "targets": [],
+            "targets": [
+                {
+                    "target": "Union-Artémis-Endymion",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
+            ],
             "image": "https://www.mariellebrie.com/wp-content/uploads/2020/03/4-guillaume-seignac-diane-artemis-chasseresse.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg/1920px-Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg",
             "description": "Artémis est la déesse de la chasse, de la nature sauvage et de la lune. Fille de Zeus et de Léto, et sœur jumelle d'Apollon, elle est souvent représentée avec un arc et des flèches. Elle est la protectrice des jeunes filles et des animaux.",
@@ -734,7 +740,7 @@
             "y": 1300,
             "targets": [],
             "image": "",
-            "imageProfil":"",
+            "imageProfil": "",
             "description": "",
             "descriptionCard": ""
         },
@@ -1099,6 +1105,7 @@
                 "Naïades",
                 "Potamoi",
                 "Océanides",
+                "Tyché",
                 "Néphélées"
             ],
             "image": "",
@@ -2102,7 +2109,7 @@
         {
             "id": "123",
             "name": "Léto",
-            "x": 6700,
+            "x": 6500,
             "y": 1500,
             "targets": [
                 {
@@ -2120,7 +2127,7 @@
             "id": "Union29",
             "name": "Union-Léto-Zeus",
             "type": "union",
-            "x": 6925,
+            "x": 6725,
             "y": 1580,
             "targets": [
                 "Apollon",
@@ -2133,7 +2140,7 @@
             "id": "124",
             "name": " Zeus ",
             "type": "EnTrop",
-            "x": 7020,
+            "x": 6820,
             "y": 1500,
             "targets": [
                 {
@@ -2156,7 +2163,7 @@
             "id": "Union30",
             "name": "Union-Métis-Zeus",
             "type": "union",
-            "x": 7190,
+            "x": 6990,
             "y": 1580,
             "targets": [
                 "Athéna"
@@ -2167,7 +2174,7 @@
         {
             "id": "125",
             "name": "Métis",
-            "x": 7220,
+            "x": 7020,
             "y": 1500,
             "targets": [
                 {
@@ -2184,7 +2191,7 @@
         {
             "id": "126",
             "name": "Protée",
-            "x": 7420,
+            "x": 7220,
             "y": 1500,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Parc_de_Versailles%2C_demi-lune_du_bassin_d%27Apollon%2C_Arist%C3%A9e_et_Prot%C3%A9e%2C_S%C3%A9bastien_Slodtz_02.jpg",
@@ -2195,7 +2202,7 @@
         {
             "id": "127",
             "name": "Naïades",
-            "x": 7620,
+            "x": 7420,
             "y": 1500,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/A_Naiad_or_Hylas_with_a_Nymph_by_John_William_Waterhouse_%281893%29.jpg",
@@ -2206,7 +2213,7 @@
         {
             "id": "128",
             "name": "Océanides",
-            "x": 7820,
+            "x": 7620,
             "y": 1500,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Les_Oceanides_Les_Naiades_de_la_mer.jpg",
@@ -2217,14 +2224,14 @@
         {
             "id": "129",
             "name": "Potamoi",
-            "x": 8020,
+            "x": 7820,
             "y": 1500,
             "targets": [
                 "Céphise",
                 "Achélôos"
             ],
-            "image": "https://www.theoi.com/image/S36.3Potamos.jpg",
-            "imageProfil": "https://www.theoi.com/image/S36.1Potamos.jpg",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/NAMA_Relief_C%C3%A9phise.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "imageProfil": "",
             "description": "",
             "descriptionCard": "Dieux fleuves (Plus de 3000)"
         },
@@ -2244,7 +2251,13 @@
             "name": "Endymion",
             "x": 7220,
             "y": 1800,
-            "targets": [],
+            "targets": [
+                {
+                    "target": "Union-Artémis-Endymion",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Sleeping_Endymion%2C_1756%2C_by_Nicolas-Guy_Brenet_%281728-1792%29_-_IMG_7257.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/91/Girodet_-_Sommeil_Endymion.jpg",
             "description": "",
@@ -3507,7 +3520,8 @@
             "x": 9570,
             "y": 2780,
             "targets": [
-                "Léarque", "Mélicerte"
+                "Léarque",
+                "Mélicerte"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -3534,7 +3548,9 @@
             "name": "Polydore",
             "x": 9800,
             "y": 2700,
-            "targets": ["Labdacos"],
+            "targets": [
+                "Labdacos"
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bauer_-_Polydorus_Polymnestor_cropped.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bauer_-_Polydorus_Polymnestor_cropped.jpg",
             "description": "",
@@ -3622,7 +3638,8 @@
             "x": 10770,
             "y": 2780,
             "targets": [
-                "Sthénélos", "Électryon"
+                "Sthénélos",
+                "Électryon"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -3649,7 +3666,10 @@
             "name": "Pélops",
             "x": 11000,
             "y": 2700,
-            "targets": ["Nicippé", "Eurydice"],
+            "targets": [
+                "Nicippé",
+                "Eurydice"
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Pelops_and_Hippodamia_racing.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/1/12/Pelops_and_Hippodamia_racing.jpg",
             "description": "",
@@ -3717,11 +3737,13 @@
             "name": "Sthénélos",
             "x": 10700,
             "y": 3000,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Nicippé-Sthénélos",
                     "sourceHandle": "left",
                     "targetHandle": "right"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sthenelos_bandaging_the_wounded_finger_of_Diomedes._Ink_draw_Wellcome_V0015940.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sthenelos_bandaging_the_wounded_finger_of_Diomedes._Ink_draw_Wellcome_V0015940.jpg",
             "description": "",
@@ -3732,11 +3754,13 @@
             "name": "Électryon",
             "x": 10900,
             "y": 3000,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Électryon-Eurydice",
                     "sourceHandle": "right",
                     "targetHandle": "left"
-                }],
+                }
+            ],
             "image": "casque",
             "imageProfil": "",
             "description": "",
@@ -3759,11 +3783,13 @@
             "name": "Eurydice",
             "x": 11100,
             "y": 3000,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Électryon-Eurydice",
                     "sourceHandle": "left",
                     "targetHandle": "right"
-                }],
+                }
+            ],
             "image": "casque",
             "imageProfil": "",
             "description": "",
@@ -3785,11 +3811,13 @@
             "name": "Alcmène",
             "x": 11000,
             "y": 3300,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Alcmène-Zeus",
                     "sourceHandle": "right",
                     "targetHandle": "left"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heracles_and_Iphicles.JPG",
             "description": "",
@@ -3813,11 +3841,13 @@
             "type": "EnTrop",
             "x": 11200,
             "y": 3300,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Alcmène-Zeus",
                     "sourceHandle": "left",
                     "targetHandle": "right"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
             "imageProfil": "",
             "description": "",
@@ -3857,7 +3887,9 @@
             "name": "Labdacos",
             "x": 9800,
             "y": 3000,
-            "targets": ["Laïos"],
+            "targets": [
+                "Laïos"
+            ],
             "image": "casque",
             "imageProfil": "",
             "description": "",
@@ -3901,11 +3933,13 @@
             "name": "Laïos",
             "x": 9800,
             "y": 3300,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Laïos-Jocaste",
                     "sourceHandle": "right",
                     "targetHandle": "left"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Joseph_Blanc_Le_meurtre_de_La%C3%AFus.JPG",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/37/Joseph_Blanc_Le_meurtre_de_La%C3%AFus.JPG",
             "description": "",
@@ -3928,15 +3962,18 @@
             "name": "Jocaste",
             "x": 10000,
             "y": 3300,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Laïos-Jocaste",
                     "sourceHandle": "left",
                     "targetHandle": "right"
-                },{
+                },
+                {
                     "target": "Union-Oedipe-Jocaste",
                     "sourceHandle": "bottom",
                     "targetHandle": "top"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cabanel_Oedipus_Separating_from_Jocasta.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cabanel_Oedipus_Separating_from_Jocasta.jpg",
             "description": "",
@@ -3947,11 +3984,13 @@
             "name": "Oedipe",
             "x": 9900,
             "y": 3600,
-            "targets": [{
+            "targets": [
+                {
                     "target": "Union-Oedipe-Jocaste",
                     "sourceHandle": "right",
                     "targetHandle": "left"
-                }],
+                }
+            ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/IngresOdipusAndSphinx.jpg",
             "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fran%C3%A7ois-Xavier_Fabre_-_Oedipus_and_the_Sphinx.jpg",
             "description": "",
@@ -3964,7 +4003,10 @@
             "x": 10100,
             "y": 3700,
             "targets": [
-                "Étéocle", "Polynice", "Ismène", "Antigone"
+                "Étéocle",
+                "Polynice",
+                "Ismène",
+                "Antigone"
             ],
             "image": "",
             "descriptionCard": "+"
@@ -4522,6 +4564,11 @@
             "y": 2100,
             "targets": [
                 {
+                    "target": "Union-Aphrodite-Dionysos",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                },
+                {
                     "target": "Union-Aphrodite-Hermès",
                     "sourceHandle": "right",
                     "targetHandle": "left"
@@ -4540,7 +4587,7 @@
         {
             "id": "9",
             "name": "Hermès",
-            "x": 15370,
+            "x": 15560,
             "y": 2100,
             "targets": [
                 {
@@ -4658,7 +4705,7 @@
             "id": "Union69",
             "name": "Union-Aphrodite-Hermès",
             "type": "union",
-            "x": 15325,
+            "x": 15515,
             "y": 2180,
             "targets": [
                 "Hermaphrodite"
@@ -5066,7 +5113,7 @@
         {
             "id": "279",
             "name": "Hermaphrodite",
-            "x": 15220,
+            "x": 15420,
             "y": 2400,
             "targets": [],
             "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Borghese_Hermaphroditus_Louvre_Ma231_n4.jpg/3840px-Borghese_Hermaphroditus_Louvre_Ma231_n4.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5077,7 +5124,7 @@
         {
             "id": "280",
             "name": "Pan",
-            "x": 15420,
+            "x": 15620,
             "y": 2400,
             "targets": [
                 {
@@ -5106,7 +5153,7 @@
             "id": "Union75",
             "name": "Union-Pan-Euphémé",
             "type": "union",
-            "x": 15615,
+            "x": 15815,
             "y": 2480,
             "targets": [
                 "Silène",
@@ -5118,7 +5165,7 @@
         {
             "id": "282",
             "name": "Euphémé",
-            "x": 15670,
+            "x": 15870,
             "y": 2400,
             "targets": [
                 {
@@ -5135,7 +5182,7 @@
         {
             "id": "283",
             "name": "Céphale",
-            "x": 15940,
+            "x": 16140,
             "y": 2400,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/L%27Aurore_et_C%C3%A9phale%2C_par_Pierre-Narcisse_Gu%C3%A9rin.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5146,7 +5193,7 @@
         {
             "id": "284",
             "name": "Silène",
-            "x": 15450,
+            "x": 15650,
             "y": 2700,
             "targets": [
                 "Pholos"
@@ -5159,7 +5206,7 @@
         {
             "id": "285",
             "name": "Crotos",
-            "x": 15650,
+            "x": 15850,
             "y": 2700,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Aratea_52v.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5170,7 +5217,7 @@
         {
             "id": "286",
             "name": "Pholos",
-            "x": 15450,
+            "x": 15650,
             "y": 3000,
             "targets": [],
             "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Herakles_Pholos_Kentauroi_Louvre_L63.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -7181,7 +7228,11 @@
             "x": 18200,
             "y": 1400,
             "targets": [
-                {"target": "Union-Mérope-Sisyphe", "sourceHandle": "left", "targetHandle": "right"}
+                {
+                    "target": "Union-Mérope-Sisyphe",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
             ],
             "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Punishment_sisyph.jpg/1280px-Punishment_sisyph.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
             "imageProfil": "",
@@ -7629,7 +7680,11 @@
             "x": -3732,
             "y": 1500,
             "targets": [
-                {"target": "Union-Schoenée-Clymène", "sourceHandle": "left", "targetHandle": "right"}
+                {
+                    "target": "Union-Schoenée-Clymène",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
             ],
             "image": "casque",
             "imageProfil": "",
@@ -8088,7 +8143,11 @@
             "x": -3932,
             "y": 1800,
             "targets": [
-                {"target": "Union-Atalante-Hippomène", "sourceHandle": "right", "targetHandle": "left"}
+                {
+                    "target": "Union-Atalante-Hippomène",
+                    "sourceHandle": "right",
+                    "targetHandle": "left"
+                }
             ],
             "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Le_Brun_chasse_de_M%C3%A9l%C3%A9agre_Louvre.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
             "imageProfil": "",
@@ -10045,7 +10104,7 @@
             "description": "",
             "descriptionCard": "Père de Laërte"
         },
-{
+        {
             "id": "560",
             "name": "Laërte",
             "x": -8320,
@@ -10062,7 +10121,7 @@
             "description": "",
             "descriptionCard": "Roi d'Ithaque"
         },
-{
+        {
             "id": "561",
             "name": "Anticlée",
             "x": -8570,
@@ -10079,7 +10138,7 @@
             "description": "",
             "descriptionCard": "Fille d'Autolycos"
         },
-{
+        {
             "id": "Union149",
             "name": "Union-Laërte-Anticlée",
             "type": "union",
@@ -10091,7 +10150,7 @@
             "image": "",
             "descriptionCard": "+"
         },
-{
+        {
             "id": "562",
             "name": "Pénélope",
             "x": -8320,
@@ -10108,7 +10167,7 @@
             "description": "",
             "descriptionCard": "Épouse d'Ulysse"
         },
-{
+        {
             "id": "Union150",
             "name": "Union-Ulysse-Pénélope",
             "type": "union",
@@ -10120,7 +10179,7 @@
             "image": "",
             "descriptionCard": "+"
         },
-{
+        {
             "id": "563",
             "name": "Télémaque",
             "x": -8434,
@@ -10130,6 +10189,64 @@
             "imageProfil": "",
             "description": "",
             "descriptionCard": "Fils d'Ulysse"
+        },
+        {
+            "id": "566",
+            "name": "Tyché",
+            "x": 8020,
+            "y": 1500,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tyche_Antioch_Vatican_Inv2672.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tyche_Antioch_Vatican_Inv2672.jpg",
+            "description": "",
+            "descriptionCard": "La fortune, le hasard"
+        },
+        {
+            "id": "Union170",
+            "name": "Union-Artémis-Endymion",
+            "type": "union",
+            "x": 7190,
+            "y": 1880,
+            "targets": []
+        },
+        {
+            "id": "567",
+            "name": "   Dionysos   ",
+            "type": "EnTrop",
+            "x": 15340,
+            "y": 2100,
+            "targets": [
+                {
+                    "target": "Union-Aphrodite-Dionysos",
+                    "sourceHandle": "left",
+                    "targetHandle": "right"
+                }
+            ],
+            "image": "https://static.nationalgeographic.fr/files/styles/image_3200/public/wine7.webp?w=1450&h=1627&q=100",
+            "imageProfil": "https://static.nationalgeographic.fr/files/styles/image_3200/public/wine6.webp?w=1450&h=1025&q=100",
+            "description": "",
+            "descriptionCard": "Dieu du vin, du théâtre, de la fête"
+        },
+        {
+            "id": "Union171",
+            "name": "Union-Aphrodite-Dionysos",
+            "type": "union",
+            "x": 15310,
+            "y": 2180,
+            "targets": [
+                "Priape"
+            ]
+        },
+        {
+            "id": "568",
+            "name": "Priape",
+            "x": 15220,
+            "y": 2400,
+            "targets": [],
+            "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Statue_of_Priapus_at_Octagonal_Court.jpg",
+            "imageProfil": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Statue_of_Priapus_at_Octagonal_Court.jpg",
+            "description": "",
+            "descriptionCard": "Dieu de la fertilité, des jardins"
         }
     ]
 }

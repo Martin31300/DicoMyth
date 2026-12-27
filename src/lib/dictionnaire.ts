@@ -147,6 +147,8 @@ const CLASSEMENT: Record<string, string[]> = {
     "Morphée": ["dieux"],
     "Potamoi": ["dieux"],
     "Protée": ["dieux"],
+    "Tyché": ["dieux"],
+    "Priape": ["dieux"],
     "Triton": ["dieux"],
     "Charon": ["dieux"],
     "Nérée": ["dieux"],
